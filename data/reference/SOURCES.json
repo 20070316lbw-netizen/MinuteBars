@@ -50,5 +50,27 @@
     "rows": 503,
     "repo_commit_date": "2026-12-01T01:23:19Z",
     "repo_commit_message": "Github SP500 Constituents Auto Renew at 2026-12-01 01:23"
+  },
+  "sec_company_tickers.json": {
+    "source_url": "https://www.sec.gov/files/company_tickers.json",
+    "source_repo": "SEC EDGAR",
+    "downloaded_at": "2026-12-01",
+    "file_sha256": "e7c4b10f0d1e52e297fa568f45895ae795136bc5424d109a7bd2a5ac775dae9b",
+    "rows": 10358,
+    "note": "SEC official ticker->CIK list, Last-Modified 2026-11-30. Ticker field is EDGAR ticker, not always exchange ticker; 553/604 union tickers map directly, 51 unmapped (see ticker_cik_map.csv confidence=unmapped)."
+  },
+  "sec_company_tickers_exchange.json": {
+    "source_url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "source_repo": "SEC EDGAR",
+    "downloaded_at": "2026-12-01",
+    "file_sha256": "65ceceee01ea2cc537d4eabd0dbd54c7a18b82d4c84d9e1875f31a36665a7f74",
+    "rows": 10358,
+    "note": "Same 10358 rows as company_tickers.json, plus exchange column. Same coverage gap."
+  },
+  "ticker_cik_map.csv": {
+    "source_url": "https://www.sec.gov/files/company_tickers.json + https://data.sec.gov/submissions/CIK##########.json + SEC filing headers",
+    "downloaded_at": "2026-12-01",
+    "rows": 604,
+    "note": "553 mapped directly from SEC company_tickers.json, 5 via rename alias, 43 via SEC submissions / filing verification (2026-12-01). 3 remain unmapped: FBHS, MRO, SBNY - SEC submissions API returns 404 / a different filer for the remembered CIKs, need SEC Archives filing-header check."
   }
 }

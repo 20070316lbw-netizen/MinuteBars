@@ -1,0 +1,605 @@
+ticker,cik,legal_name,source,confidence,first_seen,last_seen
+A,1090872,"AGILENT TECHNOLOGIES, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+AAL,6201,American Airlines Group Inc.,sec_company_tickers.json,high,2022-03-07,2024-09-21
+AAP,1158449,ADVANCE AUTO PARTS INC,sec_company_tickers.json,high,2022-03-07,2023-08-28
+AAPL,320193,Apple Inc.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ABBV,1551152,AbbVie Inc.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ABC,1140859,"Cencora, Inc.",sec_via_alias_COR,medium,2022-03-07,2023-09-01
+ABMD,815094,ABIOMED INC,sec_submissions,high,2022-03-07,2022-12-19
+ABNB,1559720,"Airbnb, Inc.",sec_company_tickers.json,high,2023-09-18,2026-11-28
+ABT,1800,ABBOTT LABORATORIES,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ACGL,947484,ARCH CAPITAL GROUP LTD.,sec_company_tickers.json,high,2022-11-01,2026-11-28
+ACN,1467373,Accenture plc,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ADBE,796343,ADOBE INC.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ADI,6281,ANALOG DEVICES INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ADM,7084,Archer-Daniels-Midland Co,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ADP,8670,AUTOMATIC DATA PROCESSING INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ADSK,769397,"Autodesk, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+AEE,1002910,AMEREN CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+AEP,4904,AMERICAN ELECTRIC POWER CO INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+AES,874761,AES CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+AFL,4977,AFLAC INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+AIG,5272,"AMERICAN INTERNATIONAL GROUP, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+AIZ,1267238,"ASSURANT, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+AJG,354190,Arthur J. Gallagher & Co.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+AKAM,1086222,AKAMAI TECHNOLOGIES INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ALB,915913,ALBEMARLE CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ALGN,1097149,ALIGN TECHNOLOGY INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ALK,766421,"ALASKA AIR GROUP, INC.",sec_company_tickers.json,high,2022-03-07,2023-12-16
+ALL,899051,ALLSTATE CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ALLE,1579241,Allegion plc,sec_company_tickers.json,high,2022-03-07,2026-11-28
+AMAT,6951,APPLIED MATERIALS INC /DE,sec_company_tickers.json,high,2022-03-07,2026-11-28
+AMCR,1748790,Amcor plc,sec_company_tickers.json,high,2022-03-07,2026-11-28
+AMD,2488,ADVANCED MICRO DEVICES INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+AME,1037868,AMETEK INC/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+AMGN,318154,AMGEN INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+AMP,820027,AMERIPRISE FINANCIAL INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+AMT,1053507,AMERICAN TOWER CORP /MA/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+AMTM,2011286,"Amentum Holdings, Inc.",sec_company_tickers.json,high,2024-09-30,2024-12-26
+AMZN,1018724,AMAZON COM INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ANET,1596532,"Arista Networks, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+ANSS,1013462,ANSYS INC,sec_submissions,high,2022-03-07,2025-07-17
+ANTM,1156039,"Elevance Health, Inc.",sec_via_alias_ELV,medium,2022-03-07,2022-06-21
+AON,315293,Aon plc,sec_company_tickers.json,high,2022-03-07,2026-11-28
+AOS,91142,SMITH A O CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+APA,1841666,APA Corp,sec_company_tickers.json,high,2022-03-07,2026-11-28
+APD,2969,"Air Products & Chemicals, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+APH,820313,AMPHENOL CORP /DE/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+APO,1858681,"Apollo Global Management, Inc.",sec_company_tickers.json,high,2024-12-23,2026-11-28
+APP,1751008,AppLovin Corp,sec_company_tickers.json,high,2025-09-06,2026-11-28
+APTV,1521332,Aptiv PLC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ARE,1035443,"ALEXANDRIA REAL ESTATE EQUITIES, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+ARES,1176948,Ares Management Corp,sec_company_tickers.json,high,2025-12-11,2026-11-28
+ATO,731802,ATMOS ENERGY CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ATVI,718877,"Activision Blizzard, Inc.",sec_submissions,high,2022-03-07,2023-10-12
+AVB,915912,AVALONBAY COMMUNITIES INC,sec_submissions,high,2022-03-07,2026-08-18
+AVGO,1730168,Broadcom Inc.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+AVY,8818,Avery Dennison Corp,sec_company_tickers.json,high,2022-03-07,2026-11-28
+AWK,1410636,"American Water Works Company, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+AXON,1069183,"AXON ENTERPRISE, INC.",sec_company_tickers.json,high,2023-05-04,2026-11-28
+AXP,4962,AMERICAN EXPRESS CO,sec_company_tickers.json,high,2022-03-07,2026-11-28
+AZO,866787,AUTOZONE INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+BA,12927,BOEING CO,sec_company_tickers.json,high,2022-03-07,2026-11-28
+BAC,70858,BANK OF AMERICA CORP /DE/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+BALL,9389,BALL Corp,sec_company_tickers.json,high,2022-05-10,2026-11-28
+BAX,10456,BAXTER INTERNATIONAL INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+BBWI,701985,"Bath & Body Works, Inc.",sec_company_tickers.json,high,2022-03-07,2024-09-30
+BBY,764478,BEST BUY CO INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+BDX,10795,BECTON DICKINSON & CO,sec_company_tickers.json,high,2022-03-07,2026-11-28
+BE,1664703,Bloom Energy Corp,sec_company_tickers.json,high,2026-09-21,2026-11-28
+BEN,38777,FRANKLIN TEMPLETON INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+BF-B,14693,BROWN FORMAN CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+BG,1996862,Bunge Global SA,sec_company_tickers.json,high,2023-03-15,2026-11-28
+BIIB,875045,BIOGEN INC.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+BIO,12208,"BIO-RAD LABORATORIES, INC.",sec_company_tickers.json,high,2022-03-07,2024-09-21
+BK,1390777,Bank of New York Mellon Corp,sec_submissions,high,2022-03-07,2026-05-21
+BKNG,1075531,Booking Holdings Inc.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+BKR,1701605,Baker Hughes Co,sec_company_tickers.json,high,2022-03-07,2026-11-28
+BLDR,1316835,"Builders FirstSource, Inc.",sec_company_tickers.json,high,2023-12-17,2026-09-20
+BLK,2012383,"BlackRock, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+BLL,9389,BALL Corp,sec_submissions,high,2022-03-07,2022-04-11
+BMY,14272,BRISTOL MYERS SQUIBB CO,sec_company_tickers.json,high,2022-03-07,2026-11-28
+BNY,1390777,Bank of New York Mellon Corp,sec_company_tickers.json,high,2026-05-21,2026-11-28
+BR,1383312,"BROADRIDGE FINANCIAL SOLUTIONS, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+BRK-B,1067983,BERKSHIRE HATHAWAY INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+BRO,79282,"BROWN & BROWN, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+BSX,885725,BOSTON SCIENTIFIC CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+BWA,908255,BORGWARNER INC,sec_company_tickers.json,high,2022-03-07,2025-03-25
+BX,1393818,Blackstone Inc.,sec_company_tickers.json,high,2023-09-18,2026-11-28
+BXP,1037540,"BXP, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+C,831001,CITIGROUP INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CAG,23217,CONAGRA BRANDS INC.,sec_company_tickers.json,high,2022-03-07,2026-06-29
+CAH,721371,CARDINAL HEALTH INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CARR,1783180,CARRIER GLOBAL Corp,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CASY,726958,CASEYS GENERAL STORES INC,sec_company_tickers.json,high,2026-04-09,2026-11-28
+CAT,18230,CATERPILLAR INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CB,896159,Chubb Ltd,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CBOE,1374310,"Cboe Global Markets, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+CBRE,1138118,"CBRE GROUP, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+CCI,1051470,CROWN CASTLE INC.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CCL,815097,Carnival Corp Ltd.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CDAY,1725057,"Dayforce, Inc.",sec_submissions_name_changed,medium,2022-03-07,2024-02-01
+CDNS,813672,CADENCE DESIGN SYSTEMS INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CDW,1402057,CDW Corp,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CE,1306830,Celanese Corp,sec_company_tickers.json,high,2022-03-07,2025-03-25
+CEG,1868275,Constellation Energy Corp,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CERN,804753,CERNER Corp,sec_filing_0001209191-22-035491,high,2022-03-07,2022-05-10
+CF,1324404,"CF Industries Holdings, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+CFG,759944,CITIZENS FINANCIAL GROUP INC/RI,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CHD,313927,CHURCH & DWIGHT CO INC /DE/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CHRW,1043277,"C. H. ROBINSON WORLDWIDE, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+CHTR,1091667,"CHARTER COMMUNICATIONS, INC. /MO/",sec_company_tickers.json,high,2022-03-07,2026-11-28
+CI,1739940,Cigna Group,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CIEN,936395,CIENA CORP,sec_company_tickers.json,high,2026-02-08,2026-11-28
+CINF,20286,CINCINNATI FINANCIAL CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CL,21665,COLGATE PALMOLIVE CO,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CLX,21076,CLOROX CO /DE/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CMA,28412,COMERICA INC,sec_submissions,high,2022-03-07,2024-06-22
+CMCSA,1166691,COMCAST CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CME,1156375,CME GROUP INC.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CMG,1058090,CHIPOTLE MEXICAN GRILL INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CMI,26172,CUMMINS INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CMS,811156,CMS ENERGY CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CNC,1071739,CENTENE CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CNP,1130310,CENTERPOINT ENERGY INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+COF,927628,CAPITAL ONE FINANCIAL CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+COHR,820318,COHERENT CORP.,sec_company_tickers.json,high,2026-03-23,2026-11-28
+COIN,1679788,"Coinbase Global, Inc.",sec_company_tickers.json,high,2025-05-13,2026-11-28
+COO,711404,"COOPER COMPANIES, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+COP,1163165,CONOCOPHILLIPS,sec_company_tickers.json,high,2022-03-07,2026-11-28
+COR,1140859,"Cencora, Inc.",sec_company_tickers.json,high,2023-08-30,2026-11-28
+COST,909832,COSTCO WHOLESALE CORP /NEW,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CPAY,1175454,"CORPAY, INC.",sec_company_tickers.json,high,2024-03-25,2026-11-28
+CPB,16732,CAMPBELL'S Co,sec_company_tickers.json,high,2022-03-07,2026-06-19
+CPRT,900075,COPART INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CPT,906345,CAMDEN PROPERTY TRUST,sec_company_tickers.json,high,2022-04-04,2026-11-28
+CRH,849395,CRH PUBLIC LTD CO,sec_company_tickers.json,high,2025-12-22,2026-11-28
+CRL,1100682,"CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+CRM,1108524,"Salesforce, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+CRWD,1535527,"CrowdStrike Holdings, Inc.",sec_company_tickers.json,high,2024-06-23,2026-11-28
+CSCO,858877,"CISCO SYSTEMS, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+CSGP,1057352,"COSTAR GROUP, INC.",sec_company_tickers.json,high,2022-09-19,2026-11-28
+CSX,277948,CSX CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CTAS,723254,CINTAS CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CTLT,1596783,"Catalent, Inc.",sec_submissions,high,2022-03-07,2024-12-18
+CTRA,858470,Coterra Energy Inc.,sec_submissions,high,2022-03-07,2026-05-06
+CTSH,1058290,COGNIZANT TECHNOLOGY SOLUTIONS CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CTVA,1755672,"Corteva, Inc.",sec_company_tickers.json,high,2022-03-07,2026-10-07
+CTXS,877890,CITRIX SYSTEMS INC,sec_submissions,high,2022-03-07,2022-09-19
+CVNA,1690820,CARVANA CO.,sec_company_tickers.json,high,2025-12-22,2026-11-28
+CVS,64803,CVS HEALTH Corp,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CVX,93410,CHEVRON CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+CZR,1590895,"Caesars Entertainment, Inc.",sec_company_tickers.json,high,2022-03-07,2025-09-22
+D,715957,"DOMINION ENERGY, INC",sec_company_tickers.json,high,2022-03-07,2026-11-28
+DAL,27904,"DELTA AIR LINES, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+DASH,1792789,"DoorDash, Inc.",sec_company_tickers.json,high,2025-03-24,2026-11-28
+DAY,1725057,"Dayforce, Inc.",sec_submissions,high,2024-02-01,2026-02-05
+DD,1666700,"DuPont de Nemours, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+DDOG,1561550,"Datadog, Inc.",sec_company_tickers.json,high,2025-07-09,2026-11-28
+DE,315189,DEERE & CO,sec_company_tickers.json,high,2022-03-07,2026-11-28
+DECK,910521,DECKERS OUTDOOR CORP,sec_company_tickers.json,high,2024-03-18,2026-11-28
+DELL,1571996,Dell Technologies Inc.,sec_company_tickers.json,high,2024-09-22,2026-11-28
+DFS,1393612,Discover Financial Services,sec_submissions,high,2022-03-07,2025-05-17
+DG,29534,DOLLAR GENERAL CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+DGX,1022079,QUEST DIAGNOSTICS INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+DHI,882184,HORTON D R INC /DE/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+DHR,313616,DANAHER CORP /DE/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+DIS,1744489,Walt Disney Co,sec_company_tickers.json,high,2022-03-07,2026-11-28
+DISCA,1437107,"Warner Bros. Discovery, Inc.",sec_submissions,high,2022-03-07,2022-04-04
+DISCK,1437107,"Warner Bros. Discovery, Inc.",sec_submissions,high,2022-03-07,2022-04-04
+DISH,1001082,DISH Network CORP,sec_submissions,high,2022-03-07,2023-06-19
+DLR,1297996,"DIGITAL REALTY TRUST, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+DLTR,935703,"DOLLAR TREE, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+DOC,765880,"HEALTHPEAK PROPERTIES, INC.",sec_company_tickers.json,high,2024-03-04,2026-11-28
+DOV,29905,DOVER Corp,sec_company_tickers.json,high,2022-03-07,2026-11-28
+DOW,1751788,DOW INC.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+DPZ,1286681,DOMINOS PIZZA INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+DRE,783280,DUKE REALTY CORP,sec_submissions,high,2022-03-07,2022-09-19
+DRI,940944,DARDEN RESTAURANTS INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+DTE,936340,DTE ENERGY CO,sec_company_tickers.json,high,2022-03-07,2026-11-28
+DUK,1326160,Duke Energy CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+DVA,927066,DAVITA INC.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+DVN,1090012,DEVON ENERGY CORP/DE,sec_company_tickers.json,high,2022-03-07,2026-11-28
+DXC,1688568,DXC Technology Co,sec_company_tickers.json,high,2022-03-07,2023-10-05
+DXCM,1093557,DEXCOM INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+EA,712515,ELECTRONIC ARTS INC.,sec_submissions,high,2022-03-07,2026-08-05
+EBAY,1065088,EBAY INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ECHO,1415404,EchoStar CORP,sec_company_tickers.json,high,2026-06-24,2026-11-28
+ECL,31462,ECOLAB INC.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ED,1047862,CONSOLIDATED EDISON INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+EFX,33185,EQUIFAX INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+EG,1095073,"EVEREST GROUP, LTD.",sec_company_tickers.json,high,2023-07-10,2026-11-28
+EIX,827052,EDISON INTERNATIONAL,sec_company_tickers.json,high,2022-03-07,2026-11-28
+EL,1001250,ESTEE LAUDER COMPANIES INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ELV,1156039,"Elevance Health, Inc.",sec_company_tickers.json,high,2022-06-28,2026-11-28
+EME,105634,"EMCOR Group, Inc.",sec_company_tickers.json,high,2025-09-06,2026-11-28
+EMN,915389,EASTMAN CHEMICAL CO,sec_company_tickers.json,high,2022-03-07,2025-11-05
+EMR,32604,EMERSON ELECTRIC CO,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ENPH,1463101,"Enphase Energy, Inc.",sec_company_tickers.json,high,2022-03-07,2025-09-22
+EOG,821189,EOG RESOURCES INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+EPAM,1352010,"EPAM Systems, Inc.",sec_company_tickers.json,high,2022-03-07,2026-06-03
+EQIX,1101239,EQUINIX INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+EQR,906107,"Equity Residential (now Vivmark Residential, merger 2026-08)",sec_filing_0001193125-25-081531+marketbeat,medium,2022-03-07,2026-08-18
+EQT,33213,EQT Corp,sec_company_tickers.json,high,2022-10-03,2026-11-28
+ERIE,922621,ERIE INDEMNITY CO,sec_company_tickers.json,high,2024-09-22,2026-11-28
+ES,72741,EVERSOURCE ENERGY,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ESS,920522,"ESSEX PROPERTY TRUST, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+ETN,1551182,Eaton Corp plc,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ETR,65984,ENTERGY CORP /DE/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ETSY,1370637,ETSY INC,sec_company_tickers.json,high,2022-03-07,2024-09-21
+EVRG,1711269,"Evergy, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+EW,1099800,Edwards Lifesciences Corp,sec_company_tickers.json,high,2022-03-07,2026-11-28
+EXC,1109357,EXELON CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+EXE,895126,EXPAND ENERGY Corp,sec_company_tickers.json,high,2025-03-24,2026-11-28
+EXPD,746515,EXPEDITORS INTERNATIONAL OF WASHINGTON INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+EXPE,1324424,"Expedia Group, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+EXR,1289490,Extra Space Storage Inc.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+F,37996,FORD MOTOR CO,sec_company_tickers.json,high,2022-03-07,2026-11-28
+FANG,1539838,"Diamondback Energy, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+FAST,815556,FASTENAL CO,sec_company_tickers.json,high,2022-03-07,2026-11-28
+FB,1326801,"Meta Platforms, Inc.",sec_via_alias_META,medium,2022-03-07,2022-06-08
+FBHS,,,,unmapped,2022-03-07,2022-11-08
+FCX,831259,FREEPORT-MCMORAN INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+FDS,1013237,FACTSET RESEARCH SYSTEMS INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+FDX,1048911,FEDEX CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+FDXF,2082247,"FedEx Freight Holding Company, Inc.",sec_company_tickers.json,high,2026-06-01,2026-11-28
+FE,1031296,FIRSTENERGY CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+FERG,2011641,Ferguson Enterprises Inc. /DE/,sec_company_tickers.json,high,2026-08-05,2026-11-28
+FFIV,1048695,"F5, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+FI,798354,FISERV INC,sec_via_alias_FISV,medium,2023-06-07,2025-11-11
+FICO,814547,FAIR ISAAC CORP,sec_company_tickers.json,high,2023-03-20,2026-11-28
+FIS,1136893,"Fidelity National Information Services, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+FISV,798354,FISERV INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+FITB,35527,FIFTH THIRD BANCORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+FIX,1035983,COMFORT SYSTEMS USA INC,sec_company_tickers.json,high,2025-12-22,2026-11-28
+FLEX,866374,FLEX LTD.,sec_company_tickers.json,high,2026-06-20,2026-11-28
+FLT,1175454,"CORPAY, INC.",sec_submissions_name_changed,medium,2022-03-07,2024-03-25
+FMC,37785,FMC CORP,sec_company_tickers.json,high,2022-03-07,2025-03-25
+FOX,1754301,Fox Corp,sec_company_tickers.json,high,2022-03-07,2026-11-28
+FOXA,1754301,Fox Corp,sec_company_tickers.json,high,2022-03-07,2026-11-28
+FRC,1132979,FIRST REPUBLIC BANK,sec_filing_0000904454-17-000183,high,2022-03-07,2023-03-20
+FRT,34903,FEDERAL REALTY INVESTMENT TRUST,sec_company_tickers.json,high,2022-03-07,2026-11-28
+FSLR,1274494,"FIRST SOLAR, INC.",sec_company_tickers.json,high,2022-12-19,2026-11-28
+FTNT,1262039,"Fortinet, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+FTV,1659166,Fortive Corp,sec_company_tickers.json,high,2022-03-07,2026-11-28
+GD,40533,GENERAL DYNAMICS CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+GDDY,1609711,GoDaddy Inc.,sec_company_tickers.json,high,2024-06-23,2026-11-28
+GE,40545,GENERAL ELECTRIC CO,sec_company_tickers.json,high,2022-03-07,2026-11-28
+GEHC,1932393,GE HealthCare Technologies Inc.,sec_company_tickers.json,high,2023-01-04,2026-11-28
+GEN,849399,Gen Digital Inc.,sec_company_tickers.json,high,2022-11-08,2026-11-28
+GEV,1996810,GE Vernova Inc.,sec_company_tickers.json,high,2024-04-02,2026-11-28
+GILD,882095,"GILEAD SCIENCES, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+GIS,40704,GENERAL MILLS INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+GL,320335,GLOBE LIFE INC.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+GLW,24741,CORNING INC /NY,sec_company_tickers.json,high,2022-03-07,2026-11-28
+GM,1467858,General Motors Co,sec_company_tickers.json,high,2022-03-07,2026-11-28
+GNRC,1474735,GENERAC HOLDINGS INC.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+GOOG,1652044,Alphabet Inc.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+GOOGL,1652044,Alphabet Inc.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+GPC,40987,GENUINE PARTS CO,sec_company_tickers.json,high,2022-03-07,2026-11-28
+GPN,1123360,GLOBAL PAYMENTS INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+GRMN,1121788,GARMIN LTD,sec_company_tickers.json,high,2022-03-07,2026-11-28
+GS,886982,GOLDMAN SACHS GROUP INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+GWW,277135,"W.W. GRAINGER, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+HAL,45012,HALLIBURTON CO,sec_company_tickers.json,high,2022-03-07,2026-11-28
+HAS,46080,"HASBRO, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+HBAN,49196,HUNTINGTON BANCSHARES INC /MD/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+HCA,860730,"HCA Healthcare, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+HD,354950,"HOME DEPOT, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+HES,4447,HESS CORP,sec_submissions,high,2022-03-07,2025-07-22
+HIG,874766,"HARTFORD INSURANCE GROUP, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+HII,1501585,"HUNTINGTON INGALLS INDUSTRIES, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+HLT,1585689,Hilton Worldwide Holdings Inc.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+HOLX,859737,HOLOGIC INC,sec_submissions,high,2022-03-07,2026-04-08
+HON,773840,HONEYWELL INTERNATIONAL INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+HONA,2089271,Honeywell Aerospace Inc.,sec_company_tickers.json,high,2026-06-29,2026-11-28
+HOOD,1783879,"Robinhood Markets, Inc.",sec_company_tickers.json,high,2025-09-06,2026-11-28
+HPE,1645590,Hewlett Packard Enterprise Co,sec_company_tickers.json,high,2022-03-07,2026-11-28
+HPQ,47217,HP INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+HRL,48465,HORMEL FOODS CORP /DE/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+HSIC,1000228,HENRY SCHEIN INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+HST,1070750,"HOST HOTELS & RESORTS, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+HSY,47111,HERSHEY CO,sec_company_tickers.json,high,2022-03-07,2026-11-28
+HUBB,48898,HUBBELL INC,sec_company_tickers.json,high,2023-10-18,2026-11-28
+HUM,49071,HUMANA INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+HWM,4281,Howmet Aerospace Inc.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+IBKR,1381197,"Interactive Brokers Group, Inc.",sec_company_tickers.json,high,2025-08-27,2026-11-28
+IBM,51143,INTERNATIONAL BUSINESS MACHINES CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ICE,1571949,"Intercontinental Exchange, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+IDXX,874716,IDEXX LABORATORIES INC /DE,sec_company_tickers.json,high,2022-03-07,2026-11-28
+IEX,832101,IDEX CORP /DE/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+IFF,51253,INTERNATIONAL FLAVORS & FRAGRANCES INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ILMN,1110803,"ILLUMINA, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+INCY,879169,INCYTE CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+INTC,50863,INTEL CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+INTU,896878,INTUIT INC.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+INVH,1687229,Invitation Homes Inc.,sec_company_tickers.json,high,2022-09-19,2026-11-28
+IP,51434,INTERNATIONAL PAPER CO /NEW/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+IPG,51644,"INTERPUBLIC GROUP OF COMPANIES, INC.",sec_submissions,high,2022-03-07,2025-11-29
+IPGP,1111928,IPG PHOTONICS CORP,sec_company_tickers.json,high,2022-03-07,2022-06-09
+IQV,1478242,IQVIA HOLDINGS INC.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+IR,1699150,Ingersoll Rand Inc.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+IRM,1020569,IRON MOUNTAIN INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ISRG,1035267,INTUITIVE SURGICAL INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+IT,749251,GARTNER INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ITW,49826,ILLINOIS TOOL WORKS INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+IVZ,914208,Invesco Ltd.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+J,52988,JACOBS SOLUTIONS INC.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+JBHT,728535,HUNT J B TRANSPORT SERVICES INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+JBL,898293,JABIL INC,sec_company_tickers.json,high,2023-12-17,2026-11-28
+JCI,833444,Johnson Controls International plc,sec_company_tickers.json,high,2022-03-07,2026-11-28
+JKHY,779152,JACK HENRY & ASSOCIATES INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+JNJ,200406,JOHNSON & JOHNSON,sec_company_tickers.json,high,2022-03-07,2026-11-28
+JNPR,1043604,JUNIPER NETWORKS INC,sec_submissions,high,2022-03-07,2025-07-03
+JPM,19617,JPMORGAN CHASE & CO,sec_company_tickers.json,high,2022-03-07,2026-11-28
+K,55067,KELLANOVA,sec_submissions_name_changed,medium,2022-03-07,2025-12-12
+KDP,1418135,Keurig Dr Pepper Inc.,sec_company_tickers.json,high,2022-06-21,2026-11-28
+KEY,91576,KEYCORP /NEW/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+KEYS,1601046,"Keysight Technologies, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+KHC,1637459,Kraft Heinz Co,sec_company_tickers.json,high,2022-03-07,2026-11-28
+KIM,879101,KIMCO REALTY CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+KKR,1404912,KKR & Co. Inc.,sec_company_tickers.json,high,2024-06-23,2026-11-28
+KLAC,319201,KLA CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+KMB,55785,KIMBERLY CLARK CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+KMI,1506307,"KINDER MORGAN, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+KMX,1170010,CARMAX INC,sec_company_tickers.json,high,2022-03-07,2025-10-31
+KO,21344,COCA COLA CO,sec_company_tickers.json,high,2022-03-07,2026-11-28
+KR,56873,KROGER CO,sec_company_tickers.json,high,2022-03-07,2026-11-28
+KVUE,1944048,Kenvue Inc.,sec_submissions,high,2023-08-25,2026-11-04
+L,60086,LOEWS CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+LDOS,1336920,"Leidos Holdings, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+LEN,920760,LENNAR CORP /NEW/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+LH,920148,LABCORP HOLDINGS INC.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+LHX,202058,"L3HARRIS TECHNOLOGIES, INC. /DE/",sec_company_tickers.json,high,2022-03-07,2026-11-28
+LII,1069202,LENNOX INTERNATIONAL INC,sec_company_tickers.json,high,2024-12-23,2026-11-28
+LIN,1707925,LINDE PLC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+LITE,1633978,Lumentum Holdings Inc.,sec_company_tickers.json,high,2026-03-23,2026-11-28
+LKQ,1065696,LKQ CORP,sec_company_tickers.json,high,2022-03-07,2025-12-23
+LLY,59478,ELI LILLY & Co,sec_company_tickers.json,high,2022-03-07,2026-11-28
+LMT,936468,LOCKHEED MARTIN CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+LNC,59558,LINCOLN NATIONAL CORP,sec_company_tickers.json,high,2022-03-07,2023-09-17
+LNT,352541,ALLIANT ENERGY CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+LOW,60667,LOWES COMPANIES INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+LRCX,707549,LAM RESEARCH CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+LULU,1397187,lululemon athletica inc.,sec_company_tickers.json,high,2023-10-18,2026-11-28
+LUMN,18926,"Lumen Technologies, Inc.",sec_company_tickers.json,high,2022-03-07,2023-03-15
+LUV,92380,SOUTHWEST AIRLINES CO,sec_company_tickers.json,high,2022-03-07,2026-11-28
+LVS,1300514,LAS VEGAS SANDS CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+LW,1679273,"Lamb Weston Holdings, Inc.",sec_company_tickers.json,high,2022-03-07,2026-03-24
+LYB,1489393,LyondellBasell Industries N.V.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+LYV,1335258,"Live Nation Entertainment, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+MA,1141391,Mastercard Inc,sec_company_tickers.json,high,2022-03-07,2026-11-28
+MAA,912595,MID AMERICA APARTMENT COMMUNITIES INC.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+MAR,1048286,MARRIOTT INTERNATIONAL INC /MD/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+MAS,62996,MASCO CORP /DE/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+MCD,63908,MCDONALDS CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+MCHP,827054,MICROCHIP TECHNOLOGY INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+MCK,927653,MCKESSON CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+MCO,1059556,MOODYS CORP /DE/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+MDLZ,1103982,"Mondelez International, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+MDT,1613103,Medtronic plc,sec_company_tickers.json,high,2022-03-07,2026-11-28
+MET,1099219,METLIFE INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+META,1326801,"Meta Platforms, Inc.",sec_company_tickers.json,high,2022-06-09,2026-11-28
+MGM,789570,MGM Resorts International,sec_company_tickers.json,high,2022-03-07,2026-11-28
+MHK,851968,MOHAWK INDUSTRIES INC,sec_company_tickers.json,high,2022-03-07,2025-12-23
+MKC,63754,MCCORMICK & CO INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+MKTX,1278021,MARKETAXESS HOLDINGS INC,sec_company_tickers.json,high,2022-03-07,2025-09-22
+MLM,916076,MARTIN MARIETTA MATERIALS INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+MMC,62709,"MARSH & MCLENNAN COMPANIES, INC.",sec_submissions,high,2022-03-07,2026-01-14
+MMM,66740,3M CO,sec_company_tickers.json,high,2022-03-07,2026-11-28
+MNST,865752,Monster Beverage Corp,sec_company_tickers.json,high,2022-03-07,2026-11-28
+MO,764180,"ALTRIA GROUP, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+MOH,1179929,"MOLINA HEALTHCARE, INC.",sec_company_tickers.json,high,2022-03-07,2026-03-24
+MOS,1285785,MOSAIC CO,sec_company_tickers.json,high,2022-03-07,2026-11-28
+MPC,1510295,Marathon Petroleum Corp,sec_company_tickers.json,high,2022-03-07,2026-11-28
+MPWR,1280452,"MONOLITHIC POWER SYSTEMS, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+MRK,310158,"Merck & Co., Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+MRNA,1682852,"Moderna, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+MRO,,,,unmapped,2022-03-07,2024-11-23
+MRSH,62709,"MARSH & MCLENNAN COMPANIES, INC.",sec_company_tickers.json,high,2026-01-14,2026-11-28
+MRVL,1835632,"Marvell Technology, Inc.",sec_company_tickers.json,high,2026-06-20,2026-11-28
+MS,895421,MORGAN STANLEY,sec_company_tickers.json,high,2022-03-07,2026-11-28
+MSCI,1408198,MSCI Inc.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+MSFT,789019,MICROSOFT CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+MSI,68505,"Motorola Solutions, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+MTB,36270,M&T BANK CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+MTCH,891103,"Match Group, Inc.",sec_company_tickers.json,high,2022-03-07,2026-03-24
+MTD,1037646,METTLER TOLEDO INTERNATIONAL INC/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+MU,723125,MICRON TECHNOLOGY INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+NCLH,1513761,Norwegian Cruise Line Holdings Ltd.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+NDAQ,1120193,"NASDAQ, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+NDSN,72331,NORDSON CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+NEE,753308,NEXTERA ENERGY INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+NEM,1164727,NEWMONT Corp /DE/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+NFLX,1065280,NETFLIX INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+NI,1111711,NISOURCE INC.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+NKE,320187,"NIKE, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+NLOK,849399,Gen Digital Inc.,sec_submissions_name_changed,medium,2022-03-07,2022-11-01
+NLSN,1492633,Nielsen Holdings plc,sec_submissions,high,2022-03-07,2022-10-03
+NOC,1133421,NORTHROP GRUMMAN CORP /DE/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+NOW,1373715,"ServiceNow, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+NRG,1013871,"NRG ENERGY, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+NSC,702165,NORFOLK SOUTHERN CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+NTAP,1002047,"NetApp, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+NTRS,73124,NORTHERN TRUST CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+NUE,73309,NUCOR CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+NVDA,1045810,NVIDIA CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+NVR,906163,NVR INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+NWL,814453,NEWELL BRANDS INC.,sec_company_tickers.json,high,2022-03-07,2023-09-17
+NWS,1564708,NEWS CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+NWSA,1564708,NEWS CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+NXPI,1413447,NXP Semiconductors N.V.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+O,726728,REALTY INCOME CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ODFL,878927,"OLD DOMINION FREIGHT LINE, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+OGN,1821825,Organon & Co.,sec_company_tickers.json,high,2022-03-07,2023-10-17
+OKE,1039684,ONEOK INC /NEW/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+OKTA,1660134,"Okta, Inc.",sec_company_tickers.json,high,2026-11-05,2026-11-28
+OMC,29989,OMNICOM GROUP INC.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ON,1097864,ON SEMICONDUCTOR CORP,sec_company_tickers.json,high,2022-06-21,2026-11-28
+ORCL,1341439,ORACLE CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ORLY,898173,O REILLY AUTOMOTIVE INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+OTIS,1781335,Otis Worldwide Corp,sec_company_tickers.json,high,2022-03-07,2026-11-28
+OXY,797468,OCCIDENTAL PETROLEUM CORP /DE/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+P,1474432,"Everpure, Inc.",sec_company_tickers.json,high,2026-09-21,2026-11-28
+PANW,1327567,Palo Alto Networks Inc,sec_company_tickers.json,high,2023-06-03,2026-11-28
+PARA,1826011,"Parabolic Technologies, Inc.",sec_company_tickers.json,high,2022-03-07,2025-08-09
+PAYC,1590955,"Paycom Software, Inc.",sec_company_tickers.json,high,2022-03-07,2026-03-24
+PAYX,723531,PAYCHEX INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+PBCT,1378946,"People's United Financial, Inc.",sec_submissions,high,2022-03-07,2022-03-07
+PCAR,75362,PACCAR INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+PCG,1004980,PG&E Corp,sec_company_tickers.json,high,2022-10-03,2026-11-28
+PEAK,765880,"HEALTHPEAK PROPERTIES, INC.",sec_submissions,high,2022-03-07,2024-03-03
+PEG,788784,PUBLIC SERVICE ENTERPRISE GROUP INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+PENN,921738,"PENN Entertainment, Inc.",sec_company_tickers.json,high,2022-03-07,2022-06-28
+PEP,77476,PEPSICO INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+PFE,78003,PFIZER INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+PFG,1126328,PRINCIPAL FINANCIAL GROUP INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+PG,80424,PROCTER & GAMBLE Co,sec_company_tickers.json,high,2022-03-07,2026-11-28
+PGR,80661,PROGRESSIVE CORP/OH/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+PH,76334,Parker-Hannifin Corp,sec_company_tickers.json,high,2022-03-07,2026-11-28
+PHM,822416,PULTEGROUP INC/MI/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+PKG,75677,PACKAGING CORP OF AMERICA,sec_company_tickers.json,high,2022-03-07,2026-11-28
+PKI,31791,"REVVITY, INC.",sec_via_alias_RVTY,medium,2022-03-07,2023-05-17
+PLD,1045609,"Prologis, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+PLTR,1321655,Palantir Technologies Inc.,sec_company_tickers.json,high,2024-09-22,2026-11-28
+PM,1413329,Philip Morris International Inc.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+PNC,713676,"PNC FINANCIAL SERVICES GROUP, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+PNR,77360,PENTAIR plc,sec_company_tickers.json,high,2022-03-07,2026-11-28
+PNW,764622,PINNACLE WEST CAPITAL CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+PODD,1145197,INSULET CORP,sec_company_tickers.json,high,2023-03-15,2026-11-28
+POOL,945841,POOL CORP,sec_company_tickers.json,high,2022-03-07,2026-06-19
+PPG,79879,PPG INDUSTRIES INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+PPL,922224,PPL Corp,sec_company_tickers.json,high,2022-03-07,2026-11-28
+PRU,1137774,PRUDENTIAL FINANCIAL INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+PSA,1393311,Public Storage,sec_company_tickers.json,high,2022-03-07,2026-11-28
+PSKY,2041610,Skydance Corp (formerly Paramount Skydance Corp),sec_filing_0002041610-25-000029,high,2025-08-08,2026-10-07
+PSX,1534701,Phillips 66,sec_company_tickers.json,high,2022-03-07,2026-11-28
+PTC,857005,PTC INC.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+PVH,78239,PVH CORP. /DE/,sec_company_tickers.json,high,2022-03-07,2022-06-28
+PWR,1050915,"QUANTA SERVICES, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+PXD,1038357,PIONEER NATURAL RESOURCES CO,sec_submissions,high,2022-03-07,2024-05-03
+PYPL,1633917,"PayPal Holdings, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+Q,2058873,"Qnity Electronics, Inc.",sec_company_tickers.json,high,2025-11-03,2026-11-28
+QCOM,804328,QUALCOMM INC/DE,sec_company_tickers.json,high,2022-03-07,2026-11-28
+QRVO,1604778,"Qorvo, Inc.",sec_submissions,high,2022-03-07,2024-12-26
+RCL,884887,ROYAL CARIBBEAN CRUISES LTD,sec_company_tickers.json,high,2022-03-07,2026-11-28
+RDDT,1713445,"Reddit, Inc.",sec_company_tickers.json,high,2026-08-18,2026-11-28
+RE,1095073,"EVEREST GROUP, LTD.",sec_submissions,high,2022-03-07,2023-07-10
+REG,910606,REGENCY CENTERS CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+REGN,872589,"REGENERON PHARMACEUTICALS, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+RF,1281761,REGIONS FINANCIAL CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+RHI,315213,ROBERT HALF INC.,sec_company_tickers.json,high,2022-03-07,2024-06-22
+RJF,720005,RAYMOND JAMES FINANCIAL INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+RL,1037038,RALPH LAUREN CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+RMD,943819,RESMED INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ROK,1024478,"ROCKWELL AUTOMATION, INC",sec_company_tickers.json,high,2022-03-07,2026-11-28
+ROL,84839,ROLLINS INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ROP,882835,ROPER TECHNOLOGIES INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ROST,745732,"ROSS STORES, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+RSG,1060391,"REPUBLIC SERVICES, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+RTX,101829,RTX Corp,sec_company_tickers.json,high,2022-03-07,2026-11-28
+RVTY,31791,"REVVITY, INC.",sec_company_tickers.json,high,2023-05-16,2026-11-28
+SATS,1920406,"Strive, Inc.",sec_company_tickers.json,high,2026-03-23,2026-06-24
+SBAC,1034054,SBA COMMUNICATIONS CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+SBNY,,,,unmapped,2022-03-07,2023-01-04
+SBUX,829224,STARBUCKS CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+SCHW,316709,SCHWAB CHARLES CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+SEDG,1419612,"SOLAREDGE TECHNOLOGIES, INC.",sec_company_tickers.json,high,2022-03-07,2023-12-16
+SEE,1012100,SEALED AIR CORP/DE,sec_submissions,high,2022-03-07,2023-12-16
+SHW,89800,SHERWIN WILLIAMS CO,sec_company_tickers.json,high,2022-03-07,2026-11-28
+SIVB,719739,SVB FINANCIAL GROUP,sec_submissions,high,2022-03-07,2023-01-04
+SJM,91419,J M SMUCKER Co,sec_company_tickers.json,high,2022-03-07,2026-11-28
+SKYD,2041610,Skydance Corp,sec_company_tickers.json,high,2026-10-08,2026-11-28
+SLB,87347,SLB LIMITED/NV,sec_company_tickers.json,high,2022-03-07,2026-11-28
+SMCI,1375365,"Super Micro Computer, Inc.",sec_company_tickers.json,high,2024-03-18,2026-11-28
+SNA,91440,Snap-on Inc,sec_company_tickers.json,high,2022-03-07,2026-11-28
+SNDK,2023554,Sandisk Corp,sec_company_tickers.json,high,2025-11-28,2026-11-28
+SNPS,883241,SYNOPSYS INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+SO,92122,SOUTHERN CO,sec_company_tickers.json,high,2022-03-07,2026-11-28
+SOLS,2064953,Solstice Advanced Materials Inc.,sec_company_tickers.json,high,2025-10-30,2026-01-01
+SOLV,1964738,Solventum Corp,sec_company_tickers.json,high,2024-04-01,2026-11-28
+SPG,1063761,SIMON PROPERTY GROUP INC.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+SPGI,64040,S&P Global Inc.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+SRE,1032208,SEMPRA,sec_company_tickers.json,high,2022-03-07,2026-11-28
+STE,1757898,STERIS plc,sec_company_tickers.json,high,2022-03-07,2026-11-28
+STLD,1022671,STEEL DYNAMICS INC,sec_company_tickers.json,high,2022-12-22,2026-11-28
+STT,93751,STATE STREET CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+STX,1137789,Seagate Technology Holdings plc,sec_company_tickers.json,high,2022-03-07,2026-11-28
+STZ,16918,"CONSTELLATION BRANDS, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+SW,2005951,Smurfit Westrock plc,sec_company_tickers.json,high,2024-07-08,2026-11-28
+SWK,93556,"STANLEY BLACK & DECKER, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+SWKS,4127,"SKYWORKS SOLUTIONS, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+SYF,1601712,Synchrony Financial,sec_company_tickers.json,high,2022-03-07,2026-11-28
+SYK,310764,STRYKER CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+SYY,96021,SYSCO CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+T,732717,AT&T INC.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+TAP,24545,MOLSON COORS BEVERAGE CO,sec_company_tickers.json,high,2022-03-07,2026-09-20
+TDG,1260221,TransDigm Group INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+TDY,1094285,TELEDYNE TECHNOLOGIES INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+TECH,842023,BIO-TECHNE Corp,sec_company_tickers.json,high,2022-03-07,2026-11-28
+TEL,1385157,TE Connectivity plc,sec_company_tickers.json,high,2022-03-07,2026-11-28
+TER,97210,"TERADYNE, INC",sec_company_tickers.json,high,2022-03-07,2026-11-28
+TFC,92230,TRUIST FINANCIAL CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+TFX,96943,TELEFLEX INC,sec_company_tickers.json,high,2022-03-07,2025-03-25
+TGT,27419,TARGET CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+TJX,109198,TJX COMPANIES INC /DE/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+TKO,1973266,"TKO Group Holdings, Inc.",sec_company_tickers.json,high,2025-03-24,2026-11-28
+TMO,97745,THERMO FISHER SCIENTIFIC INC.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+TMUS,1283699,"T-Mobile US, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+TPL,1811074,Texas Pacific Land Corp,sec_company_tickers.json,high,2024-11-26,2026-11-28
+TPR,1116132,"TAPESTRY, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+TRGP,1389170,Targa Resources Corp.,sec_company_tickers.json,high,2022-10-12,2026-11-28
+TRMB,864749,TRIMBLE INC.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+TROW,1113169,PRICE T ROWE GROUP INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+TRV,86312,"TRAVELERS COMPANIES, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+TSCO,916365,TRACTOR SUPPLY CO /DE/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+TSLA,1318605,"Tesla, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+TSN,100493,"TYSON FOODS, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+TT,1466258,Trane Technologies plc,sec_company_tickers.json,high,2022-03-07,2026-11-28
+TTD,1671933,"Trade Desk, Inc.",sec_company_tickers.json,high,2025-07-18,2026-09-20
+TTWO,946581,TAKE TWO INTERACTIVE SOFTWARE INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+TWLO,1447669,TWILIO INC,sec_company_tickers.json,high,2026-10-08,2026-11-28
+TWTR,1418091,"TWITTER, INC.",sec_submissions,high,2022-03-07,2022-10-12
+TXN,97476,TEXAS INSTRUMENTS INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+TXT,217346,TEXTRON INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+TYL,860731,TYLER TECHNOLOGIES INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+UA,1336917,"Under Armour, Inc.",sec_company_tickers.json,high,2022-03-07,2022-06-09
+UAA,1336917,"Under Armour, Inc.",sec_company_tickers.json,high,2022-03-07,2022-06-09
+UAL,100517,"United Airlines Holdings, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+UBER,1543151,"Uber Technologies, Inc",sec_company_tickers.json,high,2023-12-17,2026-11-28
+UDR,74208,"UDR, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+UHS,352915,UNIVERSAL HEALTH SERVICES INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ULTA,1403568,"Ulta Beauty, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+UNH,731766,UNITEDHEALTH GROUP INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+UNP,100885,UNION PACIFIC CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+UPS,1090727,UNITED PARCEL SERVICE INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+URI,1067701,"UNITED RENTALS, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+USB,36104,US BANCORP DE,sec_company_tickers.json,high,2022-03-07,2026-11-28
+V,1403161,VISA INC.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+VEEV,1393052,VEEVA SYSTEMS INC,sec_company_tickers.json,high,2026-05-07,2026-11-28
+VFC,103379,V F CORP,sec_company_tickers.json,high,2022-03-07,2024-04-03
+VICI,1705696,VICI PROPERTIES INC.,sec_company_tickers.json,high,2022-06-08,2026-11-28
+VLO,1035002,VALERO ENERGY CORP/TX,sec_company_tickers.json,high,2022-03-07,2026-11-28
+VLTO,1967680,Veralto Corp,sec_company_tickers.json,high,2023-10-02,2026-11-28
+VMC,1396009,Vulcan Materials CO,sec_company_tickers.json,high,2022-03-07,2026-11-28
+VMRK,906107,VIVMARK RESIDENTIAL,sec_company_tickers.json,high,2026-08-18,2026-11-28
+VNO,899689,VORNADO REALTY TRUST,sec_company_tickers.json,high,2022-03-07,2022-12-22
+VRSK,1442145,"Verisk Analytics, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+VRSN,1014473,VERISIGN INC/CA,sec_company_tickers.json,high,2022-03-07,2026-11-28
+VRT,1674101,Vertiv Holdings Co,sec_company_tickers.json,high,2026-03-23,2026-11-28
+VRTX,875320,VERTEX PHARMACEUTICALS INC / MA,sec_company_tickers.json,high,2022-03-07,2026-11-28
+VST,1692819,Vistra Corp.,sec_company_tickers.json,high,2024-05-08,2026-11-28
+VTR,740260,"Ventas, Inc.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+VTRS,1792044,Viatris Inc,sec_company_tickers.json,high,2022-03-07,2026-11-28
+VYLR,2128626,Vylor Inc.,sec_company_tickers.json,high,2026-10-08,2026-11-28
+VZ,732712,VERIZON COMMUNICATIONS INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+WAB,943452,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+WAT,1000697,WATERS CORP /DE/,sec_company_tickers.json,high,2022-03-07,2026-11-28
+WBA,1618921,"Walgreens Boots Alliance, Inc.",sec_submissions,high,2022-03-07,2025-08-29
+WBD,1437107,"Warner Bros. Discovery, Inc.",sec_submissions,high,2022-04-11,2026-10-07
+WDAY,1327811,"Workday, Inc.",sec_company_tickers.json,high,2024-12-23,2026-11-28
+WDC,106040,WESTERN DIGITAL CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+WEC,783325,"WEC ENERGY GROUP, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+WELL,766704,WELLTOWER INC.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+WFC,72971,WELLS FARGO & COMPANY/MN,sec_company_tickers.json,high,2022-03-07,2026-11-28
+WHR,106640,WHIRLPOOL CORP /DE/,sec_company_tickers.json,high,2022-03-07,2024-03-17
+WM,823768,WASTE MANAGEMENT INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+WMB,107263,"WILLIAMS COMPANIES, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+WMT,104169,Walmart Inc.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+WRB,11544,BERKLEY W R CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+WRK,1732845,WestRock Co,sec_submissions,high,2022-03-07,2024-07-08
+WSM,719955,WILLIAMS SONOMA INC,sec_company_tickers.json,high,2025-03-24,2026-11-28
+WST,105770,WEST PHARMACEUTICAL SERVICES INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+WTW,1140536,WILLIS TOWERS WATSON PLC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+WY,106535,WEYERHAEUSER CO,sec_company_tickers.json,high,2022-03-07,2026-11-28
+WYNN,1174922,WYNN RESORTS LTD,sec_company_tickers.json,high,2022-03-07,2026-11-28
+XEL,72903,XCEL ENERGY INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+XOM,2115436,ExxonMobil Holdings Corp,sec_company_tickers.json,high,2022-03-07,2026-11-28
+XRAY,818479,DENTSPLY SIRONA Inc.,sec_company_tickers.json,high,2022-03-07,2024-04-03
+XYL,1524472,Xylem Inc.,sec_company_tickers.json,high,2022-03-07,2026-11-28
+XYZ,1512673,"Block, Inc.",sec_company_tickers.json,high,2025-07-23,2026-11-28
+YUM,1041061,YUM BRANDS INC,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ZBH,1136869,"ZIMMER BIOMET HOLDINGS, INC.",sec_company_tickers.json,high,2022-03-07,2026-11-28
+ZBRA,877212,ZEBRA TECHNOLOGIES CORP,sec_company_tickers.json,high,2022-03-07,2026-11-28
+ZION,109380,"ZIONS BANCORPORATION, NATIONAL ASSOCIATION /UT/",sec_company_tickers.json,high,2022-03-07,2024-03-17
+ZTS,1555280,Zoetis Inc.,sec_company_tickers.json,high,2022-03-07,2026-11-28
