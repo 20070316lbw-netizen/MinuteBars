@@ -1,0 +1,22 @@
+# Virtual env / build
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# Generated run state (machine-local, changes on every run)
+state.json
+logs/
+data/summary.csv
+
+# Downloaded price data: large Parquet files, re-downloadable via `minutebars update`
+data/*.parquet
+data/**/*.parquet
+data/reference/archive/
+
+# Keep the small reference snapshots tracked (explicitly un-ignored below
+# is not needed: only *.parquet under data/ is ignored, CSV/JSON stay tracked)

@@ -1,0 +1,54 @@
+{
+  "sp500_historical_components.csv": {
+    "description": "S&P 500 point-in-time membership snapshots (one row per index change)",
+    "source_repo": "fja05680/sp500",
+    "source_url": "https://raw.githubusercontent.com/fja05680/sp500/master/S%26P%20500%20Historical%20Components%20%26%20Changes%20(Updated).csv",
+    "license": "MIT",
+    "downloaded_at": "2026-12-01",
+    "repo_commit_sha": "a2430f2af0c79ddf0748e91de11bdeb1616ab5a7",
+    "repo_commit_date": "2026-09-07T14:56:49Z",
+    "repo_commit_message": "2026-09-07 update",
+    "file_sha256": "36326709d46d6cd25834de5df457b16f5f96fad3a06b9beac28f7b88aa0b0d54",
+    "data_date_range": "1996-01-02 to 2026-08-18",
+    "rows": 2720,
+    "note": "Event-dated snapshots, not daily rows. Snapshot for a date = last row at or before that date. File ends 2026-08-18, so Sep-Nov 2026 changes are supplemented by the chinobing file."
+  },
+  "sp500_historical_components_chinobing.csv": {
+    "description": "S&P 500 point-in-time membership snapshots (daily rows), supplement for post-2026-08-18 changes",
+    "source_repo": "chinobing/historical_sp500_constituents",
+    "source_url": "https://raw.githubusercontent.com/chinobing/historical_sp500_constituents/main/sp_500_historical_components.csv",
+    "license": "see repo LICENSE",
+    "downloaded_at": "2026-12-01",
+    "repo_commit_sha": "1a6839072b3b65f0a195df5eaa4c3c6a608fc2fe",
+    "repo_commit_date": "2026-12-01T01:23:19Z",
+    "file_sha256": "dfab19106443d716b38a94e85a071342a675238cd4f041b28bc801be5ec93f39",
+    "data_date_range": "1996-01-02 to 2026-12-01",
+    "rows": 3961,
+    "note": "Daily snapshots. One dirty value cleaned during union build: 'RVTY (Previously PKI)' -> 'RVTY'. Class-share tickers use hyphen form (BF-B) vs fja dot form (BF.B); both normalized to hyphen (HF format).",
+    "repo_commit_message": "Github SP500 Constituents Auto Renew at 2026-12-01 01:23"
+  },
+  "sp500_changes_since_1996.csv": {
+    "description": "S&P 500 add/remove change log (chinobing)",
+    "source_repo": "chinobing/historical_sp500_constituents",
+    "source_url": "https://raw.githubusercontent.com/chinobing/historical_sp500_constituents/main/sp500_changes_since_1996.csv",
+    "downloaded_at": "2026-12-01",
+    "repo_commit_sha": "1a6839072b3b65f0a195df5eaa4c3c6a608fc2fe",
+    "file_sha256": "86110237bf39d771a877094d9cf21dbd4002b1de0ae76f8c9ba4ab25122fddfc",
+    "data_date_range": "1996-01-22 to 2026-11-05",
+    "rows": 704,
+    "repo_commit_date": "2026-12-01T01:23:19Z",
+    "repo_commit_message": "Github SP500 Constituents Auto Renew at 2026-12-01 01:23"
+  },
+  "sp500_constituents_current.csv": {
+    "description": "Current S&P 500 list as of download date (chinobing)",
+    "source_repo": "chinobing/historical_sp500_constituents",
+    "source_url": "https://raw.githubusercontent.com/chinobing/historical_sp500_constituents/main/sp500_constituents.csv",
+    "downloaded_at": "2026-12-01",
+    "repo_commit_sha": "1a6839072b3b65f0a195df5eaa4c3c6a608fc2fe",
+    "file_sha256": "38e4469a8669b678d1051ab43c55fa4f6dfc0280cd76c659c6e233f18e7957da",
+    "data_date_range": "2026-12-01 to 2026-12-01",
+    "rows": 503,
+    "repo_commit_date": "2026-12-01T01:23:19Z",
+    "repo_commit_message": "Github SP500 Constituents Auto Renew at 2026-12-01 01:23"
+  }
+}

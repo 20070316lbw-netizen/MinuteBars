@@ -1,0 +1,144 @@
+# MinuteBars
+
+S&P 500 1-minute OHLCV (Clean) from the [HF Data Library](https://hfdatalibrary.com),
+with incremental updates and a point-in-time constituents list kept in the repo.
+
+## 口径 (scope, agreed 2026-12-01)
+
+| 项目 | 口径 |
+|---|---|
+| 标的 | S&P 500 成分股并集：2022-03-07 当天成分 + 到 2026-11-28 期间所有新加入的公司，共 **604 个代码**（`data/reference/membership_union.csv`），其中 536 个在 HF 库内，4 个走旧代码（如 FB→META），64 个不在 HF 库内（见 `status` / `missing_reason` 列） |
+| 时间 | **2022-03-07 至 2026-11-28**，1 分钟 OHLCV，Clean 版 |
+| 数据源 | HF Data Library，2022-03-07 之后全部来自 IEX Exchange HIST（IEX-only，约全市场成交量的 2–3%，是参考价不是全市场合并行情）。刻意从 2022-03-07 起，就是为了避开 2022-03-07 之前 PiTrading 合并行情的数据源断点，全程一个口径 |
+| 用途 | 学术研究。HF 数据 CC BY 4.0，仅供学术研究，不可用于交易 |
+
+## 快速开始
+
+```bash
+# 1. 安装 uv（官方脚本，装到 ~/.local/bin）
+curl -LsSf https://astral.sh/uv/install.sh | sh
+export PATH="$HOME/.local/bin:$PATH"
+
+# 2. 同步依赖（生成 .venv/）
+uv sync
+
+# 3. 看帮助
+uv run minutebars --help
+
+# 4. 注册免费 HF API Key（30 天过期，需定期换）
+#    https://hfdatalibrary.com/pages/account
+export HF_API_KEY='hfd_...'
+
+# 5. 增量更新价格数据（默认就是增量）
+uv run minutebars update
+```
+
+数据存在 `data/<TICKER>.parquet`（每个文件一个代码，Parquet 格式，`.gitignore`
+已排除，不进仓库）。`state.json` 记录每只代码上次跑到的最后日期和远端文件
+版本，下次运行时远端没变的文件直接跳过（零下载），变了的文件重下后只在本地
+追加新 Bar。注意：HF API 没有服务端日期过滤（官方文档原话：下载整只代码的
+全历史后本地切片），所以“增量”是指跳过未变文件 + 本地只追加新 Bar，不是指
+服务端只发新 Bar。
+
+## 命令
+
+```bash
+uv run minutebars update [--full] [--tickers AAPL,MSFT] [--limit N] [--api-key KEY]
+#   增量更新价格。--full 忽略 state.json 全量重下；--tickers 只跑指定代码。
+
+uv run minutebars update-constituents [--with-prices] [--dry-run]
+#   成分名单更新入口。重新从 fja05680/sp500 拉最新名单快照，重算并集，
+#   对比上次快照输出新增/剔除清单，更新 data/reference/ 里的快照和
+#   membership_union.csv。--dry-run 只读本地快照、不写盘、不联网。
+#   --with-prices 会随后跑一次增量价格更新；新加入的公司只补加入日
+#   之后的数据，不是从 2022-03-07 全补。
+#   也可以用：python -m minutebars update-constituents
+
+uv run minutebars validate
+#   不联网、不需要 Key。按本地 Parquet 文件重写 data/summary.csv，
+#   报告每只代码的实际行数和日期范围。
+```
+
+## 历史名单保存在仓库里
+
+`data/reference/` 下的文件是提交进仓库的（小文件，CSV/JSON）：
+
+- `sp500_historical_components.csv` — fja05680/sp500 时点快照（MIT），
+  1996-01-02 至 2026-08-18，2,720 行，快照日期 2026-12-01
+- `sp500_historical_components_chinobing.csv` — chinobing 每日快照，
+  1996-01-02 至 2026-12-01，3,961 行，补 fja 文件 2026-09 之后的变化
+- `sp500_changes_since_1996.csv` — chinobing 加/减变更日志，704 行
+- `sp500_constituents_current.csv` — 2026-12-01 当天名单，503 家
+- `membership_union.csv` — 由上面快照算出的并集，604 个代码
+- `SOURCES.json` — 每个快照的来源 URL、仓库 commit、sha256、日期范围
+- `hf_symbols.json` — HF 公开 `/v1/symbols` 列表（2026-11-28 版，1,253 只）
+
+`update-constituents` 每次重拉快照前会先把旧快照存到
+`data/reference/archive/`（`.gitignore` 已排除，不进仓库）。
+
+## HF API Key 阻塞现状
+
+**当前状态：`blocked_no_api_key`，价格数据 0 行。** 2026-12-01 实测：
+
+- `GET /v1/symbols` 是公开的，不用 Key，能拿到 1,253 只代码的
+  `last_modified` / `size_bytes`（已存为 `data/reference/hf_symbols.json`）。
+- `GET /v1/bars/AAPL?version=clean` 不带 Key 返回 **HTTP 401**：
+  `Authentication required. Provide your API key in the X-API-Key header
+  (or log in). Get a key at https://hfdatalibrary.com/pages/account`。
+- 没有 Key 时 `minutebars update` 明确报错退出（exit 2），不编造数据，
+  `data/summary.csv` 里对应行就是 `blocked_no_api_key`。
+
+解决办法：去 <https://hfdatalibrary.com/pages/account> 免费注册
+（姓名、邮箱、密码、机构、国家、角色，不用信用卡），Key 形如 `hfd_...`，
+每 30 天过期，到期重新注册/刷新。拿到后 `export HF_API_KEY='hfd_...'` 再跑
+`minutebars update`。也可以用 `--api-key` 参数传入。
+
+**打包下载备选（未验证，不可直接用）：** HF 网站 Download 页有 S&P 500 /
+行业 Parquet 打包下载按钮，但 2026-12-01 检查页面源码发现，打包流程是向
+`/v1/download-token/{ticker}?version=&format=&timeframe=` 请求带签名的下载
+链接，需要登录后的 Bearer 会话——同样要账号，没有验证过的免账号打包 URL。
+代码里 `download.py:download_bundle()` 明确标了 TODO，调用就报错，不会假装
+已验证。如果以后确认了免账号的打包 URL，在那里实现即可。
+
+## 项目结构
+
+```
+MinuteBars/
+  pyproject.toml          # project.name=minutebars, requires-python>=3.12
+  uv.lock                 # uv lock 生成
+  .python-version         # 3.12
+  README.md
+  .gitignore              # data/*.parquet、.venv/、state.json、logs/ 等
+  src/minutebars/
+    __init__.py  __main__.py   # python -m minutebars 入口
+    cli.py         # click CLI: update / update-constituents / validate
+    config.py      # 窗口、路径、API 端点、Key 解析（HF_API_KEY / HF_DATA_API_KEY）
+    constituents.py # 时点名单 -> 并集、重拉快照、diff
+    download.py    # HF API 下载、重试、限速、--bundle TODO
+    incremental.py # state.json、跳过未变文件、本地只追加新 Bar
+    validate.py    # 本地 Parquet 覆盖校验、重写 data/summary.csv
+  data/reference/         # 提交进仓库的历史名单快照（见上）
+  data/                   # 运行时生成：<TICKER>.parquet、summary.csv（不进仓库）
+  tests/test_cli.py       # 不联网、不依赖 Key
+```
+
+## 验证（2026-12-01，uv 0.13.10，Python 3.12.3）
+
+```bash
+uv lock                 # Resolved 18 packages
+uv sync                 # 通过
+uv run minutebars --help
+uv run pytest -q        # 9 passed
+uv run minutebars update-constituents --dry-run
+#   union: 604 -> 604 tickers, new/dropped/joined/left 均为 0（本地快照已是最新）
+uv run minutebars update
+#   没有 HF_API_KEY 时 exit 2，报错 blocked_no_api_key（预期行为）
+uv run minutebars validate
+#   覆盖 0/604，total rows 0（价格数据尚未下载，Key 阻塞中）
+```
+
+## 引用
+
+- HF Data Library: Elkassabgi, A. (2026). HF Data Library: Free 1-Minute
+  Intraday U.S. Equity Data. Zenodo. https://doi.org/10.5281/zenodo.19501605
+- 成分名单：fja05680/sp500 (MIT), chinobing/historical_sp500_constituents

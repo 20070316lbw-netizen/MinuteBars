@@ -1,0 +1,6270 @@
+{
+  "count": 1253,
+  "symbols": [
+    {
+      "ticker": "A",
+      "size_bytes": 6428290,
+      "last_modified": "2026-11-28T08:50:18.178Z"
+    },
+    {
+      "ticker": "AA",
+      "size_bytes": 7061441,
+      "last_modified": "2026-11-28T08:50:17.501Z"
+    },
+    {
+      "ticker": "AAL",
+      "size_bytes": 6566627,
+      "last_modified": "2026-11-28T08:50:16.724Z"
+    },
+    {
+      "ticker": "AAP",
+      "size_bytes": 6511667,
+      "last_modified": "2026-11-28T08:50:16.962Z"
+    },
+    {
+      "ticker": "AAPL",
+      "size_bytes": 8310160,
+      "last_modified": "2026-11-28T08:50:42.868Z"
+    },
+    {
+      "ticker": "ABBV",
+      "size_bytes": 7454039,
+      "last_modified": "2026-11-28T08:50:39.627Z"
+    },
+    {
+      "ticker": "ABC",
+      "size_bytes": 2177595,
+      "last_modified": "2026-10-26T03:29:25.490Z"
+    },
+    {
+      "ticker": "ABMD",
+      "size_bytes": 1117577,
+      "last_modified": "2026-10-26T03:29:25.362Z"
+    },
+    {
+      "ticker": "ABNB",
+      "size_bytes": 7504134,
+      "last_modified": "2026-11-28T08:50:40.665Z"
+    },
+    {
+      "ticker": "ABT",
+      "size_bytes": 7064164,
+      "last_modified": "2026-11-28T08:50:36.520Z"
+    },
+    {
+      "ticker": "ACI",
+      "size_bytes": 5272754,
+      "last_modified": "2026-11-28T08:51:03.025Z"
+    },
+    {
+      "ticker": "ACN",
+      "size_bytes": 7750198,
+      "last_modified": "2026-11-28T08:51:01.265Z"
+    },
+    {
+      "ticker": "ADBE",
+      "size_bytes": 8632100,
+      "last_modified": "2026-11-28T08:51:01.902Z"
+    },
+    {
+      "ticker": "ADI",
+      "size_bytes": 7758307,
+      "last_modified": "2026-11-28T08:50:57.810Z"
+    },
+    {
+      "ticker": "ADM",
+      "size_bytes": 6790333,
+      "last_modified": "2026-11-28T08:51:23.458Z"
+    },
+    {
+      "ticker": "ADP",
+      "size_bytes": 6810499,
+      "last_modified": "2026-11-28T08:51:22.104Z"
+    },
+    {
+      "ticker": "ADRA",
+      "size_bytes": 11686,
+      "last_modified": "2026-10-26T03:29:31.035Z"
+    },
+    {
+      "ticker": "ADRE",
+      "size_bytes": 8542,
+      "last_modified": "2026-10-26T03:25:19.619Z"
+    },
+    {
+      "ticker": "ADS",
+      "size_bytes": 108335,
+      "last_modified": "2026-10-26T03:29:31.444Z"
+    },
+    {
+      "ticker": "ADSK",
+      "size_bytes": 7001578,
+      "last_modified": "2026-11-28T08:51:25.513Z"
+    },
+    {
+      "ticker": "ADT",
+      "size_bytes": 4335350,
+      "last_modified": "2026-11-28T08:51:19.845Z"
+    },
+    {
+      "ticker": "AEE",
+      "size_bytes": 5861101,
+      "last_modified": "2026-11-28T08:51:44.529Z"
+    },
+    {
+      "ticker": "AEP",
+      "size_bytes": 6613209,
+      "last_modified": "2026-11-28T08:51:42.710Z"
+    },
+    {
+      "ticker": "AES",
+      "size_bytes": 5826454,
+      "last_modified": "2026-11-28T08:51:47.334Z"
+    },
+    {
+      "ticker": "AFK",
+      "size_bytes": 139121,
+      "last_modified": "2026-11-28T08:51:29.688Z"
+    },
+    {
+      "ticker": "AFL",
+      "size_bytes": 6224622,
+      "last_modified": "2026-11-28T08:52:04.335Z"
+    },
+    {
+      "ticker": "AFRM",
+      "size_bytes": 7119923,
+      "last_modified": "2026-11-28T08:52:03.348Z"
+    },
+    {
+      "ticker": "AGG",
+      "size_bytes": 4125361,
+      "last_modified": "2026-11-28T08:52:05.060Z"
+    },
+    {
+      "ticker": "AGQ",
+      "size_bytes": 1867597,
+      "last_modified": "2026-11-28T08:51:37.980Z"
+    },
+    {
+      "ticker": "AIA",
+      "size_bytes": 704256,
+      "last_modified": "2026-11-28T08:52:17.144Z"
+    },
+    {
+      "ticker": "AIG",
+      "size_bytes": 6612002,
+      "last_modified": "2026-11-28T08:52:22.762Z"
+    },
+    {
+      "ticker": "AIV",
+      "size_bytes": 2965497,
+      "last_modified": "2026-11-28T08:52:17.570Z"
+    },
+    {
+      "ticker": "AIZ",
+      "size_bytes": 4777198,
+      "last_modified": "2026-11-28T08:51:50.429Z"
+    },
+    {
+      "ticker": "AJG",
+      "size_bytes": 6639475,
+      "last_modified": "2026-11-28T08:52:33.739Z"
+    },
+    {
+      "ticker": "AKAM",
+      "size_bytes": 6353851,
+      "last_modified": "2026-11-28T08:52:44.254Z"
+    },
+    {
+      "ticker": "ALB",
+      "size_bytes": 7532042,
+      "last_modified": "2026-11-28T08:52:34.731Z"
+    },
+    {
+      "ticker": "ALGN",
+      "size_bytes": 6877507,
+      "last_modified": "2026-11-28T08:52:07.956Z"
+    },
+    {
+      "ticker": "ALK",
+      "size_bytes": 6123010,
+      "last_modified": "2026-11-28T08:52:53.925Z"
+    },
+    {
+      "ticker": "ALL",
+      "size_bytes": 6576303,
+      "last_modified": "2026-11-28T08:53:05.793Z"
+    },
+    {
+      "ticker": "ALLE",
+      "size_bytes": 5554485,
+      "last_modified": "2026-11-28T08:52:54.344Z"
+    },
+    {
+      "ticker": "ALLY",
+      "size_bytes": 6351722,
+      "last_modified": "2026-11-28T08:52:28.885Z"
+    },
+    {
+      "ticker": "ALTR",
+      "size_bytes": 2594323,
+      "last_modified": "2026-10-26T03:29:48.832Z"
+    },
+    {
+      "ticker": "AMAT",
+      "size_bytes": 8558046,
+      "last_modified": "2026-11-28T08:53:18.878Z"
+    },
+    {
+      "ticker": "AMC",
+      "size_bytes": 5405714,
+      "last_modified": "2026-11-28T08:53:25.467Z"
+    },
+    {
+      "ticker": "AMCR",
+      "size_bytes": 5234792,
+      "last_modified": "2026-11-28T08:53:11.331Z"
+    },
+    {
+      "ticker": "AMCX",
+      "size_bytes": 3400216,
+      "last_modified": "2026-11-28T08:52:43.868Z"
+    },
+    {
+      "ticker": "AMD",
+      "size_bytes": 8671868,
+      "last_modified": "2026-11-28T08:53:40.547Z"
+    },
+    {
+      "ticker": "AME",
+      "size_bytes": 6137772,
+      "last_modified": "2026-11-28T08:53:43.318Z"
+    },
+    {
+      "ticker": "AMG",
+      "size_bytes": 4263827,
+      "last_modified": "2026-11-28T08:53:29.824Z"
+    },
+    {
+      "ticker": "AMGN",
+      "size_bytes": 7402580,
+      "last_modified": "2026-11-28T08:52:59.620Z"
+    },
+    {
+      "ticker": "AMP",
+      "size_bytes": 6284221,
+      "last_modified": "2026-11-28T08:54:02.266Z"
+    },
+    {
+      "ticker": "AMT",
+      "size_bytes": 6963720,
+      "last_modified": "2026-11-28T08:54:07.513Z"
+    },
+    {
+      "ticker": "AMWL",
+      "size_bytes": 1856642,
+      "last_modified": "2026-11-28T08:53:39.912Z"
+    },
+    {
+      "ticker": "AMZN",
+      "size_bytes": 8793908,
+      "last_modified": "2026-11-28T08:53:23.546Z"
+    },
+    {
+      "ticker": "AN",
+      "size_bytes": 5231872,
+      "last_modified": "2026-11-28T08:54:19.729Z"
+    },
+    {
+      "ticker": "ANET",
+      "size_bytes": 8284448,
+      "last_modified": "2026-11-28T08:54:31.746Z"
+    },
+    {
+      "ticker": "ANF",
+      "size_bytes": 6324649,
+      "last_modified": "2026-11-28T08:53:53.243Z"
+    },
+    {
+      "ticker": "ANSS",
+      "size_bytes": 4109298,
+      "last_modified": "2026-11-28T08:53:43.665Z"
+    },
+    {
+      "ticker": "ANTM",
+      "size_bytes": 637293,
+      "last_modified": "2026-10-26T03:29:56.537Z"
+    },
+    {
+      "ticker": "AON",
+      "size_bytes": 6432634,
+      "last_modified": "2026-11-28T08:54:38.103Z"
+    },
+    {
+      "ticker": "AOS",
+      "size_bytes": 5542238,
+      "last_modified": "2026-11-28T08:54:51.161Z"
+    },
+    {
+      "ticker": "APA",
+      "size_bytes": 6849410,
+      "last_modified": "2026-11-28T08:54:15.148Z"
+    },
+    {
+      "ticker": "APD",
+      "size_bytes": 6446318,
+      "last_modified": "2026-11-28T08:54:00.075Z"
+    },
+    {
+      "ticker": "APH",
+      "size_bytes": 7200855,
+      "last_modified": "2026-11-28T08:55:02.230Z"
+    },
+    {
+      "ticker": "APO",
+      "size_bytes": 7013964,
+      "last_modified": "2026-11-28T08:55:10.542Z"
+    },
+    {
+      "ticker": "APRN",
+      "size_bytes": 652038,
+      "last_modified": "2026-10-26T03:30:00.379Z"
+    },
+    {
+      "ticker": "APTV",
+      "size_bytes": 6684439,
+      "last_modified": "2026-11-28T08:54:39.345Z"
+    },
+    {
+      "ticker": "ARE",
+      "size_bytes": 6244227,
+      "last_modified": "2026-11-28T08:54:19.892Z"
+    },
+    {
+      "ticker": "ARKF",
+      "size_bytes": 1440351,
+      "last_modified": "2026-11-28T08:55:17.938Z"
+    },
+    {
+      "ticker": "ARKG",
+      "size_bytes": 4041621,
+      "last_modified": "2026-11-28T08:55:29.891Z"
+    },
+    {
+      "ticker": "ARKK",
+      "size_bytes": 6561970,
+      "last_modified": "2026-11-28T08:54:59.775Z"
+    },
+    {
+      "ticker": "ARKQ",
+      "size_bytes": 750590,
+      "last_modified": "2026-11-28T08:54:30.928Z"
+    },
+    {
+      "ticker": "ARKW",
+      "size_bytes": 1019869,
+      "last_modified": "2026-11-28T08:55:23.776Z"
+    },
+    {
+      "ticker": "ARKX",
+      "size_bytes": 866430,
+      "last_modified": "2026-11-28T08:55:39.160Z"
+    },
+    {
+      "ticker": "ARLO",
+      "size_bytes": 3669910,
+      "last_modified": "2026-11-28T08:55:18.835Z"
+    },
+    {
+      "ticker": "ARNC",
+      "size_bytes": 1365583,
+      "last_modified": "2026-10-26T03:30:07.850Z"
+    },
+    {
+      "ticker": "ARRY",
+      "size_bytes": 6036358,
+      "last_modified": "2026-11-28T08:54:45.113Z"
+    },
+    {
+      "ticker": "ASML",
+      "size_bytes": 8785622,
+      "last_modified": "2026-11-28T08:55:41.889Z"
+    },
+    {
+      "ticker": "ATO",
+      "size_bytes": 5267975,
+      "last_modified": "2026-11-28T08:55:51.877Z"
+    },
+    {
+      "ticker": "ATUS",
+      "size_bytes": 2927983,
+      "last_modified": "2026-10-26T03:30:14.199Z"
+    },
+    {
+      "ticker": "ATVI",
+      "size_bytes": 2369800,
+      "last_modified": "2026-10-26T03:30:14.460Z"
+    },
+    {
+      "ticker": "AUY",
+      "size_bytes": 910719,
+      "last_modified": "2026-10-26T03:30:14.146Z"
+    },
+    {
+      "ticker": "AVB",
+      "size_bytes": 5208669,
+      "last_modified": "2026-10-26T03:30:16.666Z"
+    },
+    {
+      "ticker": "AVGO",
+      "size_bytes": 10171550,
+      "last_modified": "2026-11-28T08:55:36.893Z"
+    },
+    {
+      "ticker": "AVTR",
+      "size_bytes": 6456837,
+      "last_modified": "2026-11-28T08:55:05.515Z"
+    },
+    {
+      "ticker": "AVY",
+      "size_bytes": 5068210,
+      "last_modified": "2026-11-28T08:55:59.972Z"
+    },
+    {
+      "ticker": "AWK",
+      "size_bytes": 5827710,
+      "last_modified": "2026-11-28T08:56:10.293Z"
+    },
+    {
+      "ticker": "AXON",
+      "size_bytes": 6932393,
+      "last_modified": "2026-11-28T08:55:57.374Z"
+    },
+    {
+      "ticker": "AXP",
+      "size_bytes": 7685256,
+      "last_modified": "2026-11-28T08:55:27.756Z"
+    },
+    {
+      "ticker": "AYX",
+      "size_bytes": 2446975,
+      "last_modified": "2026-10-26T03:30:33.203Z"
+    },
+    {
+      "ticker": "AZN",
+      "size_bytes": 6664261,
+      "last_modified": "2026-11-28T08:56:18.184Z"
+    },
+    {
+      "ticker": "AZO",
+      "size_bytes": 8770175,
+      "last_modified": "2026-11-28T08:56:30.160Z"
+    },
+    {
+      "ticker": "BA",
+      "size_bytes": 7587937,
+      "last_modified": "2026-11-28T08:56:17.080Z"
+    },
+    {
+      "ticker": "BABA",
+      "size_bytes": 7605374,
+      "last_modified": "2026-11-28T08:55:49.309Z"
+    },
+    {
+      "ticker": "BAC",
+      "size_bytes": 7218174,
+      "last_modified": "2026-11-28T08:56:41.081Z"
+    },
+    {
+      "ticker": "BAH",
+      "size_bytes": 5949123,
+      "last_modified": "2026-11-28T08:56:47.823Z"
+    },
+    {
+      "ticker": "BAX",
+      "size_bytes": 6836832,
+      "last_modified": "2026-11-28T08:56:39.297Z"
+    },
+    {
+      "ticker": "BB",
+      "size_bytes": 3748570,
+      "last_modified": "2026-11-28T08:56:08.685Z"
+    },
+    {
+      "ticker": "BBBY",
+      "size_bytes": 1693198,
+      "last_modified": "2026-10-26T03:30:40.639Z"
+    },
+    {
+      "ticker": "BBH",
+      "size_bytes": 130368,
+      "last_modified": "2026-11-28T08:56:52.337Z"
+    },
+    {
+      "ticker": "BBWI",
+      "size_bytes": 6671197,
+      "last_modified": "2026-11-28T08:57:07.676Z"
+    },
+    {
+      "ticker": "BBY",
+      "size_bytes": 6645814,
+      "last_modified": "2026-11-28T08:56:59.698Z"
+    },
+    {
+      "ticker": "BDTX",
+      "size_bytes": 2053515,
+      "last_modified": "2026-11-28T08:56:20.509Z"
+    },
+    {
+      "ticker": "BDX",
+      "size_bytes": 6677951,
+      "last_modified": "2026-11-28T08:57:07.260Z"
+    },
+    {
+      "ticker": "BEN",
+      "size_bytes": 5915688,
+      "last_modified": "2026-11-28T08:57:28.673Z"
+    },
+    {
+      "ticker": "BF-B",
+      "size_bytes": 6014655,
+      "last_modified": "2026-11-28T08:57:19.775Z"
+    },
+    {
+      "ticker": "BHF",
+      "size_bytes": 4119619,
+      "last_modified": "2026-11-28T08:56:34.044Z"
+    },
+    {
+      "ticker": "BIDU",
+      "size_bytes": 6439836,
+      "last_modified": "2026-11-28T08:57:31.967Z"
+    },
+    {
+      "ticker": "BIIB",
+      "size_bytes": 6586131,
+      "last_modified": "2026-11-28T08:57:53.394Z"
+    },
+    {
+      "ticker": "BIL",
+      "size_bytes": 1510288,
+      "last_modified": "2026-11-28T08:57:35.762Z"
+    },
+    {
+      "ticker": "BIO",
+      "size_bytes": 5115530,
+      "last_modified": "2026-11-28T08:56:49.702Z"
+    },
+    {
+      "ticker": "BIRD",
+      "size_bytes": 1618058,
+      "last_modified": "2026-11-28T08:57:47.250Z"
+    },
+    {
+      "ticker": "BITO",
+      "size_bytes": 4035233,
+      "last_modified": "2026-11-28T08:58:09.781Z"
+    },
+    {
+      "ticker": "BJ",
+      "size_bytes": 6116636,
+      "last_modified": "2026-11-28T08:57:48.976Z"
+    },
+    {
+      "ticker": "BJK",
+      "size_bytes": 47284,
+      "last_modified": "2026-10-26T03:30:48.940Z"
+    },
+    {
+      "ticker": "BK",
+      "size_bytes": 6831025,
+      "last_modified": "2026-11-28T08:57:07.291Z"
+    },
+    {
+      "ticker": "BKF",
+      "size_bytes": 79574,
+      "last_modified": "2026-11-28T06:46:04.117Z"
+    },
+    {
+      "ticker": "BKNG",
+      "size_bytes": 11209548,
+      "last_modified": "2026-11-28T08:58:06.391Z"
+    },
+    {
+      "ticker": "BKR",
+      "size_bytes": 6927555,
+      "last_modified": "2026-11-28T08:58:26.686Z"
+    },
+    {
+      "ticker": "BLK",
+      "size_bytes": 7796209,
+      "last_modified": "2026-11-28T08:58:10.390Z"
+    },
+    {
+      "ticker": "BLL",
+      "size_bytes": 295390,
+      "last_modified": "2026-10-26T03:30:52.779Z"
+    },
+    {
+      "ticker": "BLZE",
+      "size_bytes": 2523405,
+      "last_modified": "2026-11-28T08:57:23.940Z"
+    },
+    {
+      "ticker": "BMBL",
+      "size_bytes": 5190048,
+      "last_modified": "2026-11-28T08:58:33.472Z"
+    },
+    {
+      "ticker": "BMRN",
+      "size_bytes": 6145994,
+      "last_modified": "2026-11-28T08:58:48.968Z"
+    },
+    {
+      "ticker": "BMY",
+      "size_bytes": 7173004,
+      "last_modified": "2026-11-28T08:58:30.390Z"
+    },
+    {
+      "ticker": "BNO",
+      "size_bytes": 1226122,
+      "last_modified": "2026-11-28T08:57:31.562Z"
+    },
+    {
+      "ticker": "BOND",
+      "size_bytes": 847951,
+      "last_modified": "2026-11-28T08:58:43.222Z"
+    },
+    {
+      "ticker": "BOX",
+      "size_bytes": 5288355,
+      "last_modified": "2026-11-28T08:59:10.862Z"
+    },
+    {
+      "ticker": "BP",
+      "size_bytes": 6403903,
+      "last_modified": "2026-11-28T08:58:51.824Z"
+    },
+    {
+      "ticker": "BR",
+      "size_bytes": 5347260,
+      "last_modified": "2026-11-28T08:57:45.726Z"
+    },
+    {
+      "ticker": "BRF",
+      "size_bytes": 50168,
+      "last_modified": "2026-11-28T08:58:46.737Z"
+    },
+    {
+      "ticker": "BRK-B",
+      "size_bytes": 7818847,
+      "last_modified": "2026-11-28T08:59:32.595Z"
+    },
+    {
+      "ticker": "BRO",
+      "size_bytes": 6060631,
+      "last_modified": "2026-11-28T08:59:14.707Z"
+    },
+    {
+      "ticker": "BROS",
+      "size_bytes": 5578340,
+      "last_modified": "2026-11-28T08:58:04.175Z"
+    },
+    {
+      "ticker": "BSX",
+      "size_bytes": 7204931,
+      "last_modified": "2026-11-28T08:59:01.274Z"
+    },
+    {
+      "ticker": "BTU",
+      "size_bytes": 6036111,
+      "last_modified": "2026-11-28T08:59:53.292Z"
+    },
+    {
+      "ticker": "BURL",
+      "size_bytes": 6981406,
+      "last_modified": "2026-11-28T08:59:34.478Z"
+    },
+    {
+      "ticker": "BWA",
+      "size_bytes": 6087807,
+      "last_modified": "2026-11-28T08:58:22.804Z"
+    },
+    {
+      "ticker": "BWX",
+      "size_bytes": 702957,
+      "last_modified": "2026-11-28T08:59:14.957Z"
+    },
+    {
+      "ticker": "BWZ",
+      "size_bytes": 123950,
+      "last_modified": "2026-11-28T09:00:04.707Z"
+    },
+    {
+      "ticker": "BX",
+      "size_bytes": 7283171,
+      "last_modified": "2026-11-28T08:59:54.788Z"
+    },
+    {
+      "ticker": "BXP",
+      "size_bytes": 5779470,
+      "last_modified": "2026-11-28T08:58:42.343Z"
+    },
+    {
+      "ticker": "BYND",
+      "size_bytes": 4075924,
+      "last_modified": "2026-11-28T08:59:27.026Z"
+    },
+    {
+      "ticker": "C",
+      "size_bytes": 7465276,
+      "last_modified": "2026-11-28T09:00:19.815Z"
+    },
+    {
+      "ticker": "CAG",
+      "size_bytes": 6273835,
+      "last_modified": "2026-11-28T09:00:19.739Z"
+    },
+    {
+      "ticker": "CAH",
+      "size_bytes": 7029936,
+      "last_modified": "2026-11-28T08:59:01.885Z"
+    },
+    {
+      "ticker": "CAKE",
+      "size_bytes": 5344666,
+      "last_modified": "2026-11-28T08:59:42.061Z"
+    },
+    {
+      "ticker": "CAR",
+      "size_bytes": 5396775,
+      "last_modified": "2026-11-28T09:00:41.490Z"
+    },
+    {
+      "ticker": "CARR",
+      "size_bytes": 6862199,
+      "last_modified": "2026-11-28T09:00:46.685Z"
+    },
+    {
+      "ticker": "CARS",
+      "size_bytes": 3406747,
+      "last_modified": "2026-11-28T08:59:20.460Z"
+    },
+    {
+      "ticker": "CAT",
+      "size_bytes": 8688797,
+      "last_modified": "2026-11-28T09:00:03.253Z"
+    },
+    {
+      "ticker": "CB",
+      "size_bytes": 6908954,
+      "last_modified": "2026-11-28T09:01:00.455Z"
+    },
+    {
+      "ticker": "CBOE",
+      "size_bytes": 5993543,
+      "last_modified": "2026-11-28T09:01:07.219Z"
+    },
+    {
+      "ticker": "CBRE",
+      "size_bytes": 6225030,
+      "last_modified": "2026-11-28T08:59:37.488Z"
+    },
+    {
+      "ticker": "CCI",
+      "size_bytes": 6901635,
+      "last_modified": "2026-11-28T09:00:24.369Z"
+    },
+    {
+      "ticker": "CCJ",
+      "size_bytes": 6453729,
+      "last_modified": "2026-11-28T09:01:21.381Z"
+    },
+    {
+      "ticker": "CCL",
+      "size_bytes": 6999946,
+      "last_modified": "2026-11-28T09:01:26.773Z"
+    },
+    {
+      "ticker": "CDAY",
+      "size_bytes": 2542960,
+      "last_modified": "2026-10-26T03:31:16.617Z"
+    },
+    {
+      "ticker": "CDLX",
+      "size_bytes": 2636641,
+      "last_modified": "2026-11-28T08:59:53.330Z"
+    },
+    {
+      "ticker": "CDNS",
+      "size_bytes": 7561272,
+      "last_modified": "2026-11-28T09:00:46.514Z"
+    },
+    {
+      "ticker": "CDW",
+      "size_bytes": 6246150,
+      "last_modified": "2026-11-28T09:01:41.150Z"
+    },
+    {
+      "ticker": "CE",
+      "size_bytes": 6427961,
+      "last_modified": "2026-11-28T09:01:49.824Z"
+    },
+    {
+      "ticker": "CEG",
+      "size_bytes": 7641875,
+      "last_modified": "2026-11-28T09:00:09.160Z"
+    },
+    {
+      "ticker": "CERN",
+      "size_bytes": 245235,
+      "last_modified": "2026-10-26T03:31:17.987Z"
+    },
+    {
+      "ticker": "CF",
+      "size_bytes": 6609733,
+      "last_modified": "2026-11-28T09:01:06.345Z"
+    },
+    {
+      "ticker": "CFG",
+      "size_bytes": 6740505,
+      "last_modified": "2026-11-28T09:02:05.317Z"
+    },
+    {
+      "ticker": "CHD",
+      "size_bytes": 6041425,
+      "last_modified": "2026-11-28T09:02:11.703Z"
+    },
+    {
+      "ticker": "CHK",
+      "size_bytes": 3456275,
+      "last_modified": "2026-10-26T03:31:21.109Z"
+    },
+    {
+      "ticker": "CHKP",
+      "size_bytes": 5555832,
+      "last_modified": "2026-11-28T09:00:29.019Z"
+    },
+    {
+      "ticker": "CHPT",
+      "size_bytes": 4328195,
+      "last_modified": "2026-11-28T09:01:24.945Z"
+    },
+    {
+      "ticker": "CHRW",
+      "size_bytes": 6185284,
+      "last_modified": "2026-11-28T09:02:27.070Z"
+    },
+    {
+      "ticker": "CHTR",
+      "size_bytes": 7724386,
+      "last_modified": "2026-11-28T09:02:33.440Z"
+    },
+    {
+      "ticker": "CHWY",
+      "size_bytes": 6693158,
+      "last_modified": "2026-11-28T09:00:51.919Z"
+    },
+    {
+      "ticker": "CI",
+      "size_bytes": 6796153,
+      "last_modified": "2026-11-28T09:01:43.236Z"
+    },
+    {
+      "ticker": "CIEN",
+      "size_bytes": 7028996,
+      "last_modified": "2026-11-28T09:02:48.115Z"
+    },
+    {
+      "ticker": "CINF",
+      "size_bytes": 5032918,
+      "last_modified": "2026-11-28T09:02:52.542Z"
+    },
+    {
+      "ticker": "CL",
+      "size_bytes": 6736195,
+      "last_modified": "2026-11-28T09:01:10.938Z"
+    },
+    {
+      "ticker": "CLF",
+      "size_bytes": 6721990,
+      "last_modified": "2026-11-28T09:02:07.756Z"
+    },
+    {
+      "ticker": "CLNE",
+      "size_bytes": 3172729,
+      "last_modified": "2026-11-28T09:03:03.875Z"
+    },
+    {
+      "ticker": "CLX",
+      "size_bytes": 6296272,
+      "last_modified": "2026-11-28T09:03:10.591Z"
+    },
+    {
+      "ticker": "CMA",
+      "size_bytes": 5063152,
+      "last_modified": "2026-10-26T03:31:28.528Z"
+    },
+    {
+      "ticker": "CMCSA",
+      "size_bytes": 7049297,
+      "last_modified": "2026-11-28T09:01:34.505Z"
+    },
+    {
+      "ticker": "CME",
+      "size_bytes": 6958646,
+      "last_modified": "2026-11-28T09:02:32.325Z"
+    },
+    {
+      "ticker": "CMF",
+      "size_bytes": 709341,
+      "last_modified": "2026-11-28T09:03:12.802Z"
+    },
+    {
+      "ticker": "CMG",
+      "size_bytes": 9075691,
+      "last_modified": "2026-11-28T09:03:32.761Z"
+    },
+    {
+      "ticker": "CMI",
+      "size_bytes": 7142629,
+      "last_modified": "2026-11-28T09:01:56.044Z"
+    },
+    {
+      "ticker": "CMS",
+      "size_bytes": 6071421,
+      "last_modified": "2026-11-28T09:02:52.512Z"
+    },
+    {
+      "ticker": "CNC",
+      "size_bytes": 6857501,
+      "last_modified": "2026-11-28T09:03:30.509Z"
+    },
+    {
+      "ticker": "CNDT",
+      "size_bytes": 2385376,
+      "last_modified": "2026-11-28T09:03:47.983Z"
+    },
+    {
+      "ticker": "CNP",
+      "size_bytes": 6057632,
+      "last_modified": "2026-11-28T09:02:14.816Z"
+    },
+    {
+      "ticker": "COF",
+      "size_bytes": 7265315,
+      "last_modified": "2026-11-28T09:03:15.129Z"
+    },
+    {
+      "ticker": "COIN",
+      "size_bytes": 8388541,
+      "last_modified": "2026-11-28T09:03:55.996Z"
+    },
+    {
+      "ticker": "COO",
+      "size_bytes": 5959847,
+      "last_modified": "2026-11-28T09:04:03.165Z"
+    },
+    {
+      "ticker": "COP",
+      "size_bytes": 7312010,
+      "last_modified": "2026-11-28T09:02:35.991Z"
+    },
+    {
+      "ticker": "COST",
+      "size_bytes": 8506387,
+      "last_modified": "2026-11-28T09:03:36.384Z"
+    },
+    {
+      "ticker": "COTY",
+      "size_bytes": 4775180,
+      "last_modified": "2026-11-28T09:04:16.976Z"
+    },
+    {
+      "ticker": "COUP",
+      "size_bytes": 1631951,
+      "last_modified": "2026-10-26T03:31:39.942Z"
+    },
+    {
+      "ticker": "CPB",
+      "size_bytes": 6194228,
+      "last_modified": "2026-11-28T09:04:20.923Z"
+    },
+    {
+      "ticker": "CPER",
+      "size_bytes": 781539,
+      "last_modified": "2026-11-28T09:02:48.751Z"
+    },
+    {
+      "ticker": "CPRI",
+      "size_bytes": 5955166,
+      "last_modified": "2026-11-28T09:03:57.078Z"
+    },
+    {
+      "ticker": "CPRT",
+      "size_bytes": 6838946,
+      "last_modified": "2026-11-28T09:04:42.661Z"
+    },
+    {
+      "ticker": "CRL",
+      "size_bytes": 5975108,
+      "last_modified": "2026-11-28T09:04:39.462Z"
+    },
+    {
+      "ticker": "CRM",
+      "size_bytes": 8166522,
+      "last_modified": "2026-11-28T09:03:04.712Z"
+    },
+    {
+      "ticker": "CRSP",
+      "size_bytes": 5435818,
+      "last_modified": "2026-11-28T09:04:16.073Z"
+    },
+    {
+      "ticker": "CRUS",
+      "size_bytes": 4869125,
+      "last_modified": "2026-11-28T09:05:01.825Z"
+    },
+    {
+      "ticker": "CRWD",
+      "size_bytes": 8887555,
+      "last_modified": "2026-11-28T09:05:00.882Z"
+    },
+    {
+      "ticker": "CSCO",
+      "size_bytes": 7346480,
+      "last_modified": "2026-11-28T09:03:28.555Z"
+    },
+    {
+      "ticker": "CSGP",
+      "size_bytes": 6518547,
+      "last_modified": "2026-11-28T09:04:33.029Z"
+    },
+    {
+      "ticker": "CSX",
+      "size_bytes": 6880258,
+      "last_modified": "2026-11-28T09:05:31.132Z"
+    },
+    {
+      "ticker": "CTAS",
+      "size_bytes": 6597189,
+      "last_modified": "2026-11-28T09:05:22.201Z"
+    },
+    {
+      "ticker": "CTLT",
+      "size_bytes": 3768137,
+      "last_modified": "2026-10-26T03:31:47.182Z"
+    },
+    {
+      "ticker": "CTRA",
+      "size_bytes": 5778015,
+      "last_modified": "2026-10-26T03:31:49.124Z"
+    },
+    {
+      "ticker": "CTRU",
+      "size_bytes": 8795,
+      "last_modified": "2026-10-26T03:31:48.345Z"
+    },
+    {
+      "ticker": "CTSH",
+      "size_bytes": 6634587,
+      "last_modified": "2026-11-28T09:03:51.714Z"
+    },
+    {
+      "ticker": "CTVA",
+      "size_bytes": 6558446,
+      "last_modified": "2026-11-28T09:04:54.757Z"
+    },
+    {
+      "ticker": "CTXS",
+      "size_bytes": 500459,
+      "last_modified": "2026-10-26T03:31:49.921Z"
+    },
+    {
+      "ticker": "CURE",
+      "size_bytes": 319498,
+      "last_modified": "2026-11-28T09:05:44.616Z"
+    },
+    {
+      "ticker": "CVNA",
+      "size_bytes": 8395722,
+      "last_modified": "2026-11-28T09:05:43.307Z"
+    },
+    {
+      "ticker": "CVS",
+      "size_bytes": 7325292,
+      "last_modified": "2026-11-28T09:04:15.379Z"
+    },
+    {
+      "ticker": "CVX",
+      "size_bytes": 7464715,
+      "last_modified": "2026-11-28T09:05:16.270Z"
+    },
+    {
+      "ticker": "CWB",
+      "size_bytes": 2102446,
+      "last_modified": "2026-11-28T09:05:53.901Z"
+    },
+    {
+      "ticker": "CWI",
+      "size_bytes": 585041,
+      "last_modified": "2026-11-28T09:05:56.541Z"
+    },
+    {
+      "ticker": "CZR",
+      "size_bytes": 6547985,
+      "last_modified": "2026-11-28T09:04:36.905Z"
+    },
+    {
+      "ticker": "D",
+      "size_bytes": 6940735,
+      "last_modified": "2026-11-28T09:05:37.559Z"
+    },
+    {
+      "ticker": "DAL",
+      "size_bytes": 7161106,
+      "last_modified": "2026-11-28T09:06:09.761Z"
+    },
+    {
+      "ticker": "DASH",
+      "size_bytes": 7763850,
+      "last_modified": "2026-11-28T09:06:12.372Z"
+    },
+    {
+      "ticker": "DBA",
+      "size_bytes": 983249,
+      "last_modified": "2026-11-28T09:04:51.326Z"
+    },
+    {
+      "ticker": "DBB",
+      "size_bytes": 421872,
+      "last_modified": "2026-11-28T09:05:49.091Z"
+    },
+    {
+      "ticker": "DBC",
+      "size_bytes": 1139883,
+      "last_modified": "2026-11-28T09:06:24.318Z"
+    },
+    {
+      "ticker": "DBE",
+      "size_bytes": 131082,
+      "last_modified": "2026-11-28T09:06:23.817Z"
+    },
+    {
+      "ticker": "DBI",
+      "size_bytes": 3881377,
+      "last_modified": "2026-11-28T09:05:03.357Z"
+    },
+    {
+      "ticker": "DBO",
+      "size_bytes": 937885,
+      "last_modified": "2026-11-28T09:05:55.596Z"
+    },
+    {
+      "ticker": "DBP",
+      "size_bytes": 131637,
+      "last_modified": "2026-11-28T06:50:04.378Z"
+    },
+    {
+      "ticker": "DBS",
+      "size_bytes": 15045,
+      "last_modified": "2026-10-26T03:32:09.149Z"
+    },
+    {
+      "ticker": "DBV",
+      "size_bytes": 11114,
+      "last_modified": "2026-10-26T03:32:09.165Z"
+    },
+    {
+      "ticker": "DBX",
+      "size_bytes": 5883327,
+      "last_modified": "2026-11-28T09:06:38.403Z"
+    },
+    {
+      "ticker": "DD",
+      "size_bytes": 6517414,
+      "last_modified": "2026-11-28T09:06:38.729Z"
+    },
+    {
+      "ticker": "DDM",
+      "size_bytes": 486418,
+      "last_modified": "2026-11-28T09:05:10.727Z"
+    },
+    {
+      "ticker": "DDOG",
+      "size_bytes": 7741935,
+      "last_modified": "2026-11-28T09:06:15.476Z"
+    },
+    {
+      "ticker": "DE",
+      "size_bytes": 7713700,
+      "last_modified": "2026-11-28T09:06:59.467Z"
+    },
+    {
+      "ticker": "DECK",
+      "size_bytes": 7549195,
+      "last_modified": "2026-11-28T09:07:04.559Z"
+    },
+    {
+      "ticker": "DELL",
+      "size_bytes": 7856052,
+      "last_modified": "2026-11-28T09:05:25.492Z"
+    },
+    {
+      "ticker": "DFS",
+      "size_bytes": 4450118,
+      "last_modified": "2026-10-26T03:32:16.573Z"
+    },
+    {
+      "ticker": "DG",
+      "size_bytes": 7294880,
+      "last_modified": "2026-11-28T09:06:35.488Z"
+    },
+    {
+      "ticker": "DGL",
+      "size_bytes": 15822,
+      "last_modified": "2026-10-26T03:32:16.483Z"
+    },
+    {
+      "ticker": "DGT",
+      "size_bytes": 111738,
+      "last_modified": "2026-11-28T09:07:09.538Z"
+    },
+    {
+      "ticker": "DGX",
+      "size_bytes": 5756153,
+      "last_modified": "2026-11-28T09:07:24.874Z"
+    },
+    {
+      "ticker": "DHI",
+      "size_bytes": 7099588,
+      "last_modified": "2026-11-28T09:05:45.698Z"
+    },
+    {
+      "ticker": "DHR",
+      "size_bytes": 7395434,
+      "last_modified": "2026-11-28T09:06:58.179Z"
+    },
+    {
+      "ticker": "DIA",
+      "size_bytes": 5285091,
+      "last_modified": "2026-11-28T09:07:21.779Z"
+    },
+    {
+      "ticker": "DIDI",
+      "size_bytes": 352777,
+      "last_modified": "2026-10-26T03:32:22.788Z"
+    },
+    {
+      "ticker": "DIG",
+      "size_bytes": 235899,
+      "last_modified": "2026-11-28T09:07:35.253Z"
+    },
+    {
+      "ticker": "DIS",
+      "size_bytes": 7408415,
+      "last_modified": "2026-11-28T09:06:08.582Z"
+    },
+    {
+      "ticker": "DISCA",
+      "size_bytes": 162452,
+      "last_modified": "2026-10-26T03:32:24.983Z"
+    },
+    {
+      "ticker": "DISCK",
+      "size_bytes": 139078,
+      "last_modified": "2026-10-26T03:32:25.612Z"
+    },
+    {
+      "ticker": "DISH",
+      "size_bytes": 2535148,
+      "last_modified": "2026-10-26T03:32:26.591Z"
+    },
+    {
+      "ticker": "DJP",
+      "size_bytes": 180925,
+      "last_modified": "2026-11-28T09:07:06.985Z"
+    },
+    {
+      "ticker": "DKNG",
+      "size_bytes": 7064263,
+      "last_modified": "2026-11-28T09:07:42.041Z"
+    },
+    {
+      "ticker": "DKS",
+      "size_bytes": 6520650,
+      "last_modified": "2026-11-28T09:07:48.522Z"
+    },
+    {
+      "ticker": "DLR",
+      "size_bytes": 6573220,
+      "last_modified": "2026-11-28T09:06:30.662Z"
+    },
+    {
+      "ticker": "DLTR",
+      "size_bytes": 6976908,
+      "last_modified": "2026-11-28T09:07:23.763Z"
+    },
+    {
+      "ticker": "DNB",
+      "size_bytes": 3352286,
+      "last_modified": "2026-10-26T03:32:38.287Z"
+    },
+    {
+      "ticker": "DNN",
+      "size_bytes": 2784318,
+      "last_modified": "2026-11-28T09:07:59.786Z"
+    },
+    {
+      "ticker": "DNUT",
+      "size_bytes": 3792903,
+      "last_modified": "2026-11-28T09:08:05.857Z"
+    },
+    {
+      "ticker": "DOCU",
+      "size_bytes": 6724212,
+      "last_modified": "2026-11-28T09:06:53.627Z"
+    },
+    {
+      "ticker": "DOG",
+      "size_bytes": 861926,
+      "last_modified": "2026-11-28T09:07:34.037Z"
+    },
+    {
+      "ticker": "DOV",
+      "size_bytes": 5916255,
+      "last_modified": "2026-11-28T09:08:14.843Z"
+    },
+    {
+      "ticker": "DOW",
+      "size_bytes": 7057345,
+      "last_modified": "2026-11-28T09:08:22.179Z"
+    },
+    {
+      "ticker": "DPZ",
+      "size_bytes": 6462126,
+      "last_modified": "2026-11-28T09:07:12.931Z"
+    },
+    {
+      "ticker": "DRE",
+      "size_bytes": 798128,
+      "last_modified": "2026-10-26T03:32:45.543Z"
+    },
+    {
+      "ticker": "DRI",
+      "size_bytes": 6294493,
+      "last_modified": "2026-11-28T09:07:49.697Z"
+    },
+    {
+      "ticker": "DRN",
+      "size_bytes": 804718,
+      "last_modified": "2026-11-28T09:08:26.591Z"
+    },
+    {
+      "ticker": "DRV",
+      "size_bytes": 627479,
+      "last_modified": "2026-11-28T09:08:34.198Z"
+    },
+    {
+      "ticker": "DSI",
+      "size_bytes": 481069,
+      "last_modified": "2026-11-28T09:07:22.645Z"
+    },
+    {
+      "ticker": "DT",
+      "size_bytes": 6520480,
+      "last_modified": "2026-11-28T09:08:07.868Z"
+    },
+    {
+      "ticker": "DTE",
+      "size_bytes": 5750324,
+      "last_modified": "2026-11-28T09:08:41.663Z"
+    },
+    {
+      "ticker": "DUG",
+      "size_bytes": 267315,
+      "last_modified": "2026-11-28T09:08:38.376Z"
+    },
+    {
+      "ticker": "DUK",
+      "size_bytes": 6526861,
+      "last_modified": "2026-11-28T09:07:37.224Z"
+    },
+    {
+      "ticker": "DUST",
+      "size_bytes": 1909138,
+      "last_modified": "2026-11-28T09:08:22.849Z"
+    },
+    {
+      "ticker": "DVA",
+      "size_bytes": 5491431,
+      "last_modified": "2026-11-28T09:08:59.856Z"
+    },
+    {
+      "ticker": "DVN",
+      "size_bytes": 7201187,
+      "last_modified": "2026-11-28T09:08:53.177Z"
+    },
+    {
+      "ticker": "DVY",
+      "size_bytes": 1512303,
+      "last_modified": "2026-11-28T09:07:53.191Z"
+    },
+    {
+      "ticker": "DWAC",
+      "size_bytes": 698220,
+      "last_modified": "2026-10-26T03:32:53.264Z"
+    },
+    {
+      "ticker": "DWX",
+      "size_bytes": 121830,
+      "last_modified": "2026-11-28T09:08:26.690Z"
+    },
+    {
+      "ticker": "DXC",
+      "size_bytes": 5649078,
+      "last_modified": "2026-11-28T09:09:19.421Z"
+    },
+    {
+      "ticker": "DXCM",
+      "size_bytes": 7367767,
+      "last_modified": "2026-11-28T09:09:16.360Z"
+    },
+    {
+      "ticker": "DXD",
+      "size_bytes": 857652,
+      "last_modified": "2026-11-28T09:07:59.635Z"
+    },
+    {
+      "ticker": "EA",
+      "size_bytes": 6057050,
+      "last_modified": "2026-10-26T03:32:57.728Z"
+    },
+    {
+      "ticker": "EBAY",
+      "size_bytes": 7117444,
+      "last_modified": "2026-11-28T09:08:42.479Z"
+    },
+    {
+      "ticker": "ECH",
+      "size_bytes": 1368198,
+      "last_modified": "2026-11-28T09:09:31.893Z"
+    },
+    {
+      "ticker": "ECL",
+      "size_bytes": 6387953,
+      "last_modified": "2026-11-28T09:09:37.858Z"
+    },
+    {
+      "ticker": "ED",
+      "size_bytes": 6251967,
+      "last_modified": "2026-11-28T09:08:13.798Z"
+    },
+    {
+      "ticker": "EDC",
+      "size_bytes": 290056,
+      "last_modified": "2026-11-28T09:08:53.134Z"
+    },
+    {
+      "ticker": "EDZ",
+      "size_bytes": 327586,
+      "last_modified": "2026-11-28T09:09:36.424Z"
+    },
+    {
+      "ticker": "EEM",
+      "size_bytes": 6132705,
+      "last_modified": "2026-11-28T09:09:56.464Z"
+    },
+    {
+      "ticker": "EEV",
+      "size_bytes": 60555,
+      "last_modified": "2026-11-28T09:08:24.034Z"
+    },
+    {
+      "ticker": "EFA",
+      "size_bytes": 6260496,
+      "last_modified": "2026-11-28T09:09:08.526Z"
+    },
+    {
+      "ticker": "EFG",
+      "size_bytes": 2301073,
+      "last_modified": "2026-11-28T09:09:45.976Z"
+    },
+    {
+      "ticker": "EFU",
+      "size_bytes": 30631,
+      "last_modified": "2026-11-28T06:51:59.824Z"
+    },
+    {
+      "ticker": "EFV",
+      "size_bytes": 3435965,
+      "last_modified": "2026-11-28T09:10:14.664Z"
+    },
+    {
+      "ticker": "EFX",
+      "size_bytes": 6434426,
+      "last_modified": "2026-11-28T09:08:38.955Z"
+    },
+    {
+      "ticker": "EFZ",
+      "size_bytes": 70126,
+      "last_modified": "2026-11-28T09:09:18.145Z"
+    },
+    {
+      "ticker": "EGPT",
+      "size_bytes": 40204,
+      "last_modified": "2026-10-26T03:33:09.256Z"
+    },
+    {
+      "ticker": "EIX",
+      "size_bytes": 6070405,
+      "last_modified": "2026-11-28T09:10:00.599Z"
+    },
+    {
+      "ticker": "EL",
+      "size_bytes": 7546698,
+      "last_modified": "2026-11-28T09:10:31.034Z"
+    },
+    {
+      "ticker": "ELAN",
+      "size_bytes": 6006249,
+      "last_modified": "2026-11-28T09:08:56.901Z"
+    },
+    {
+      "ticker": "EMB",
+      "size_bytes": 5216025,
+      "last_modified": "2026-11-28T09:09:31.181Z"
+    },
+    {
+      "ticker": "EMN",
+      "size_bytes": 5621037,
+      "last_modified": "2026-11-28T09:10:18.912Z"
+    },
+    {
+      "ticker": "EMR",
+      "size_bytes": 6758047,
+      "last_modified": "2026-11-28T09:10:52.823Z"
+    },
+    {
+      "ticker": "ENPH",
+      "size_bytes": 8031844,
+      "last_modified": "2026-11-28T09:09:21.881Z"
+    },
+    {
+      "ticker": "EOG",
+      "size_bytes": 7150792,
+      "last_modified": "2026-11-28T09:09:51.734Z"
+    },
+    {
+      "ticker": "EPAM",
+      "size_bytes": 6334179,
+      "last_modified": "2026-11-28T09:10:38.643Z"
+    },
+    {
+      "ticker": "EPP",
+      "size_bytes": 1532762,
+      "last_modified": "2026-11-28T09:11:06.913Z"
+    },
+    {
+      "ticker": "EQIX",
+      "size_bytes": 6983261,
+      "last_modified": "2026-11-28T09:09:41.184Z"
+    },
+    {
+      "ticker": "EQR",
+      "size_bytes": 5642801,
+      "last_modified": "2026-10-26T03:33:19.042Z"
+    },
+    {
+      "ticker": "EQT",
+      "size_bytes": 7059349,
+      "last_modified": "2026-11-28T09:10:16.801Z"
+    },
+    {
+      "ticker": "EQWL",
+      "size_bytes": 204758,
+      "last_modified": "2026-11-28T09:10:47.246Z"
+    },
+    {
+      "ticker": "ERTH",
+      "size_bytes": 125767,
+      "last_modified": "2026-11-28T09:11:11.473Z"
+    },
+    {
+      "ticker": "ERX",
+      "size_bytes": 1590732,
+      "last_modified": "2026-11-28T09:09:53.419Z"
+    },
+    {
+      "ticker": "ERY",
+      "size_bytes": 1117112,
+      "last_modified": "2026-11-28T09:10:30.094Z"
+    },
+    {
+      "ticker": "ES",
+      "size_bytes": 6168219,
+      "last_modified": "2026-11-28T09:11:00.778Z"
+    },
+    {
+      "ticker": "ESS",
+      "size_bytes": 4972997,
+      "last_modified": "2026-11-28T09:11:23.944Z"
+    },
+    {
+      "ticker": "ESTC",
+      "size_bytes": 6089441,
+      "last_modified": "2026-11-28T09:10:09.996Z"
+    },
+    {
+      "ticker": "ET",
+      "size_bytes": 5467851,
+      "last_modified": "2026-11-28T09:10:42.618Z"
+    },
+    {
+      "ticker": "ETN",
+      "size_bytes": 7825198,
+      "last_modified": "2026-11-28T09:11:23.080Z"
+    },
+    {
+      "ticker": "ETR",
+      "size_bytes": 6370043,
+      "last_modified": "2026-11-28T09:11:42.222Z"
+    },
+    {
+      "ticker": "ETRN",
+      "size_bytes": 2552611,
+      "last_modified": "2026-10-26T03:33:26.600Z"
+    },
+    {
+      "ticker": "ETSY",
+      "size_bytes": 7287159,
+      "last_modified": "2026-11-28T09:10:29.796Z"
+    },
+    {
+      "ticker": "EUM",
+      "size_bytes": 104605,
+      "last_modified": "2026-11-28T09:10:53.746Z"
+    },
+    {
+      "ticker": "EVRG",
+      "size_bytes": 5823424,
+      "last_modified": "2026-11-28T09:11:43.465Z"
+    },
+    {
+      "ticker": "EVX",
+      "size_bytes": 71573,
+      "last_modified": "2026-11-28T09:11:50.962Z"
+    },
+    {
+      "ticker": "EW",
+      "size_bytes": 6981522,
+      "last_modified": "2026-11-28T09:10:55.573Z"
+    },
+    {
+      "ticker": "EWA",
+      "size_bytes": 2461580,
+      "last_modified": "2026-11-28T09:11:03.982Z"
+    },
+    {
+      "ticker": "EWC",
+      "size_bytes": 3674254,
+      "last_modified": "2026-11-28T09:12:00.934Z"
+    },
+    {
+      "ticker": "EWD",
+      "size_bytes": 852741,
+      "last_modified": "2026-11-28T09:11:56.774Z"
+    },
+    {
+      "ticker": "EWG",
+      "size_bytes": 2551515,
+      "last_modified": "2026-11-28T09:11:12.538Z"
+    },
+    {
+      "ticker": "EWH",
+      "size_bytes": 2287537,
+      "last_modified": "2026-11-28T09:11:14.436Z"
+    },
+    {
+      "ticker": "EWI",
+      "size_bytes": 1374091,
+      "last_modified": "2026-11-28T09:12:10.991Z"
+    },
+    {
+      "ticker": "EWJ",
+      "size_bytes": 5168858,
+      "last_modified": "2026-11-28T09:12:10.678Z"
+    },
+    {
+      "ticker": "EWK",
+      "size_bytes": 129948,
+      "last_modified": "2026-11-28T09:11:18.929Z"
+    },
+    {
+      "ticker": "EWL",
+      "size_bytes": 1739153,
+      "last_modified": "2026-11-28T09:11:23.587Z"
+    },
+    {
+      "ticker": "EWM",
+      "size_bytes": 928512,
+      "last_modified": "2026-11-28T09:12:18.008Z"
+    },
+    {
+      "ticker": "EWN",
+      "size_bytes": 606378,
+      "last_modified": "2026-11-28T09:12:20.637Z"
+    },
+    {
+      "ticker": "EWO",
+      "size_bytes": 160852,
+      "last_modified": "2026-11-28T09:11:22.701Z"
+    },
+    {
+      "ticker": "EWP",
+      "size_bytes": 1374775,
+      "last_modified": "2026-11-28T09:11:30.977Z"
+    },
+    {
+      "ticker": "EWQ",
+      "size_bytes": 1388707,
+      "last_modified": "2026-11-28T09:12:25.635Z"
+    },
+    {
+      "ticker": "EWS",
+      "size_bytes": 1342133,
+      "last_modified": "2026-11-28T09:12:28.270Z"
+    },
+    {
+      "ticker": "EWT",
+      "size_bytes": 4671381,
+      "last_modified": "2026-11-28T09:11:37.057Z"
+    },
+    {
+      "ticker": "EWU",
+      "size_bytes": 2489723,
+      "last_modified": "2026-11-28T09:11:40.861Z"
+    },
+    {
+      "ticker": "EWV",
+      "size_bytes": 55465,
+      "last_modified": "2026-11-28T09:12:29.253Z"
+    },
+    {
+      "ticker": "EWW",
+      "size_bytes": 3832778,
+      "last_modified": "2026-11-28T09:12:40.332Z"
+    },
+    {
+      "ticker": "EWX",
+      "size_bytes": 190286,
+      "last_modified": "2026-11-28T09:11:46.832Z"
+    },
+    {
+      "ticker": "EWY",
+      "size_bytes": 5368669,
+      "last_modified": "2026-11-28T09:11:54.375Z"
+    },
+    {
+      "ticker": "EWZ",
+      "size_bytes": 6158511,
+      "last_modified": "2026-11-28T09:12:43.376Z"
+    },
+    {
+      "ticker": "EXC",
+      "size_bytes": 6544237,
+      "last_modified": "2026-11-28T09:12:57.496Z"
+    },
+    {
+      "ticker": "EXI",
+      "size_bytes": 808498,
+      "last_modified": "2026-11-28T09:11:52.848Z"
+    },
+    {
+      "ticker": "EXPD",
+      "size_bytes": 6038064,
+      "last_modified": "2026-11-28T09:12:12.632Z"
+    },
+    {
+      "ticker": "EXPE",
+      "size_bytes": 7414421,
+      "last_modified": "2026-11-28T09:13:03.136Z"
+    },
+    {
+      "ticker": "EXR",
+      "size_bytes": 5861404,
+      "last_modified": "2026-11-28T09:13:17.549Z"
+    },
+    {
+      "ticker": "EZA",
+      "size_bytes": 913844,
+      "last_modified": "2026-11-28T09:11:58.497Z"
+    },
+    {
+      "ticker": "EZU",
+      "size_bytes": 3478303,
+      "last_modified": "2026-11-28T09:12:29.288Z"
+    },
+    {
+      "ticker": "F",
+      "size_bytes": 6466560,
+      "last_modified": "2026-11-28T09:13:24.187Z"
+    },
+    {
+      "ticker": "FANG",
+      "size_bytes": 6953286,
+      "last_modified": "2026-11-28T09:13:39.346Z"
+    },
+    {
+      "ticker": "FAS",
+      "size_bytes": 1517994,
+      "last_modified": "2026-11-28T09:12:05.788Z"
+    },
+    {
+      "ticker": "FAST",
+      "size_bytes": 6620931,
+      "last_modified": "2026-11-28T09:12:44.798Z"
+    },
+    {
+      "ticker": "FAZ",
+      "size_bytes": 1777324,
+      "last_modified": "2026-11-28T09:13:39.232Z"
+    },
+    {
+      "ticker": "FB",
+      "size_bytes": 592760,
+      "last_modified": "2026-10-26T03:33:45.795Z"
+    },
+    {
+      "ticker": "FBHS",
+      "size_bytes": 1110325,
+      "last_modified": "2026-10-26T03:33:46.078Z"
+    },
+    {
+      "ticker": "FCX",
+      "size_bytes": 7291234,
+      "last_modified": "2026-11-28T09:14:00.042Z"
+    },
+    {
+      "ticker": "FDS",
+      "size_bytes": 5568397,
+      "last_modified": "2026-11-28T09:12:19.199Z"
+    },
+    {
+      "ticker": "FDX",
+      "size_bytes": 7303306,
+      "last_modified": "2026-11-28T09:13:07.768Z"
+    },
+    {
+      "ticker": "FE",
+      "size_bytes": 6071834,
+      "last_modified": "2026-11-28T09:13:53.909Z"
+    },
+    {
+      "ticker": "FEZ",
+      "size_bytes": 3375531,
+      "last_modified": "2026-11-28T09:14:17.849Z"
+    },
+    {
+      "ticker": "FFIV",
+      "size_bytes": 5917935,
+      "last_modified": "2026-11-28T09:12:35.197Z"
+    },
+    {
+      "ticker": "FIGS",
+      "size_bytes": 4850967,
+      "last_modified": "2026-11-28T09:13:27.128Z"
+    },
+    {
+      "ticker": "FIS",
+      "size_bytes": 7103367,
+      "last_modified": "2026-11-28T09:14:16.767Z"
+    },
+    {
+      "ticker": "FISV",
+      "size_bytes": 7344324,
+      "last_modified": "2026-11-28T09:14:34.735Z"
+    },
+    {
+      "ticker": "FITB",
+      "size_bytes": 6667956,
+      "last_modified": "2026-11-28T09:12:56.185Z"
+    },
+    {
+      "ticker": "FIVE",
+      "size_bytes": 6665273,
+      "last_modified": "2026-11-28T09:13:45.571Z"
+    },
+    {
+      "ticker": "FL",
+      "size_bytes": 4574286,
+      "last_modified": "2026-10-26T03:33:53.916Z"
+    },
+    {
+      "ticker": "FLR",
+      "size_bytes": 5585523,
+      "last_modified": "2026-11-28T09:14:38.360Z"
+    },
+    {
+      "ticker": "FLS",
+      "size_bytes": 5297163,
+      "last_modified": "2026-11-28T09:14:49.270Z"
+    },
+    {
+      "ticker": "FLT",
+      "size_bytes": 2794377,
+      "last_modified": "2026-10-26T03:33:55.680Z"
+    },
+    {
+      "ticker": "FMC",
+      "size_bytes": 6209042,
+      "last_modified": "2026-11-28T09:13:15.822Z"
+    },
+    {
+      "ticker": "FOX",
+      "size_bytes": 4297819,
+      "last_modified": "2026-11-28T09:14:05.498Z"
+    },
+    {
+      "ticker": "FOXA",
+      "size_bytes": 6342207,
+      "last_modified": "2026-11-28T09:14:52.607Z"
+    },
+    {
+      "ticker": "FRC",
+      "size_bytes": 1867703,
+      "last_modified": "2026-10-26T03:33:57.165Z"
+    },
+    {
+      "ticker": "FRT",
+      "size_bytes": 4535511,
+      "last_modified": "2026-11-28T09:15:04.893Z"
+    },
+    {
+      "ticker": "FSLR",
+      "size_bytes": 7328217,
+      "last_modified": "2026-11-28T09:13:36.879Z"
+    },
+    {
+      "ticker": "FSLY",
+      "size_bytes": 5476285,
+      "last_modified": "2026-11-28T09:14:22.983Z"
+    },
+    {
+      "ticker": "FTCH",
+      "size_bytes": 2399944,
+      "last_modified": "2026-10-26T03:34:03.096Z"
+    },
+    {
+      "ticker": "FTI",
+      "size_bytes": 6414786,
+      "last_modified": "2026-11-28T09:15:13.305Z"
+    },
+    {
+      "ticker": "FTNT",
+      "size_bytes": 7683789,
+      "last_modified": "2026-11-28T09:15:23.488Z"
+    },
+    {
+      "ticker": "FTV",
+      "size_bytes": 6209714,
+      "last_modified": "2026-11-28T09:13:58.112Z"
+    },
+    {
+      "ticker": "FUBO",
+      "size_bytes": 4123306,
+      "last_modified": "2026-11-28T09:14:37.237Z"
+    },
+    {
+      "ticker": "FXA",
+      "size_bytes": 83147,
+      "last_modified": "2026-11-28T09:15:23.296Z"
+    },
+    {
+      "ticker": "FXB",
+      "size_bytes": 130482,
+      "last_modified": "2026-11-28T05:34:14.433Z"
+    },
+    {
+      "ticker": "FXC",
+      "size_bytes": 134691,
+      "last_modified": "2026-11-28T09:15:34.156Z"
+    },
+    {
+      "ticker": "FXE",
+      "size_bytes": 392615,
+      "last_modified": "2026-11-28T09:14:08.770Z"
+    },
+    {
+      "ticker": "FXF",
+      "size_bytes": 157638,
+      "last_modified": "2026-11-28T09:14:42.352Z"
+    },
+    {
+      "ticker": "FXI",
+      "size_bytes": 5897041,
+      "last_modified": "2026-11-28T09:15:37.547Z"
+    },
+    {
+      "ticker": "FXP",
+      "size_bytes": 81001,
+      "last_modified": "2026-11-07T12:43:18.320Z"
+    },
+    {
+      "ticker": "FXY",
+      "size_bytes": 467744,
+      "last_modified": "2026-11-28T09:15:39.113Z"
+    },
+    {
+      "ticker": "GAZ",
+      "size_bytes": 62919,
+      "last_modified": "2026-10-26T03:34:15.239Z"
+    },
+    {
+      "ticker": "GBF",
+      "size_bytes": 55864,
+      "last_modified": "2026-10-26T03:34:16.083Z"
+    },
+    {
+      "ticker": "GD",
+      "size_bytes": 6603380,
+      "last_modified": "2026-11-28T09:14:24.806Z"
+    },
+    {
+      "ticker": "GDDY",
+      "size_bytes": 6149087,
+      "last_modified": "2026-11-28T09:14:55.285Z"
+    },
+    {
+      "ticker": "GDRX",
+      "size_bytes": 3459878,
+      "last_modified": "2026-11-28T09:15:54.152Z"
+    },
+    {
+      "ticker": "GDX",
+      "size_bytes": 7174958,
+      "last_modified": "2026-11-28T09:15:55.577Z"
+    },
+    {
+      "ticker": "GDXJ",
+      "size_bytes": 5818770,
+      "last_modified": "2026-11-28T09:14:40.442Z"
+    },
+    {
+      "ticker": "GE",
+      "size_bytes": 7991035,
+      "last_modified": "2026-11-28T09:15:14.233Z"
+    },
+    {
+      "ticker": "GFS",
+      "size_bytes": 6005883,
+      "last_modified": "2026-11-28T09:16:10.691Z"
+    },
+    {
+      "ticker": "GH",
+      "size_bytes": 6340000,
+      "last_modified": "2026-11-28T09:16:16.130Z"
+    },
+    {
+      "ticker": "GII",
+      "size_bytes": 205038,
+      "last_modified": "2026-11-28T09:14:45.316Z"
+    },
+    {
+      "ticker": "GILD",
+      "size_bytes": 7246862,
+      "last_modified": "2026-11-28T09:15:36.803Z"
+    },
+    {
+      "ticker": "GIS",
+      "size_bytes": 6827748,
+      "last_modified": "2026-11-28T09:16:29.579Z"
+    },
+    {
+      "ticker": "GL",
+      "size_bytes": 4941004,
+      "last_modified": "2026-11-28T09:16:34.097Z"
+    },
+    {
+      "ticker": "GLCN",
+      "size_bytes": 12635,
+      "last_modified": "2026-10-26T03:34:26.004Z"
+    },
+    {
+      "ticker": "GLD",
+      "size_bytes": 6256677,
+      "last_modified": "2026-11-28T09:14:58.553Z"
+    },
+    {
+      "ticker": "GLIN",
+      "size_bytes": 121842,
+      "last_modified": "2026-11-28T09:15:47.677Z"
+    },
+    {
+      "ticker": "GLL",
+      "size_bytes": 839788,
+      "last_modified": "2026-11-28T09:16:41.971Z"
+    },
+    {
+      "ticker": "GLW",
+      "size_bytes": 6934576,
+      "last_modified": "2026-11-28T09:16:52.957Z"
+    },
+    {
+      "ticker": "GM",
+      "size_bytes": 7194493,
+      "last_modified": "2026-11-28T09:15:20.358Z"
+    },
+    {
+      "ticker": "GME",
+      "size_bytes": 6555514,
+      "last_modified": "2026-11-28T09:16:03.382Z"
+    },
+    {
+      "ticker": "GMF",
+      "size_bytes": 91037,
+      "last_modified": "2026-11-28T06:55:42.296Z"
+    },
+    {
+      "ticker": "GNR",
+      "size_bytes": 747517,
+      "last_modified": "2026-11-28T09:16:48.366Z"
+    },
+    {
+      "ticker": "GNRC",
+      "size_bytes": 6715408,
+      "last_modified": "2026-11-28T09:17:14.598Z"
+    },
+    {
+      "ticker": "GOLD",
+      "size_bytes": 6565694,
+      "last_modified": "2026-11-28T09:15:41.894Z"
+    },
+    {
+      "ticker": "GOOG",
+      "size_bytes": 8852729,
+      "last_modified": "2026-11-28T09:16:25.077Z"
+    },
+    {
+      "ticker": "GOOGL",
+      "size_bytes": 9066908,
+      "last_modified": "2026-11-28T09:17:04.976Z"
+    },
+    {
+      "ticker": "GOOS",
+      "size_bytes": 3632822,
+      "last_modified": "2026-11-28T09:17:31.316Z"
+    },
+    {
+      "ticker": "GPC",
+      "size_bytes": 5750651,
+      "last_modified": "2026-11-28T09:16:02.416Z"
+    },
+    {
+      "ticker": "GPN",
+      "size_bytes": 6521583,
+      "last_modified": "2026-11-28T09:16:45.878Z"
+    },
+    {
+      "ticker": "GPRO",
+      "size_bytes": 2963135,
+      "last_modified": "2026-11-28T09:17:24.094Z"
+    },
+    {
+      "ticker": "GPS",
+      "size_bytes": 3460841,
+      "last_modified": "2026-10-26T03:34:37.624Z"
+    },
+    {
+      "ticker": "GRMN",
+      "size_bytes": 5697236,
+      "last_modified": "2026-11-28T09:17:47.418Z"
+    },
+    {
+      "ticker": "GRPN",
+      "size_bytes": 4187921,
+      "last_modified": "2026-11-28T09:16:19.253Z"
+    },
+    {
+      "ticker": "GRUB",
+      "size_bytes": 20614,
+      "last_modified": "2026-10-26T03:34:37.483Z"
+    },
+    {
+      "ticker": "GS",
+      "size_bytes": 8677998,
+      "last_modified": "2026-11-28T09:17:07.452Z"
+    },
+    {
+      "ticker": "GSG",
+      "size_bytes": 950537,
+      "last_modified": "2026-11-28T09:17:31.663Z"
+    },
+    {
+      "ticker": "GSK",
+      "size_bytes": 6113502,
+      "last_modified": "2026-11-28T09:18:04.714Z"
+    },
+    {
+      "ticker": "GSKY",
+      "size_bytes": 84160,
+      "last_modified": "2026-10-26T03:34:40.058Z"
+    },
+    {
+      "ticker": "GSP",
+      "size_bytes": 21044,
+      "last_modified": "2026-10-26T03:34:40.497Z"
+    },
+    {
+      "ticker": "GT",
+      "size_bytes": 5209895,
+      "last_modified": "2026-11-28T09:16:38.268Z"
+    },
+    {
+      "ticker": "GTLB",
+      "size_bytes": 6344698,
+      "last_modified": "2026-11-28T09:17:28.348Z"
+    },
+    {
+      "ticker": "GVI",
+      "size_bytes": 434007,
+      "last_modified": "2026-11-28T09:17:36.660Z"
+    },
+    {
+      "ticker": "GWW",
+      "size_bytes": 6842413,
+      "last_modified": "2026-11-28T09:18:24.690Z"
+    },
+    {
+      "ticker": "GWX",
+      "size_bytes": 179951,
+      "last_modified": "2026-11-28T09:16:47.635Z"
+    },
+    {
+      "ticker": "GXC",
+      "size_bytes": 283827,
+      "last_modified": "2026-11-28T09:17:39.352Z"
+    },
+    {
+      "ticker": "HAL",
+      "size_bytes": 6869913,
+      "last_modified": "2026-11-28T09:17:50.664Z"
+    },
+    {
+      "ticker": "HAP",
+      "size_bytes": 85385,
+      "last_modified": "2026-11-28T09:18:32.042Z"
+    },
+    {
+      "ticker": "HAS",
+      "size_bytes": 6034520,
+      "last_modified": "2026-11-28T09:17:01.745Z"
+    },
+    {
+      "ticker": "HBAN",
+      "size_bytes": 6115209,
+      "last_modified": "2026-11-28T09:17:56.620Z"
+    },
+    {
+      "ticker": "HBI",
+      "size_bytes": 3927597,
+      "last_modified": "2026-10-26T03:34:50.196Z"
+    },
+    {
+      "ticker": "HCA",
+      "size_bytes": 7430370,
+      "last_modified": "2026-11-28T09:18:14.102Z"
+    },
+    {
+      "ticker": "HCAT",
+      "size_bytes": 3169300,
+      "last_modified": "2026-11-28T09:18:42.878Z"
+    },
+    {
+      "ticker": "HD",
+      "size_bytes": 7624680,
+      "last_modified": "2026-11-28T09:17:31.219Z"
+    },
+    {
+      "ticker": "HES",
+      "size_bytes": 4618116,
+      "last_modified": "2026-10-26T03:34:54.765Z"
+    },
+    {
+      "ticker": "HFC",
+      "size_bytes": 56378,
+      "last_modified": "2026-10-26T03:34:53.687Z"
+    },
+    {
+      "ticker": "HIG",
+      "size_bytes": 5955587,
+      "last_modified": "2026-11-28T09:18:16.722Z"
+    },
+    {
+      "ticker": "HII",
+      "size_bytes": 5362437,
+      "last_modified": "2026-11-28T09:18:32.542Z"
+    },
+    {
+      "ticker": "HLF",
+      "size_bytes": 5043666,
+      "last_modified": "2026-11-28T09:18:57.088Z"
+    },
+    {
+      "ticker": "HLT",
+      "size_bytes": 7355626,
+      "last_modified": "2026-11-28T09:17:53.485Z"
+    },
+    {
+      "ticker": "HNST",
+      "size_bytes": 3040771,
+      "last_modified": "2026-11-28T09:18:32.944Z"
+    },
+    {
+      "ticker": "HOG",
+      "size_bytes": 6070675,
+      "last_modified": "2026-11-28T09:18:49.901Z"
+    },
+    {
+      "ticker": "HOLX",
+      "size_bytes": 5118611,
+      "last_modified": "2026-10-26T03:35:05.474Z"
+    },
+    {
+      "ticker": "HON",
+      "size_bytes": 6883226,
+      "last_modified": "2026-11-28T09:19:16.215Z"
+    },
+    {
+      "ticker": "HOOD",
+      "size_bytes": 7116248,
+      "last_modified": "2026-11-28T09:18:13.122Z"
+    },
+    {
+      "ticker": "HP",
+      "size_bytes": 5394758,
+      "last_modified": "2026-11-28T09:18:49.611Z"
+    },
+    {
+      "ticker": "HPE",
+      "size_bytes": 6662316,
+      "last_modified": "2026-11-28T09:19:10.350Z"
+    },
+    {
+      "ticker": "HPQ",
+      "size_bytes": 6780501,
+      "last_modified": "2026-11-28T09:19:38.950Z"
+    },
+    {
+      "ticker": "HRB",
+      "size_bytes": 5522990,
+      "last_modified": "2026-11-28T09:18:33.975Z"
+    },
+    {
+      "ticker": "HRI",
+      "size_bytes": 4294655,
+      "last_modified": "2026-11-28T09:19:07.565Z"
+    },
+    {
+      "ticker": "HRL",
+      "size_bytes": 5964722,
+      "last_modified": "2026-11-28T09:19:31.303Z"
+    },
+    {
+      "ticker": "HSIC",
+      "size_bytes": 5456889,
+      "last_modified": "2026-11-28T09:19:59.375Z"
+    },
+    {
+      "ticker": "HST",
+      "size_bytes": 6161257,
+      "last_modified": "2026-11-28T09:18:54.277Z"
+    },
+    {
+      "ticker": "HSY",
+      "size_bytes": 6527274,
+      "last_modified": "2026-11-28T09:19:23.756Z"
+    },
+    {
+      "ticker": "HTZ",
+      "size_bytes": 5342546,
+      "last_modified": "2026-11-28T09:19:49.838Z"
+    },
+    {
+      "ticker": "HUM",
+      "size_bytes": 7403442,
+      "last_modified": "2026-11-28T09:20:17.494Z"
+    },
+    {
+      "ticker": "HYG",
+      "size_bytes": 6131774,
+      "last_modified": "2026-11-28T09:19:13.859Z"
+    },
+    {
+      "ticker": "IAI",
+      "size_bytes": 850177,
+      "last_modified": "2026-11-28T09:19:34.641Z"
+    },
+    {
+      "ticker": "IAK",
+      "size_bytes": 393148,
+      "last_modified": "2026-11-28T09:19:59.195Z"
+    },
+    {
+      "ticker": "IAT",
+      "size_bytes": 967794,
+      "last_modified": "2026-11-28T09:20:29.790Z"
+    },
+    {
+      "ticker": "IAU",
+      "size_bytes": 3798690,
+      "last_modified": "2026-11-28T09:19:32.844Z"
+    },
+    {
+      "ticker": "IBB",
+      "size_bytes": 4391426,
+      "last_modified": "2026-11-28T09:19:47.154Z"
+    },
+    {
+      "ticker": "IBKR",
+      "size_bytes": 6580419,
+      "last_modified": "2026-11-28T09:20:13.744Z"
+    },
+    {
+      "ticker": "IBM",
+      "size_bytes": 7551270,
+      "last_modified": "2026-11-28T09:20:45.403Z"
+    },
+    {
+      "ticker": "IBND",
+      "size_bytes": 183119,
+      "last_modified": "2026-11-28T09:19:39.321Z"
+    },
+    {
+      "ticker": "ICE",
+      "size_bytes": 7031011,
+      "last_modified": "2026-11-28T09:20:04.299Z"
+    },
+    {
+      "ticker": "ICF",
+      "size_bytes": 356885,
+      "last_modified": "2026-11-28T09:20:23.583Z"
+    },
+    {
+      "ticker": "IDHQ",
+      "size_bytes": 196640,
+      "last_modified": "2026-11-28T09:20:56.766Z"
+    },
+    {
+      "ticker": "IDU",
+      "size_bytes": 340323,
+      "last_modified": "2026-11-28T09:19:43.553Z"
+    },
+    {
+      "ticker": "IDV",
+      "size_bytes": 1639645,
+      "last_modified": "2026-11-28T09:20:20.787Z"
+    },
+    {
+      "ticker": "IDX",
+      "size_bytes": 126370,
+      "last_modified": "2026-11-28T09:20:28.109Z"
+    },
+    {
+      "ticker": "IDXX",
+      "size_bytes": 6665897,
+      "last_modified": "2026-11-28T09:21:10.134Z"
+    },
+    {
+      "ticker": "IEF",
+      "size_bytes": 4299037,
+      "last_modified": "2026-11-28T09:19:54.866Z"
+    },
+    {
+      "ticker": "IEI",
+      "size_bytes": 1835487,
+      "last_modified": "2026-11-28T09:20:30.381Z"
+    },
+    {
+      "ticker": "IEO",
+      "size_bytes": 492820,
+      "last_modified": "2026-11-28T09:20:33.018Z"
+    },
+    {
+      "ticker": "IEUS",
+      "size_bytes": 68932,
+      "last_modified": "2026-11-28T09:21:20.100Z"
+    },
+    {
+      "ticker": "IEV",
+      "size_bytes": 917512,
+      "last_modified": "2026-11-28T09:20:04.530Z"
+    },
+    {
+      "ticker": "IEX",
+      "size_bytes": 5177804,
+      "last_modified": "2026-11-28T09:20:43.702Z"
+    },
+    {
+      "ticker": "IEZ",
+      "size_bytes": 625671,
+      "last_modified": "2026-11-28T09:20:39.180Z"
+    },
+    {
+      "ticker": "IFF",
+      "size_bytes": 6093327,
+      "last_modified": "2026-11-28T09:21:33.444Z"
+    },
+    {
+      "ticker": "IFGL",
+      "size_bytes": 90163,
+      "last_modified": "2026-11-28T09:20:08.898Z"
+    },
+    {
+      "ticker": "IGE",
+      "size_bytes": 443429,
+      "last_modified": "2026-11-28T09:20:52.365Z"
+    },
+    {
+      "ticker": "IGF",
+      "size_bytes": 1958520,
+      "last_modified": "2026-11-28T09:20:47.545Z"
+    },
+    {
+      "ticker": "IGM",
+      "size_bytes": 1294812,
+      "last_modified": "2026-11-28T09:21:47.765Z"
+    },
+    {
+      "ticker": "IGN",
+      "size_bytes": 20911,
+      "last_modified": "2026-10-26T03:35:31.423Z"
+    },
+    {
+      "ticker": "IGV",
+      "size_bytes": 6222479,
+      "last_modified": "2026-11-28T09:20:22.297Z"
+    },
+    {
+      "ticker": "IHE",
+      "size_bytes": 435277,
+      "last_modified": "2026-11-28T09:20:57.349Z"
+    },
+    {
+      "ticker": "IHF",
+      "size_bytes": 860024,
+      "last_modified": "2026-11-28T09:20:54.133Z"
+    },
+    {
+      "ticker": "IHI",
+      "size_bytes": 2965251,
+      "last_modified": "2026-11-28T09:21:58.360Z"
+    },
+    {
+      "ticker": "IJH",
+      "size_bytes": 4283451,
+      "last_modified": "2026-11-28T09:20:38.474Z"
+    },
+    {
+      "ticker": "IJJ",
+      "size_bytes": 628812,
+      "last_modified": "2026-11-28T09:21:01.959Z"
+    },
+    {
+      "ticker": "IJK",
+      "size_bytes": 896557,
+      "last_modified": "2026-11-28T09:20:59.637Z"
+    },
+    {
+      "ticker": "IJR",
+      "size_bytes": 4853450,
+      "last_modified": "2026-11-28T09:22:12.366Z"
+    },
+    {
+      "ticker": "IJS",
+      "size_bytes": 914708,
+      "last_modified": "2026-11-28T09:20:47.061Z"
+    },
+    {
+      "ticker": "IJT",
+      "size_bytes": 576405,
+      "last_modified": "2026-11-28T09:21:07.485Z"
+    },
+    {
+      "ticker": "ILCB",
+      "size_bytes": 75249,
+      "last_modified": "2026-10-26T03:35:35.983Z"
+    },
+    {
+      "ticker": "ILCG",
+      "size_bytes": 249354,
+      "last_modified": "2026-11-28T09:21:03.728Z"
+    },
+    {
+      "ticker": "ILCV",
+      "size_bytes": 119983,
+      "last_modified": "2026-11-28T09:22:19.992Z"
+    },
+    {
+      "ticker": "ILF",
+      "size_bytes": 2489351,
+      "last_modified": "2026-11-28T09:20:57.565Z"
+    },
+    {
+      "ticker": "ILMN",
+      "size_bytes": 7179297,
+      "last_modified": "2026-11-28T09:21:23.290Z"
+    },
+    {
+      "ticker": "ILTB",
+      "size_bytes": 158635,
+      "last_modified": "2026-11-28T09:21:07.483Z"
+    },
+    {
+      "ticker": "IMCB",
+      "size_bytes": 110525,
+      "last_modified": "2026-11-28T09:22:24.166Z"
+    },
+    {
+      "ticker": "IMCG",
+      "size_bytes": 324072,
+      "last_modified": "2026-11-28T09:21:03.997Z"
+    },
+    {
+      "ticker": "IMCV",
+      "size_bytes": 101969,
+      "last_modified": "2026-11-28T09:21:31.978Z"
+    },
+    {
+      "ticker": "INCY",
+      "size_bytes": 5989161,
+      "last_modified": "2026-11-28T09:21:21.131Z"
+    },
+    {
+      "ticker": "INDL",
+      "size_bytes": 193874,
+      "last_modified": "2026-11-28T09:22:27.957Z"
+    },
+    {
+      "ticker": "INMD",
+      "size_bytes": 4770101,
+      "last_modified": "2026-11-28T09:21:16.084Z"
+    },
+    {
+      "ticker": "INTC",
+      "size_bytes": 7627200,
+      "last_modified": "2026-11-28T09:21:47.372Z"
+    },
+    {
+      "ticker": "INTU",
+      "size_bytes": 8352469,
+      "last_modified": "2026-11-28T09:21:41.549Z"
+    },
+    {
+      "ticker": "IOO",
+      "size_bytes": 627643,
+      "last_modified": "2026-11-28T09:22:33.497Z"
+    },
+    {
+      "ticker": "IP",
+      "size_bytes": 6412151,
+      "last_modified": "2026-11-28T09:21:35.079Z"
+    },
+    {
+      "ticker": "IPG",
+      "size_bytes": 4718309,
+      "last_modified": "2026-10-26T03:35:45.443Z"
+    },
+    {
+      "ticker": "IPGP",
+      "size_bytes": 3987004,
+      "last_modified": "2026-11-28T09:22:05.922Z"
+    },
+    {
+      "ticker": "IQ",
+      "size_bytes": 4131314,
+      "last_modified": "2026-11-28T09:22:01.359Z"
+    },
+    {
+      "ticker": "IQV",
+      "size_bytes": 6575517,
+      "last_modified": "2026-11-28T09:22:48.661Z"
+    },
+    {
+      "ticker": "IR",
+      "size_bytes": 6531553,
+      "last_modified": "2026-11-28T09:21:59.636Z"
+    },
+    {
+      "ticker": "IRM",
+      "size_bytes": 5918788,
+      "last_modified": "2026-11-28T09:22:21.036Z"
+    },
+    {
+      "ticker": "ISCB",
+      "size_bytes": 33963,
+      "last_modified": "2026-10-26T03:35:47.965Z"
+    },
+    {
+      "ticker": "ISCG",
+      "size_bytes": 132944,
+      "last_modified": "2026-11-28T09:22:08.524Z"
+    },
+    {
+      "ticker": "ISCV",
+      "size_bytes": 85657,
+      "last_modified": "2026-11-28T09:22:58.646Z"
+    },
+    {
+      "ticker": "ISRG",
+      "size_bytes": 8087689,
+      "last_modified": "2026-11-28T09:22:19.343Z"
+    },
+    {
+      "ticker": "IT",
+      "size_bytes": 6554941,
+      "last_modified": "2026-11-28T09:22:40.700Z"
+    },
+    {
+      "ticker": "ITA",
+      "size_bytes": 2381893,
+      "last_modified": "2026-11-28T09:22:16.979Z"
+    },
+    {
+      "ticker": "ITB",
+      "size_bytes": 4504044,
+      "last_modified": "2026-11-28T09:23:10.318Z"
+    },
+    {
+      "ticker": "ITOT",
+      "size_bytes": 3122739,
+      "last_modified": "2026-11-28T09:22:37.862Z"
+    },
+    {
+      "ticker": "ITW",
+      "size_bytes": 6374777,
+      "last_modified": "2026-11-28T09:22:59.625Z"
+    },
+    {
+      "ticker": "IUSG",
+      "size_bytes": 1106188,
+      "last_modified": "2026-11-28T09:22:23.018Z"
+    },
+    {
+      "ticker": "IUSV",
+      "size_bytes": 1232082,
+      "last_modified": "2026-11-28T09:23:20.243Z"
+    },
+    {
+      "ticker": "IVE",
+      "size_bytes": 1820025,
+      "last_modified": "2026-11-28T09:22:46.726Z"
+    },
+    {
+      "ticker": "IVV",
+      "size_bytes": 6506856,
+      "last_modified": "2026-11-28T09:23:18.624Z"
+    },
+    {
+      "ticker": "IVW",
+      "size_bytes": 3167374,
+      "last_modified": "2026-11-28T09:22:33.448Z"
+    },
+    {
+      "ticker": "IVZ",
+      "size_bytes": 6007042,
+      "last_modified": "2026-11-28T09:23:34.568Z"
+    },
+    {
+      "ticker": "IWB",
+      "size_bytes": 2519809,
+      "last_modified": "2026-11-28T09:22:55.839Z"
+    },
+    {
+      "ticker": "IWC",
+      "size_bytes": 487839,
+      "last_modified": "2026-11-28T09:23:29.637Z"
+    },
+    {
+      "ticker": "IWD",
+      "size_bytes": 3560954,
+      "last_modified": "2026-11-28T09:22:45.325Z"
+    },
+    {
+      "ticker": "IWF",
+      "size_bytes": 3817165,
+      "last_modified": "2026-11-28T09:23:53.584Z"
+    },
+    {
+      "ticker": "IWM",
+      "size_bytes": 7833955,
+      "last_modified": "2026-11-28T09:23:14.025Z"
+    },
+    {
+      "ticker": "IWN",
+      "size_bytes": 2939635,
+      "last_modified": "2026-11-28T09:23:39.792Z"
+    },
+    {
+      "ticker": "IWO",
+      "size_bytes": 3071778,
+      "last_modified": "2026-11-28T09:22:56.625Z"
+    },
+    {
+      "ticker": "IWP",
+      "size_bytes": 1951169,
+      "last_modified": "2026-11-28T09:24:02.151Z"
+    },
+    {
+      "ticker": "IWR",
+      "size_bytes": 2916708,
+      "last_modified": "2026-11-28T09:23:31.790Z"
+    },
+    {
+      "ticker": "IWS",
+      "size_bytes": 1061155,
+      "last_modified": "2026-11-28T09:23:46.936Z"
+    },
+    {
+      "ticker": "IWV",
+      "size_bytes": 1145363,
+      "last_modified": "2026-11-28T09:23:03.270Z"
+    },
+    {
+      "ticker": "IXC",
+      "size_bytes": 1710153,
+      "last_modified": "2026-11-28T09:24:11.003Z"
+    },
+    {
+      "ticker": "IXG",
+      "size_bytes": 288786,
+      "last_modified": "2026-11-28T09:23:38.023Z"
+    },
+    {
+      "ticker": "IXJ",
+      "size_bytes": 1165124,
+      "last_modified": "2026-11-28T09:23:54.290Z"
+    },
+    {
+      "ticker": "IXN",
+      "size_bytes": 1311387,
+      "last_modified": "2026-11-28T09:23:10.713Z"
+    },
+    {
+      "ticker": "IXP",
+      "size_bytes": 220892,
+      "last_modified": "2026-11-28T09:24:14.955Z"
+    },
+    {
+      "ticker": "IYC",
+      "size_bytes": 429015,
+      "last_modified": "2026-11-28T09:23:41.833Z"
+    },
+    {
+      "ticker": "IYE",
+      "size_bytes": 1654590,
+      "last_modified": "2026-11-28T09:24:02.858Z"
+    },
+    {
+      "ticker": "IYF",
+      "size_bytes": 1053238,
+      "last_modified": "2026-11-28T09:23:17.164Z"
+    },
+    {
+      "ticker": "IYG",
+      "size_bytes": 400674,
+      "last_modified": "2026-11-28T09:24:19.845Z"
+    },
+    {
+      "ticker": "IYH",
+      "size_bytes": 1291286,
+      "last_modified": "2026-11-28T09:23:49.019Z"
+    },
+    {
+      "ticker": "IYJ",
+      "size_bytes": 338431,
+      "last_modified": "2026-11-28T09:24:07.854Z"
+    },
+    {
+      "ticker": "IYK",
+      "size_bytes": 898364,
+      "last_modified": "2026-11-28T09:23:23.643Z"
+    },
+    {
+      "ticker": "IYM",
+      "size_bytes": 389180,
+      "last_modified": "2026-11-28T09:24:25.363Z"
+    },
+    {
+      "ticker": "IYR",
+      "size_bytes": 6440313,
+      "last_modified": "2026-11-28T09:24:03.215Z"
+    },
+    {
+      "ticker": "IYT",
+      "size_bytes": 2182958,
+      "last_modified": "2026-11-28T09:24:16.631Z"
+    },
+    {
+      "ticker": "IYW",
+      "size_bytes": 1849563,
+      "last_modified": "2026-11-28T09:23:32.663Z"
+    },
+    {
+      "ticker": "IYY",
+      "size_bytes": 163297,
+      "last_modified": "2026-11-28T06:59:53.103Z"
+    },
+    {
+      "ticker": "IYZ",
+      "size_bytes": 1598543,
+      "last_modified": "2026-11-28T09:24:33.860Z"
+    },
+    {
+      "ticker": "IZRL",
+      "size_bytes": 108684,
+      "last_modified": "2026-11-28T07:00:10.310Z"
+    },
+    {
+      "ticker": "J",
+      "size_bytes": 5011911,
+      "last_modified": "2026-11-28T09:24:24.604Z"
+    },
+    {
+      "ticker": "JBHT",
+      "size_bytes": 6211720,
+      "last_modified": "2026-11-28T09:24:31.913Z"
+    },
+    {
+      "ticker": "JBLU",
+      "size_bytes": 5341747,
+      "last_modified": "2026-11-28T09:23:46.738Z"
+    },
+    {
+      "ticker": "JCI",
+      "size_bytes": 7062720,
+      "last_modified": "2026-11-28T09:24:49.521Z"
+    },
+    {
+      "ticker": "JD",
+      "size_bytes": 6939388,
+      "last_modified": "2026-11-28T09:24:42.993Z"
+    },
+    {
+      "ticker": "JEF",
+      "size_bytes": 5467410,
+      "last_modified": "2026-11-28T09:24:51.245Z"
+    },
+    {
+      "ticker": "JKHY",
+      "size_bytes": 5280321,
+      "last_modified": "2026-11-28T09:24:06.427Z"
+    },
+    {
+      "ticker": "JMIA",
+      "size_bytes": 3153826,
+      "last_modified": "2026-11-28T09:25:09.701Z"
+    },
+    {
+      "ticker": "JNJ",
+      "size_bytes": 7482884,
+      "last_modified": "2026-11-28T09:25:06.019Z"
+    },
+    {
+      "ticker": "JNK",
+      "size_bytes": 4358638,
+      "last_modified": "2026-11-28T09:25:07.677Z"
+    },
+    {
+      "ticker": "JNPR",
+      "size_bytes": 3922498,
+      "last_modified": "2026-10-26T03:36:17.894Z"
+    },
+    {
+      "ticker": "JPM",
+      "size_bytes": 8068370,
+      "last_modified": "2026-11-28T09:24:27.403Z"
+    },
+    {
+      "ticker": "JPXN",
+      "size_bytes": 105536,
+      "last_modified": "2026-11-28T05:40:00.363Z"
+    },
+    {
+      "ticker": "JWN",
+      "size_bytes": 4047352,
+      "last_modified": "2026-10-26T03:36:17.686Z"
+    },
+    {
+      "ticker": "JXI",
+      "size_bytes": 153490,
+      "last_modified": "2026-11-28T09:25:15.862Z"
+    },
+    {
+      "ticker": "K",
+      "size_bytes": 4599774,
+      "last_modified": "2026-10-26T03:36:20.301Z"
+    },
+    {
+      "ticker": "KBE",
+      "size_bytes": 4139960,
+      "last_modified": "2026-11-28T09:25:27.346Z"
+    },
+    {
+      "ticker": "KBR",
+      "size_bytes": 5314159,
+      "last_modified": "2026-11-28T09:25:33.460Z"
+    },
+    {
+      "ticker": "KCE",
+      "size_bytes": 242071,
+      "last_modified": "2026-11-28T09:24:44.060Z"
+    },
+    {
+      "ticker": "KD",
+      "size_bytes": 5520672,
+      "last_modified": "2026-11-28T09:25:29.334Z"
+    },
+    {
+      "ticker": "KDP",
+      "size_bytes": 6514901,
+      "last_modified": "2026-11-28T09:25:46.155Z"
+    },
+    {
+      "ticker": "KEX",
+      "size_bytes": 4549533,
+      "last_modified": "2026-11-28T09:25:51.830Z"
+    },
+    {
+      "ticker": "KEY",
+      "size_bytes": 6388299,
+      "last_modified": "2026-11-28T09:25:01.184Z"
+    },
+    {
+      "ticker": "KEYS",
+      "size_bytes": 6357724,
+      "last_modified": "2026-11-28T09:25:49.315Z"
+    },
+    {
+      "ticker": "KHC",
+      "size_bytes": 6626904,
+      "last_modified": "2026-11-28T09:26:12.589Z"
+    },
+    {
+      "ticker": "KIE",
+      "size_bytes": 3155557,
+      "last_modified": "2026-11-28T09:26:06.649Z"
+    },
+    {
+      "ticker": "KIM",
+      "size_bytes": 5796803,
+      "last_modified": "2026-11-28T09:25:22.598Z"
+    },
+    {
+      "ticker": "KLAC",
+      "size_bytes": 9323904,
+      "last_modified": "2026-11-28T09:26:11.504Z"
+    },
+    {
+      "ticker": "KMB",
+      "size_bytes": 6422122,
+      "last_modified": "2026-11-28T09:26:34.864Z"
+    },
+    {
+      "ticker": "KMI",
+      "size_bytes": 6373625,
+      "last_modified": "2026-11-28T09:26:24.791Z"
+    },
+    {
+      "ticker": "KMX",
+      "size_bytes": 6537843,
+      "last_modified": "2026-11-28T09:25:43.847Z"
+    },
+    {
+      "ticker": "KNX",
+      "size_bytes": 6178020,
+      "last_modified": "2026-11-28T09:26:31.545Z"
+    },
+    {
+      "ticker": "KO",
+      "size_bytes": 7114888,
+      "last_modified": "2026-11-28T09:26:56.553Z"
+    },
+    {
+      "ticker": "KR",
+      "size_bytes": 6696837,
+      "last_modified": "2026-11-28T09:26:49.651Z"
+    },
+    {
+      "ticker": "KRE",
+      "size_bytes": 6922216,
+      "last_modified": "2026-11-28T09:26:07.470Z"
+    },
+    {
+      "ticker": "KRTX",
+      "size_bytes": 2271184,
+      "last_modified": "2026-10-26T03:36:33.705Z"
+    },
+    {
+      "ticker": "KSS",
+      "size_bytes": 6535718,
+      "last_modified": "2026-11-28T09:26:54.463Z"
+    },
+    {
+      "ticker": "KWT",
+      "size_bytes": 35136,
+      "last_modified": "2026-11-28T04:12:32.932Z"
+    },
+    {
+      "ticker": "KXI",
+      "size_bytes": 804467,
+      "last_modified": "2026-11-28T09:27:09.891Z"
+    },
+    {
+      "ticker": "L",
+      "size_bytes": 4628844,
+      "last_modified": "2026-11-28T09:27:08.025Z"
+    },
+    {
+      "ticker": "LBTYA",
+      "size_bytes": 4369234,
+      "last_modified": "2026-11-28T09:26:29.724Z"
+    },
+    {
+      "ticker": "LBTYK",
+      "size_bytes": 4394275,
+      "last_modified": "2026-11-28T09:27:13.327Z"
+    },
+    {
+      "ticker": "LC",
+      "size_bytes": 4666431,
+      "last_modified": "2026-11-28T09:27:21.967Z"
+    },
+    {
+      "ticker": "LCID",
+      "size_bytes": 5973825,
+      "last_modified": "2026-11-28T09:27:24.884Z"
+    },
+    {
+      "ticker": "LDOS",
+      "size_bytes": 5606270,
+      "last_modified": "2026-11-28T09:26:48.536Z"
+    },
+    {
+      "ticker": "LEG",
+      "size_bytes": 4562447,
+      "last_modified": "2026-10-26T03:36:38.546Z"
+    },
+    {
+      "ticker": "LEN",
+      "size_bytes": 7010198,
+      "last_modified": "2026-11-28T09:27:33.737Z"
+    },
+    {
+      "ticker": "LEVI",
+      "size_bytes": 5211631,
+      "last_modified": "2026-11-28T09:27:38.955Z"
+    },
+    {
+      "ticker": "LH",
+      "size_bytes": 5770121,
+      "last_modified": "2026-11-28T09:27:45.016Z"
+    },
+    {
+      "ticker": "LHCG",
+      "size_bytes": 813371,
+      "last_modified": "2026-10-26T03:36:41.411Z"
+    },
+    {
+      "ticker": "LHX",
+      "size_bytes": 6681169,
+      "last_modified": "2026-11-28T09:27:08.088Z"
+    },
+    {
+      "ticker": "LIN",
+      "size_bytes": 7558088,
+      "last_modified": "2026-11-28T09:27:55.912Z"
+    },
+    {
+      "ticker": "LKQ",
+      "size_bytes": 5947643,
+      "last_modified": "2026-11-28T09:28:00.456Z"
+    },
+    {
+      "ticker": "LLY",
+      "size_bytes": 9394108,
+      "last_modified": "2026-11-28T09:28:07.417Z"
+    },
+    {
+      "ticker": "LMT",
+      "size_bytes": 7197868,
+      "last_modified": "2026-11-28T09:27:28.358Z"
+    },
+    {
+      "ticker": "LNC",
+      "size_bytes": 5765925,
+      "last_modified": "2026-11-28T09:28:19.624Z"
+    },
+    {
+      "ticker": "LNT",
+      "size_bytes": 5689181,
+      "last_modified": "2026-11-28T09:28:19.056Z"
+    },
+    {
+      "ticker": "LOW",
+      "size_bytes": 7209853,
+      "last_modified": "2026-11-28T09:28:28.000Z"
+    },
+    {
+      "ticker": "LQD",
+      "size_bytes": 6536177,
+      "last_modified": "2026-11-28T09:27:50.616Z"
+    },
+    {
+      "ticker": "LRCX",
+      "size_bytes": 9328773,
+      "last_modified": "2026-11-28T09:28:39.557Z"
+    },
+    {
+      "ticker": "LSTR",
+      "size_bytes": 4562291,
+      "last_modified": "2026-11-28T09:28:37.122Z"
+    },
+    {
+      "ticker": "LULU",
+      "size_bytes": 7973179,
+      "last_modified": "2026-11-28T09:28:49.990Z"
+    },
+    {
+      "ticker": "LUMN",
+      "size_bytes": 5278654,
+      "last_modified": "2026-11-28T09:28:11.259Z"
+    },
+    {
+      "ticker": "LUV",
+      "size_bytes": 6803430,
+      "last_modified": "2026-11-28T09:29:01.412Z"
+    },
+    {
+      "ticker": "LVS",
+      "size_bytes": 6888378,
+      "last_modified": "2026-11-28T09:28:57.774Z"
+    },
+    {
+      "ticker": "LW",
+      "size_bytes": 6154384,
+      "last_modified": "2026-11-28T09:29:09.547Z"
+    },
+    {
+      "ticker": "LYB",
+      "size_bytes": 6706803,
+      "last_modified": "2026-11-28T09:28:30.717Z"
+    },
+    {
+      "ticker": "LYFT",
+      "size_bytes": 6899168,
+      "last_modified": "2026-11-28T09:29:23.267Z"
+    },
+    {
+      "ticker": "LYV",
+      "size_bytes": 6550722,
+      "last_modified": "2026-11-28T09:29:22.862Z"
+    },
+    {
+      "ticker": "M",
+      "size_bytes": 6365914,
+      "last_modified": "2026-11-28T09:29:29.328Z"
+    },
+    {
+      "ticker": "MA",
+      "size_bytes": 8219292,
+      "last_modified": "2026-11-28T09:28:53.671Z"
+    },
+    {
+      "ticker": "MAA",
+      "size_bytes": 5398685,
+      "last_modified": "2026-11-28T09:29:43.206Z"
+    },
+    {
+      "ticker": "MAC",
+      "size_bytes": 4842924,
+      "last_modified": "2026-11-28T09:29:41.436Z"
+    },
+    {
+      "ticker": "MAR",
+      "size_bytes": 7409225,
+      "last_modified": "2026-11-28T09:29:49.908Z"
+    },
+    {
+      "ticker": "MARA",
+      "size_bytes": 6871425,
+      "last_modified": "2026-11-28T09:29:17.683Z"
+    },
+    {
+      "ticker": "MAS",
+      "size_bytes": 6231449,
+      "last_modified": "2026-11-28T09:30:01.722Z"
+    },
+    {
+      "ticker": "MAT",
+      "size_bytes": 5623831,
+      "last_modified": "2026-11-28T09:30:00.406Z"
+    },
+    {
+      "ticker": "MATX",
+      "size_bytes": 4057549,
+      "last_modified": "2026-11-28T09:30:07.160Z"
+    },
+    {
+      "ticker": "MBB",
+      "size_bytes": 3310689,
+      "last_modified": "2026-11-28T09:29:36.698Z"
+    },
+    {
+      "ticker": "MCD",
+      "size_bytes": 7268740,
+      "last_modified": "2026-11-28T09:30:23.671Z"
+    },
+    {
+      "ticker": "MCHP",
+      "size_bytes": 7137126,
+      "last_modified": "2026-11-28T09:30:26.705Z"
+    },
+    {
+      "ticker": "MCK",
+      "size_bytes": 7756864,
+      "last_modified": "2026-11-28T09:30:23.028Z"
+    },
+    {
+      "ticker": "MCO",
+      "size_bytes": 6839388,
+      "last_modified": "2026-11-28T09:29:53.971Z"
+    },
+    {
+      "ticker": "MDB",
+      "size_bytes": 7679097,
+      "last_modified": "2026-11-28T09:30:45.880Z"
+    },
+    {
+      "ticker": "MDLZ",
+      "size_bytes": 6845592,
+      "last_modified": "2026-11-28T09:30:49.781Z"
+    },
+    {
+      "ticker": "MDT",
+      "size_bytes": 7147672,
+      "last_modified": "2026-11-28T09:30:42.836Z"
+    },
+    {
+      "ticker": "MDY",
+      "size_bytes": 3421843,
+      "last_modified": "2026-11-28T09:30:09.781Z"
+    },
+    {
+      "ticker": "MDYG",
+      "size_bytes": 354906,
+      "last_modified": "2026-11-28T09:30:56.747Z"
+    },
+    {
+      "ticker": "MDYV",
+      "size_bytes": 389665,
+      "last_modified": "2026-11-28T09:31:06.148Z"
+    },
+    {
+      "ticker": "MELI",
+      "size_bytes": 9145199,
+      "last_modified": "2026-11-28T09:31:05.929Z"
+    },
+    {
+      "ticker": "MET",
+      "size_bytes": 6669241,
+      "last_modified": "2026-11-28T09:30:23.894Z"
+    },
+    {
+      "ticker": "MGM",
+      "size_bytes": 6535369,
+      "last_modified": "2026-11-28T09:31:11.689Z"
+    },
+    {
+      "ticker": "MHK",
+      "size_bytes": 5523409,
+      "last_modified": "2026-11-28T09:31:20.507Z"
+    },
+    {
+      "ticker": "MIDU",
+      "size_bytes": 130050,
+      "last_modified": "2026-11-28T09:31:13.351Z"
+    },
+    {
+      "ticker": "MINT",
+      "size_bytes": 943943,
+      "last_modified": "2026-11-28T09:30:38.174Z"
+    },
+    {
+      "ticker": "MKC",
+      "size_bytes": 6178327,
+      "last_modified": "2026-11-28T09:31:36.423Z"
+    },
+    {
+      "ticker": "MKTX",
+      "size_bytes": 5589098,
+      "last_modified": "2026-11-28T09:31:39.646Z"
+    },
+    {
+      "ticker": "MLCO",
+      "size_bytes": 4418900,
+      "last_modified": "2026-11-28T09:31:26.083Z"
+    },
+    {
+      "ticker": "MLM",
+      "size_bytes": 6332098,
+      "last_modified": "2026-11-28T09:30:51.740Z"
+    },
+    {
+      "ticker": "MMC",
+      "size_bytes": 5475930,
+      "last_modified": "2026-10-26T03:37:21.268Z"
+    },
+    {
+      "ticker": "MMM",
+      "size_bytes": 6918237,
+      "last_modified": "2026-11-28T09:31:59.193Z"
+    },
+    {
+      "ticker": "MNDT",
+      "size_bytes": 428376,
+      "last_modified": "2026-10-26T03:37:12.876Z"
+    },
+    {
+      "ticker": "MNST",
+      "size_bytes": 6980854,
+      "last_modified": "2026-11-28T09:31:59.134Z"
+    },
+    {
+      "ticker": "MO",
+      "size_bytes": 6775042,
+      "last_modified": "2026-11-28T09:31:44.578Z"
+    },
+    {
+      "ticker": "MOH",
+      "size_bytes": 6067865,
+      "last_modified": "2026-11-28T09:31:10.499Z"
+    },
+    {
+      "ticker": "MOMO",
+      "size_bytes": 3228775,
+      "last_modified": "2026-11-28T09:32:18.174Z"
+    },
+    {
+      "ticker": "MOO",
+      "size_bytes": 944035,
+      "last_modified": "2026-11-28T09:32:13.933Z"
+    },
+    {
+      "ticker": "MOS",
+      "size_bytes": 6966122,
+      "last_modified": "2026-11-28T09:32:08.027Z"
+    },
+    {
+      "ticker": "MPC",
+      "size_bytes": 7634698,
+      "last_modified": "2026-11-28T09:31:30.496Z"
+    },
+    {
+      "ticker": "MPWR",
+      "size_bytes": 8247738,
+      "last_modified": "2026-11-28T09:32:35.679Z"
+    },
+    {
+      "ticker": "MRK",
+      "size_bytes": 7365783,
+      "last_modified": "2026-11-28T09:32:29.627Z"
+    },
+    {
+      "ticker": "MRNA",
+      "size_bytes": 7724004,
+      "last_modified": "2026-11-28T09:32:31.178Z"
+    },
+    {
+      "ticker": "MRO",
+      "size_bytes": 3913885,
+      "last_modified": "2026-10-26T03:37:18.796Z"
+    },
+    {
+      "ticker": "MRVL",
+      "size_bytes": 7933038,
+      "last_modified": "2026-11-28T09:31:57.038Z"
+    },
+    {
+      "ticker": "MS",
+      "size_bytes": 7558205,
+      "last_modified": "2026-11-28T09:32:55.355Z"
+    },
+    {
+      "ticker": "MSCI",
+      "size_bytes": 6331061,
+      "last_modified": "2026-11-28T09:32:51.907Z"
+    },
+    {
+      "ticker": "MSFT",
+      "size_bytes": 8623719,
+      "last_modified": "2026-11-28T09:32:54.500Z"
+    },
+    {
+      "ticker": "MSI",
+      "size_bytes": 6601792,
+      "last_modified": "2026-11-28T09:32:20.617Z"
+    },
+    {
+      "ticker": "MTB",
+      "size_bytes": 6205873,
+      "last_modified": "2026-11-28T09:33:18.218Z"
+    },
+    {
+      "ticker": "MTCH",
+      "size_bytes": 7003459,
+      "last_modified": "2026-11-28T09:33:11.526Z"
+    },
+    {
+      "ticker": "MTD",
+      "size_bytes": 6491506,
+      "last_modified": "2026-11-28T09:33:16.269Z"
+    },
+    {
+      "ticker": "MU",
+      "size_bytes": 8815517,
+      "last_modified": "2026-11-28T09:32:41.221Z"
+    },
+    {
+      "ticker": "MUB",
+      "size_bytes": 3707178,
+      "last_modified": "2026-11-28T09:33:37.381Z"
+    },
+    {
+      "ticker": "MUNI",
+      "size_bytes": 547502,
+      "last_modified": "2026-11-28T09:33:23.647Z"
+    },
+    {
+      "ticker": "MVV",
+      "size_bytes": 65258,
+      "last_modified": "2026-11-28T07:04:26.264Z"
+    },
+    {
+      "ticker": "MXI",
+      "size_bytes": 217755,
+      "last_modified": "2026-11-28T09:33:23.223Z"
+    },
+    {
+      "ticker": "MYY",
+      "size_bytes": 41096,
+      "last_modified": "2026-11-28T09:32:52.617Z"
+    },
+    {
+      "ticker": "MZZ",
+      "size_bytes": 40043,
+      "last_modified": "2026-11-28T09:33:44.063Z"
+    },
+    {
+      "ticker": "NAVI",
+      "size_bytes": 3907535,
+      "last_modified": "2026-11-28T09:33:37.031Z"
+    },
+    {
+      "ticker": "NCLH",
+      "size_bytes": 6712520,
+      "last_modified": "2026-11-28T09:33:36.249Z"
+    },
+    {
+      "ticker": "NDAQ",
+      "size_bytes": 6763486,
+      "last_modified": "2026-11-28T09:33:07.742Z"
+    },
+    {
+      "ticker": "NDSN",
+      "size_bytes": 4538554,
+      "last_modified": "2026-11-28T09:33:57.703Z"
+    },
+    {
+      "ticker": "NEE",
+      "size_bytes": 7257963,
+      "last_modified": "2026-11-28T09:33:56.485Z"
+    },
+    {
+      "ticker": "NEM",
+      "size_bytes": 7446376,
+      "last_modified": "2026-11-28T09:33:59.425Z"
+    },
+    {
+      "ticker": "NET",
+      "size_bytes": 7704786,
+      "last_modified": "2026-11-28T09:33:29.641Z"
+    },
+    {
+      "ticker": "NFLX",
+      "size_bytes": 9811212,
+      "last_modified": "2026-11-28T09:34:17.821Z"
+    },
+    {
+      "ticker": "NI",
+      "size_bytes": 6266096,
+      "last_modified": "2026-11-28T09:34:17.949Z"
+    },
+    {
+      "ticker": "NIO",
+      "size_bytes": 5914575,
+      "last_modified": "2026-11-28T09:34:21.898Z"
+    },
+    {
+      "ticker": "NKE",
+      "size_bytes": 7650427,
+      "last_modified": "2026-11-28T09:33:52.961Z"
+    },
+    {
+      "ticker": "NKLA",
+      "size_bytes": 3165257,
+      "last_modified": "2026-10-26T03:37:33.514Z"
+    },
+    {
+      "ticker": "NKTR",
+      "size_bytes": 3501503,
+      "last_modified": "2026-11-28T09:34:35.081Z"
+    },
+    {
+      "ticker": "NLOK",
+      "size_bytes": 954779,
+      "last_modified": "2026-10-26T03:37:34.545Z"
+    },
+    {
+      "ticker": "NLR",
+      "size_bytes": 1167711,
+      "last_modified": "2026-11-28T09:34:31.180Z"
+    },
+    {
+      "ticker": "NLSN",
+      "size_bytes": 653784,
+      "last_modified": "2026-10-26T03:37:34.529Z"
+    },
+    {
+      "ticker": "NOC",
+      "size_bytes": 6811605,
+      "last_modified": "2026-11-28T09:34:43.904Z"
+    },
+    {
+      "ticker": "NOK",
+      "size_bytes": 4116556,
+      "last_modified": "2026-11-28T09:34:14.062Z"
+    },
+    {
+      "ticker": "NOV",
+      "size_bytes": 5812356,
+      "last_modified": "2026-11-28T09:34:50.911Z"
+    },
+    {
+      "ticker": "NOW",
+      "size_bytes": 9122996,
+      "last_modified": "2026-11-28T09:34:47.385Z"
+    },
+    {
+      "ticker": "NRDS",
+      "size_bytes": 3349955,
+      "last_modified": "2026-11-28T09:35:00.457Z"
+    },
+    {
+      "ticker": "NRG",
+      "size_bytes": 6866034,
+      "last_modified": "2026-11-28T09:34:33.025Z"
+    },
+    {
+      "ticker": "NSC",
+      "size_bytes": 6520067,
+      "last_modified": "2026-11-28T09:35:13.475Z"
+    },
+    {
+      "ticker": "NTAP",
+      "size_bytes": 6692482,
+      "last_modified": "2026-11-28T09:35:08.054Z"
+    },
+    {
+      "ticker": "NTES",
+      "size_bytes": 5370553,
+      "last_modified": "2026-11-28T09:35:15.159Z"
+    },
+    {
+      "ticker": "NTNX",
+      "size_bytes": 6084751,
+      "last_modified": "2026-11-28T09:34:52.625Z"
+    },
+    {
+      "ticker": "NTR",
+      "size_bytes": 6062508,
+      "last_modified": "2026-11-28T09:35:38.754Z"
+    },
+    {
+      "ticker": "NTRS",
+      "size_bytes": 6039505,
+      "last_modified": "2026-11-28T09:35:27.059Z"
+    },
+    {
+      "ticker": "NUE",
+      "size_bytes": 6829658,
+      "last_modified": "2026-11-28T09:35:34.176Z"
+    },
+    {
+      "ticker": "NUGT",
+      "size_bytes": 1604275,
+      "last_modified": "2026-11-28T09:35:06.138Z"
+    },
+    {
+      "ticker": "NVDA",
+      "size_bytes": 9745726,
+      "last_modified": "2026-11-28T09:35:59.888Z"
+    },
+    {
+      "ticker": "NVR",
+      "size_bytes": 5810887,
+      "last_modified": "2026-11-28T09:35:44.320Z"
+    },
+    {
+      "ticker": "NVS",
+      "size_bytes": 5542498,
+      "last_modified": "2026-11-28T09:35:54.095Z"
+    },
+    {
+      "ticker": "NWL",
+      "size_bytes": 5419259,
+      "last_modified": "2026-11-28T09:35:19.490Z"
+    },
+    {
+      "ticker": "NWS",
+      "size_bytes": 3684617,
+      "last_modified": "2026-11-28T09:36:19.504Z"
+    },
+    {
+      "ticker": "NWSA",
+      "size_bytes": 5426756,
+      "last_modified": "2026-11-28T09:35:59.924Z"
+    },
+    {
+      "ticker": "NXPI",
+      "size_bytes": 7256586,
+      "last_modified": "2026-11-28T09:36:14.381Z"
+    },
+    {
+      "ticker": "NYC",
+      "size_bytes": 90747,
+      "last_modified": "2026-11-28T09:35:28.405Z"
+    },
+    {
+      "ticker": "NYF",
+      "size_bytes": 274025,
+      "last_modified": "2026-11-28T09:36:29.127Z"
+    },
+    {
+      "ticker": "O",
+      "size_bytes": 6512077,
+      "last_modified": "2026-11-28T09:36:19.727Z"
+    },
+    {
+      "ticker": "OAS",
+      "size_bytes": 359857,
+      "last_modified": "2026-10-26T03:37:54.725Z"
+    },
+    {
+      "ticker": "ODFL",
+      "size_bytes": 7021529,
+      "last_modified": "2026-11-28T09:36:35.277Z"
+    },
+    {
+      "ticker": "OEF",
+      "size_bytes": 1605903,
+      "last_modified": "2026-11-28T09:35:36.452Z"
+    },
+    {
+      "ticker": "OGN",
+      "size_bytes": 5301376,
+      "last_modified": "2026-11-28T09:36:41.815Z"
+    },
+    {
+      "ticker": "OIH",
+      "size_bytes": 4033543,
+      "last_modified": "2026-11-28T09:36:38.562Z"
+    },
+    {
+      "ticker": "OKE",
+      "size_bytes": 6524521,
+      "last_modified": "2026-11-28T09:36:56.234Z"
+    },
+    {
+      "ticker": "OKTA",
+      "size_bytes": 7156336,
+      "last_modified": "2026-11-28T09:35:58.196Z"
+    },
+    {
+      "ticker": "OMC",
+      "size_bytes": 6377945,
+      "last_modified": "2026-11-28T09:37:02.310Z"
+    },
+    {
+      "ticker": "ON",
+      "size_bytes": 7385956,
+      "last_modified": "2026-11-28T09:36:54.900Z"
+    },
+    {
+      "ticker": "ONON",
+      "size_bytes": 6439218,
+      "last_modified": "2026-11-28T09:37:18.558Z"
+    },
+    {
+      "ticker": "OPRA",
+      "size_bytes": 2319868,
+      "last_modified": "2026-11-28T09:36:13.294Z"
+    },
+    {
+      "ticker": "ORCL",
+      "size_bytes": 8000958,
+      "last_modified": "2026-11-28T09:37:22.115Z"
+    },
+    {
+      "ticker": "ORLY",
+      "size_bytes": 8228494,
+      "last_modified": "2026-11-28T09:37:16.573Z"
+    },
+    {
+      "ticker": "OTIS",
+      "size_bytes": 6402880,
+      "last_modified": "2026-11-28T09:37:40.831Z"
+    },
+    {
+      "ticker": "OTLY",
+      "size_bytes": 1790755,
+      "last_modified": "2026-11-28T09:36:22.017Z"
+    },
+    {
+      "ticker": "OXY",
+      "size_bytes": 7114665,
+      "last_modified": "2026-11-28T09:37:45.521Z"
+    },
+    {
+      "ticker": "PANW",
+      "size_bytes": 8688544,
+      "last_modified": "2026-11-28T09:37:37.319Z"
+    },
+    {
+      "ticker": "PARA",
+      "size_bytes": 4687143,
+      "last_modified": "2026-10-26T03:38:04.099Z"
+    },
+    {
+      "ticker": "PAYC",
+      "size_bytes": 6092066,
+      "last_modified": "2026-11-28T09:38:01.660Z"
+    },
+    {
+      "ticker": "PAYX",
+      "size_bytes": 6447790,
+      "last_modified": "2026-11-28T09:36:36.229Z"
+    },
+    {
+      "ticker": "PBCT",
+      "size_bytes": 107285,
+      "last_modified": "2026-10-26T03:38:05.198Z"
+    },
+    {
+      "ticker": "PBD",
+      "size_bytes": 190098,
+      "last_modified": "2026-11-28T09:37:57.774Z"
+    },
+    {
+      "ticker": "PBE",
+      "size_bytes": 74957,
+      "last_modified": "2026-11-28T09:37:47.568Z"
+    },
+    {
+      "ticker": "PBJ",
+      "size_bytes": 105889,
+      "last_modified": "2026-11-28T05:46:20.317Z"
+    },
+    {
+      "ticker": "PBP",
+      "size_bytes": 102391,
+      "last_modified": "2026-11-28T09:38:11.661Z"
+    },
+    {
+      "ticker": "PBR",
+      "size_bytes": 5930823,
+      "last_modified": "2026-11-28T09:36:59.406Z"
+    },
+    {
+      "ticker": "PBS",
+      "size_bytes": 11256,
+      "last_modified": "2026-10-26T03:38:08.122Z"
+    },
+    {
+      "ticker": "PBW",
+      "size_bytes": 1663452,
+      "last_modified": "2026-11-28T09:38:06.224Z"
+    },
+    {
+      "ticker": "PCAR",
+      "size_bytes": 6766058,
+      "last_modified": "2026-11-28T09:38:00.321Z"
+    },
+    {
+      "ticker": "PCG",
+      "size_bytes": 6225169,
+      "last_modified": "2026-11-28T09:38:25.500Z"
+    },
+    {
+      "ticker": "PCY",
+      "size_bytes": 989482,
+      "last_modified": "2026-11-28T09:37:14.173Z"
+    },
+    {
+      "ticker": "PDD",
+      "size_bytes": 7536618,
+      "last_modified": "2026-11-28T09:38:21.346Z"
+    },
+    {
+      "ticker": "PDN",
+      "size_bytes": 138888,
+      "last_modified": "2026-11-28T07:06:59.405Z"
+    },
+    {
+      "ticker": "PDP",
+      "size_bytes": 124042,
+      "last_modified": "2026-11-28T09:38:12.136Z"
+    },
+    {
+      "ticker": "PEAK",
+      "size_bytes": 2625934,
+      "last_modified": "2026-10-26T03:38:14.429Z"
+    },
+    {
+      "ticker": "PEG",
+      "size_bytes": 6194063,
+      "last_modified": "2026-11-28T09:38:50.541Z"
+    },
+    {
+      "ticker": "PEJ",
+      "size_bytes": 326963,
+      "last_modified": "2026-11-28T09:37:18.950Z"
+    },
+    {
+      "ticker": "PENN",
+      "size_bytes": 6324988,
+      "last_modified": "2026-11-28T09:38:42.193Z"
+    },
+    {
+      "ticker": "PEP",
+      "size_bytes": 7122225,
+      "last_modified": "2026-11-28T09:38:26.975Z"
+    },
+    {
+      "ticker": "PEY",
+      "size_bytes": 527655,
+      "last_modified": "2026-11-28T09:39:02.907Z"
+    },
+    {
+      "ticker": "PEZ",
+      "size_bytes": 23505,
+      "last_modified": "2026-11-28T07:07:04.804Z"
+    },
+    {
+      "ticker": "PFE",
+      "size_bytes": 7177688,
+      "last_modified": "2026-11-28T09:37:34.536Z"
+    },
+    {
+      "ticker": "PFF",
+      "size_bytes": 3541050,
+      "last_modified": "2026-11-28T09:39:00.301Z"
+    },
+    {
+      "ticker": "PFG",
+      "size_bytes": 5627713,
+      "last_modified": "2026-11-28T09:38:49.563Z"
+    },
+    {
+      "ticker": "PFI",
+      "size_bytes": 23955,
+      "last_modified": "2026-11-28T07:07:07.815Z"
+    },
+    {
+      "ticker": "PFM",
+      "size_bytes": 77684,
+      "last_modified": "2026-11-28T09:39:06.354Z"
+    },
+    {
+      "ticker": "PG",
+      "size_bytes": 7177239,
+      "last_modified": "2026-11-28T09:37:55.840Z"
+    },
+    {
+      "ticker": "PGF",
+      "size_bytes": 289075,
+      "last_modified": "2026-11-28T09:39:07.197Z"
+    },
+    {
+      "ticker": "PGJ",
+      "size_bytes": 127498,
+      "last_modified": "2026-11-28T09:38:57.994Z"
+    },
+    {
+      "ticker": "PGR",
+      "size_bytes": 7213584,
+      "last_modified": "2026-11-28T09:39:22.855Z"
+    },
+    {
+      "ticker": "PH",
+      "size_bytes": 7727494,
+      "last_modified": "2026-11-28T09:38:18.446Z"
+    },
+    {
+      "ticker": "PHB",
+      "size_bytes": 201376,
+      "last_modified": "2026-10-26T03:38:28.803Z"
+    },
+    {
+      "ticker": "PHM",
+      "size_bytes": 6582836,
+      "last_modified": "2026-11-28T09:39:22.143Z"
+    },
+    {
+      "ticker": "PHO",
+      "size_bytes": 386233,
+      "last_modified": "2026-11-28T09:39:04.058Z"
+    },
+    {
+      "ticker": "PID",
+      "size_bytes": 159709,
+      "last_modified": "2026-11-28T09:39:34.071Z"
+    },
+    {
+      "ticker": "PIE",
+      "size_bytes": 82744,
+      "last_modified": "2026-11-28T09:38:27.450Z"
+    },
+    {
+      "ticker": "PINS",
+      "size_bytes": 6953825,
+      "last_modified": "2026-11-28T09:39:45.312Z"
+    },
+    {
+      "ticker": "PIO",
+      "size_bytes": 54678,
+      "last_modified": "2026-11-28T09:39:08.567Z"
+    },
+    {
+      "ticker": "PIZ",
+      "size_bytes": 110961,
+      "last_modified": "2026-11-28T09:39:37.841Z"
+    },
+    {
+      "ticker": "PJP",
+      "size_bytes": 120355,
+      "last_modified": "2026-11-28T09:38:31.769Z"
+    },
+    {
+      "ticker": "PKB",
+      "size_bytes": 138425,
+      "last_modified": "2026-11-28T09:39:57.806Z"
+    },
+    {
+      "ticker": "PKG",
+      "size_bytes": 5560302,
+      "last_modified": "2026-11-28T09:39:22.739Z"
+    },
+    {
+      "ticker": "PKI",
+      "size_bytes": 1607252,
+      "last_modified": "2026-10-26T03:38:37.358Z"
+    },
+    {
+      "ticker": "PKW",
+      "size_bytes": 214221,
+      "last_modified": "2026-11-28T09:39:41.684Z"
+    },
+    {
+      "ticker": "PLD",
+      "size_bytes": 6885910,
+      "last_modified": "2026-11-28T09:38:44.835Z"
+    },
+    {
+      "ticker": "PLNT",
+      "size_bytes": 5907750,
+      "last_modified": "2026-11-28T09:40:10.627Z"
+    },
+    {
+      "ticker": "PLTK",
+      "size_bytes": 3582399,
+      "last_modified": "2026-11-28T09:39:37.583Z"
+    },
+    {
+      "ticker": "PLTR",
+      "size_bytes": 7709314,
+      "last_modified": "2026-11-28T09:39:56.267Z"
+    },
+    {
+      "ticker": "PLUG",
+      "size_bytes": 6003030,
+      "last_modified": "2026-11-28T09:39:07.139Z"
+    },
+    {
+      "ticker": "PLW",
+      "size_bytes": 44428,
+      "last_modified": "2026-10-26T03:38:41.385Z"
+    },
+    {
+      "ticker": "PM",
+      "size_bytes": 7146675,
+      "last_modified": "2026-11-28T09:40:29.885Z"
+    },
+    {
+      "ticker": "PNC",
+      "size_bytes": 6931154,
+      "last_modified": "2026-11-28T09:39:55.663Z"
+    },
+    {
+      "ticker": "PNR",
+      "size_bytes": 5871626,
+      "last_modified": "2026-11-28T09:40:21.522Z"
+    },
+    {
+      "ticker": "PNW",
+      "size_bytes": 5155903,
+      "last_modified": "2026-11-28T09:39:27.431Z"
+    },
+    {
+      "ticker": "POOL",
+      "size_bytes": 6184836,
+      "last_modified": "2026-11-28T09:40:50.470Z"
+    },
+    {
+      "ticker": "POSH",
+      "size_bytes": 665063,
+      "last_modified": "2026-10-26T03:38:46.512Z"
+    },
+    {
+      "ticker": "PPA",
+      "size_bytes": 840467,
+      "last_modified": "2026-11-28T09:40:09.487Z"
+    },
+    {
+      "ticker": "PPG",
+      "size_bytes": 6188703,
+      "last_modified": "2026-11-28T09:40:39.776Z"
+    },
+    {
+      "ticker": "PPH",
+      "size_bytes": 886116,
+      "last_modified": "2026-11-28T09:39:38.004Z"
+    },
+    {
+      "ticker": "PPL",
+      "size_bytes": 6185277,
+      "last_modified": "2026-11-28T09:41:11.371Z"
+    },
+    {
+      "ticker": "PRF",
+      "size_bytes": 749545,
+      "last_modified": "2026-11-28T09:40:16.425Z"
+    },
+    {
+      "ticker": "PRFZ",
+      "size_bytes": 308296,
+      "last_modified": "2026-11-28T09:40:52.407Z"
+    },
+    {
+      "ticker": "PRGO",
+      "size_bytes": 5273568,
+      "last_modified": "2026-11-28T09:39:51.478Z"
+    },
+    {
+      "ticker": "PRN-",
+      "size_bytes": 123847,
+      "last_modified": "2026-11-28T09:41:20.660Z"
+    },
+    {
+      "ticker": "PRNT",
+      "size_bytes": 136087,
+      "last_modified": "2026-11-28T07:08:25.499Z"
+    },
+    {
+      "ticker": "PRU",
+      "size_bytes": 6093718,
+      "last_modified": "2026-11-28T09:40:31.112Z"
+    },
+    {
+      "ticker": "PSA",
+      "size_bytes": 6092119,
+      "last_modified": "2026-11-28T09:41:10.038Z"
+    },
+    {
+      "ticker": "PSI",
+      "size_bytes": 677403,
+      "last_modified": "2026-11-28T09:40:01.650Z"
+    },
+    {
+      "ticker": "PSJ",
+      "size_bytes": 20631,
+      "last_modified": "2026-10-26T03:38:54.395Z"
+    },
+    {
+      "ticker": "PSK",
+      "size_bytes": 245755,
+      "last_modified": "2026-11-28T09:41:25.537Z"
+    },
+    {
+      "ticker": "PSL",
+      "size_bytes": 26150,
+      "last_modified": "2026-11-28T07:08:08.950Z"
+    },
+    {
+      "ticker": "PSP",
+      "size_bytes": 177231,
+      "last_modified": "2026-11-28T09:40:40.241Z"
+    },
+    {
+      "ticker": "PSQ",
+      "size_bytes": 2812186,
+      "last_modified": "2026-11-28T09:41:27.093Z"
+    },
+    {
+      "ticker": "PSTG",
+      "size_bytes": 6581085,
+      "last_modified": "2026-11-28T09:40:15.715Z"
+    },
+    {
+      "ticker": "PSX",
+      "size_bytes": 7257656,
+      "last_modified": "2026-11-28T09:41:39.709Z"
+    },
+    {
+      "ticker": "PTC",
+      "size_bytes": 5901234,
+      "last_modified": "2026-11-28T09:40:54.387Z"
+    },
+    {
+      "ticker": "PTF",
+      "size_bytes": 233499,
+      "last_modified": "2026-11-28T09:41:32.772Z"
+    },
+    {
+      "ticker": "PTH",
+      "size_bytes": 56176,
+      "last_modified": "2026-11-28T09:40:25.253Z"
+    },
+    {
+      "ticker": "PTLO",
+      "size_bytes": 4101852,
+      "last_modified": "2026-11-28T09:42:04.250Z"
+    },
+    {
+      "ticker": "PTON",
+      "size_bytes": 6022056,
+      "last_modified": "2026-11-28T09:41:13.277Z"
+    },
+    {
+      "ticker": "PUI",
+      "size_bytes": 33062,
+      "last_modified": "2026-11-28T05:48:25.259Z"
+    },
+    {
+      "ticker": "PVH",
+      "size_bytes": 5825398,
+      "last_modified": "2026-11-28T09:41:46.691Z"
+    },
+    {
+      "ticker": "PVI",
+      "size_bytes": 24094,
+      "last_modified": "2026-11-28T09:40:28.655Z"
+    },
+    {
+      "ticker": "PWB",
+      "size_bytes": 197227,
+      "last_modified": "2026-11-28T09:42:10.917Z"
+    },
+    {
+      "ticker": "PWC",
+      "size_bytes": 9617,
+      "last_modified": "2026-10-26T03:39:03.108Z"
+    },
+    {
+      "ticker": "PWR",
+      "size_bytes": 7555916,
+      "last_modified": "2026-11-28T09:41:34.528Z"
+    },
+    {
+      "ticker": "PWV",
+      "size_bytes": 157495,
+      "last_modified": "2026-11-28T09:41:56.148Z"
+    },
+    {
+      "ticker": "PWZ",
+      "size_bytes": 361740,
+      "last_modified": "2026-11-28T09:40:34.485Z"
+    },
+    {
+      "ticker": "PXD",
+      "size_bytes": 3440400,
+      "last_modified": "2026-10-26T03:39:06.667Z"
+    },
+    {
+      "ticker": "PXE",
+      "size_bytes": 145891,
+      "last_modified": "2026-11-28T09:42:14.633Z"
+    },
+    {
+      "ticker": "PXF",
+      "size_bytes": 247827,
+      "last_modified": "2026-11-28T09:41:46.862Z"
+    },
+    {
+      "ticker": "PXH",
+      "size_bytes": 548694,
+      "last_modified": "2026-11-28T09:42:01.365Z"
+    },
+    {
+      "ticker": "PXI",
+      "size_bytes": 46964,
+      "last_modified": "2026-11-28T09:40:38.144Z"
+    },
+    {
+      "ticker": "PXJ",
+      "size_bytes": 95612,
+      "last_modified": "2026-11-28T07:09:07.790Z"
+    },
+    {
+      "ticker": "PXQ",
+      "size_bytes": 7914,
+      "last_modified": "2026-10-26T03:25:19.748Z"
+    },
+    {
+      "ticker": "PYPL",
+      "size_bytes": 7522142,
+      "last_modified": "2026-11-28T09:42:31.199Z"
+    },
+    {
+      "ticker": "PYZ",
+      "size_bytes": 33146,
+      "last_modified": "2026-11-28T09:41:50.652Z"
+    },
+    {
+      "ticker": "PZA",
+      "size_bytes": 1052348,
+      "last_modified": "2026-11-28T09:42:10.707Z"
+    },
+    {
+      "ticker": "PZT",
+      "size_bytes": 91096,
+      "last_modified": "2026-11-28T09:40:41.828Z"
+    },
+    {
+      "ticker": "QCOM",
+      "size_bytes": 7734575,
+      "last_modified": "2026-11-28T09:42:54.441Z"
+    },
+    {
+      "ticker": "QID",
+      "size_bytes": 2971536,
+      "last_modified": "2026-11-28T09:41:59.774Z"
+    },
+    {
+      "ticker": "QLD",
+      "size_bytes": 2672929,
+      "last_modified": "2026-11-28T09:42:20.570Z"
+    },
+    {
+      "ticker": "QQQ",
+      "size_bytes": 8958604,
+      "last_modified": "2026-11-28T09:40:57.837Z"
+    },
+    {
+      "ticker": "QQQE",
+      "size_bytes": 569976,
+      "last_modified": "2026-11-28T09:43:07.980Z"
+    },
+    {
+      "ticker": "QRTEA",
+      "size_bytes": 2176058,
+      "last_modified": "2026-10-26T03:39:16.574Z"
+    },
+    {
+      "ticker": "QRVO",
+      "size_bytes": 5869368,
+      "last_modified": "2026-10-26T03:39:17.267Z"
+    },
+    {
+      "ticker": "QS",
+      "size_bytes": 5462252,
+      "last_modified": "2026-11-28T09:42:14.789Z"
+    },
+    {
+      "ticker": "R",
+      "size_bytes": 4441877,
+      "last_modified": "2026-11-28T09:42:33.061Z"
+    },
+    {
+      "ticker": "RACE",
+      "size_bytes": 4914335,
+      "last_modified": "2026-11-28T09:41:18.866Z"
+    },
+    {
+      "ticker": "RAD",
+      "size_bytes": 1253956,
+      "last_modified": "2026-10-26T03:39:19.001Z"
+    },
+    {
+      "ticker": "RBLX",
+      "size_bytes": 7416691,
+      "last_modified": "2026-11-28T09:43:24.151Z"
+    },
+    {
+      "ticker": "RCD",
+      "size_bytes": 34613,
+      "last_modified": "2026-10-26T03:39:20.320Z"
+    },
+    {
+      "ticker": "RCL",
+      "size_bytes": 7781252,
+      "last_modified": "2026-11-28T09:42:36.261Z"
+    },
+    {
+      "ticker": "RE",
+      "size_bytes": 1662873,
+      "last_modified": "2026-10-26T03:39:23.443Z"
+    },
+    {
+      "ticker": "REG",
+      "size_bytes": 5361434,
+      "last_modified": "2026-11-28T09:42:48.212Z"
+    },
+    {
+      "ticker": "REGN",
+      "size_bytes": 7332088,
+      "last_modified": "2026-11-28T09:41:34.917Z"
+    },
+    {
+      "ticker": "REM",
+      "size_bytes": 1271774,
+      "last_modified": "2026-11-28T09:43:41.466Z"
+    },
+    {
+      "ticker": "REMX",
+      "size_bytes": 1548664,
+      "last_modified": "2026-11-28T09:42:49.901Z"
+    },
+    {
+      "ticker": "RENT",
+      "size_bytes": 1268954,
+      "last_modified": "2026-11-28T09:43:05.050Z"
+    },
+    {
+      "ticker": "RETL",
+      "size_bytes": 683819,
+      "last_modified": "2026-11-28T09:41:45.405Z"
+    },
+    {
+      "ticker": "REW",
+      "size_bytes": 169588,
+      "last_modified": "2026-11-28T09:43:45.702Z"
+    },
+    {
+      "ticker": "REYN",
+      "size_bytes": 3913142,
+      "last_modified": "2026-11-28T09:43:03.815Z"
+    },
+    {
+      "ticker": "REZ",
+      "size_bytes": 321972,
+      "last_modified": "2026-11-28T09:43:09.295Z"
+    },
+    {
+      "ticker": "RF",
+      "size_bytes": 6404329,
+      "last_modified": "2026-11-28T09:41:59.884Z"
+    },
+    {
+      "ticker": "RFG",
+      "size_bytes": 66298,
+      "last_modified": "2026-11-28T07:09:43.926Z"
+    },
+    {
+      "ticker": "RFV",
+      "size_bytes": 72767,
+      "last_modified": "2026-11-28T09:43:48.915Z"
+    },
+    {
+      "ticker": "RGI",
+      "size_bytes": 25622,
+      "last_modified": "2026-10-26T03:39:37.943Z"
+    },
+    {
+      "ticker": "RGR",
+      "size_bytes": 2304457,
+      "last_modified": "2026-11-28T09:43:18.538Z"
+    },
+    {
+      "ticker": "RHI",
+      "size_bytes": 5818691,
+      "last_modified": "2026-11-28T09:43:23.513Z"
+    },
+    {
+      "ticker": "RHS",
+      "size_bytes": 42321,
+      "last_modified": "2026-10-26T03:39:41.437Z"
+    },
+    {
+      "ticker": "RIG",
+      "size_bytes": 5347224,
+      "last_modified": "2026-11-28T09:42:18.559Z"
+    },
+    {
+      "ticker": "RIO",
+      "size_bytes": 6170899,
+      "last_modified": "2026-11-28T09:43:59.011Z"
+    },
+    {
+      "ticker": "RIVN",
+      "size_bytes": 7231528,
+      "last_modified": "2026-11-28T09:43:35.921Z"
+    },
+    {
+      "ticker": "RJF",
+      "size_bytes": 5964783,
+      "last_modified": "2026-11-28T09:43:41.392Z"
+    },
+    {
+      "ticker": "RKT",
+      "size_bytes": 5544872,
+      "last_modified": "2026-11-28T09:42:36.819Z"
+    },
+    {
+      "ticker": "RL",
+      "size_bytes": 6588086,
+      "last_modified": "2026-11-28T09:44:20.819Z"
+    },
+    {
+      "ticker": "RLX",
+      "size_bytes": 2593546,
+      "last_modified": "2026-11-28T09:43:48.926Z"
+    },
+    {
+      "ticker": "RMBS",
+      "size_bytes": 5807920,
+      "last_modified": "2026-11-28T09:43:51.497Z"
+    },
+    {
+      "ticker": "RMD",
+      "size_bytes": 6049862,
+      "last_modified": "2026-11-28T09:42:57.456Z"
+    },
+    {
+      "ticker": "RNG",
+      "size_bytes": 5973018,
+      "last_modified": "2026-11-28T09:44:38.671Z"
+    },
+    {
+      "ticker": "ROK",
+      "size_bytes": 6850400,
+      "last_modified": "2026-11-28T09:43:57.647Z"
+    },
+    {
+      "ticker": "ROKU",
+      "size_bytes": 6918058,
+      "last_modified": "2026-11-07T13:49:38.384Z"
+    },
+    {
+      "ticker": "ROL",
+      "size_bytes": 5518112,
+      "last_modified": "2026-11-28T09:44:06.999Z"
+    },
+    {
+      "ticker": "ROM",
+      "size_bytes": 333697,
+      "last_modified": "2026-11-28T09:43:08.226Z"
+    },
+    {
+      "ticker": "ROP",
+      "size_bytes": 6499313,
+      "last_modified": "2026-11-28T09:44:58.032Z"
+    },
+    {
+      "ticker": "ROST",
+      "size_bytes": 7085956,
+      "last_modified": "2026-11-28T09:44:17.981Z"
+    },
+    {
+      "ticker": "RPG",
+      "size_bytes": 809113,
+      "last_modified": "2026-11-28T09:44:17.090Z"
+    },
+    {
+      "ticker": "RPV",
+      "size_bytes": 578990,
+      "last_modified": "2026-11-28T09:43:13.494Z"
+    },
+    {
+      "ticker": "RRC",
+      "size_bytes": 6242290,
+      "last_modified": "2026-11-28T09:45:17.018Z"
+    },
+    {
+      "ticker": "RSG",
+      "size_bytes": 6238158,
+      "last_modified": "2026-11-28T09:44:39.282Z"
+    },
+    {
+      "ticker": "RSP",
+      "size_bytes": 5369213,
+      "last_modified": "2026-11-28T09:44:30.201Z"
+    },
+    {
+      "ticker": "RTH",
+      "size_bytes": 84783,
+      "last_modified": "2026-11-28T09:43:17.593Z"
+    },
+    {
+      "ticker": "RTL",
+      "size_bytes": 821765,
+      "last_modified": "2026-10-26T03:39:55.503Z"
+    },
+    {
+      "ticker": "RTM",
+      "size_bytes": 20908,
+      "last_modified": "2026-10-26T03:39:55.564Z"
+    },
+    {
+      "ticker": "RTX",
+      "size_bytes": 7305214,
+      "last_modified": "2026-11-28T09:45:37.960Z"
+    },
+    {
+      "ticker": "RWM",
+      "size_bytes": 1697737,
+      "last_modified": "2026-11-28T09:44:54.376Z"
+    },
+    {
+      "ticker": "RWO",
+      "size_bytes": 317417,
+      "last_modified": "2026-11-28T09:44:38.193Z"
+    },
+    {
+      "ticker": "RWR",
+      "size_bytes": 819622,
+      "last_modified": "2026-11-28T09:43:23.615Z"
+    },
+    {
+      "ticker": "RWX",
+      "size_bytes": 285978,
+      "last_modified": "2026-11-28T09:45:51.109Z"
+    },
+    {
+      "ticker": "RXD",
+      "size_bytes": 33755,
+      "last_modified": "2026-11-28T09:44:59.084Z"
+    },
+    {
+      "ticker": "RXI",
+      "size_bytes": 180194,
+      "last_modified": "2026-11-28T09:44:43.012Z"
+    },
+    {
+      "ticker": "RXL",
+      "size_bytes": 46290,
+      "last_modified": "2026-11-28T05:49:28.730Z"
+    },
+    {
+      "ticker": "RYE",
+      "size_bytes": 50276,
+      "last_modified": "2026-10-26T03:40:02.241Z"
+    },
+    {
+      "ticker": "RYF",
+      "size_bytes": 25227,
+      "last_modified": "2026-10-26T03:40:02.948Z"
+    },
+    {
+      "ticker": "RYH",
+      "size_bytes": 20260,
+      "last_modified": "2026-10-26T03:40:03.165Z"
+    },
+    {
+      "ticker": "RYT",
+      "size_bytes": 66255,
+      "last_modified": "2026-10-26T03:40:05.012Z"
+    },
+    {
+      "ticker": "RYU",
+      "size_bytes": 26314,
+      "last_modified": "2026-10-26T03:40:05.118Z"
+    },
+    {
+      "ticker": "RZG",
+      "size_bytes": 41768,
+      "last_modified": "2026-11-28T09:43:27.699Z"
+    },
+    {
+      "ticker": "RZV",
+      "size_bytes": 59589,
+      "last_modified": "2026-11-28T07:11:27.096Z"
+    },
+    {
+      "ticker": "SAA",
+      "size_bytes": 34582,
+      "last_modified": "2026-11-28T05:50:04.081Z"
+    },
+    {
+      "ticker": "SAVE",
+      "size_bytes": 2348431,
+      "last_modified": "2026-10-26T03:40:14.717Z"
+    },
+    {
+      "ticker": "SBAC",
+      "size_bytes": 6372266,
+      "last_modified": "2026-11-28T09:46:05.322Z"
+    },
+    {
+      "ticker": "SBB",
+      "size_bytes": 35779,
+      "last_modified": "2026-11-28T05:49:10.178Z"
+    },
+    {
+      "ticker": "SBNY",
+      "size_bytes": 1815136,
+      "last_modified": "2026-10-26T03:40:22.230Z"
+    },
+    {
+      "ticker": "SBUX",
+      "size_bytes": 7240670,
+      "last_modified": "2026-11-28T09:45:20.347Z"
+    },
+    {
+      "ticker": "SCC",
+      "size_bytes": 61091,
+      "last_modified": "2026-11-28T09:44:46.563Z"
+    },
+    {
+      "ticker": "SCCO",
+      "size_bytes": 6045118,
+      "last_modified": "2026-11-28T09:43:40.841Z"
+    },
+    {
+      "ticker": "SCHW",
+      "size_bytes": 7426026,
+      "last_modified": "2026-11-28T09:46:25.569Z"
+    },
+    {
+      "ticker": "SCJ",
+      "size_bytes": 153911,
+      "last_modified": "2026-11-28T09:45:30.512Z"
+    },
+    {
+      "ticker": "SCO",
+      "size_bytes": 1935959,
+      "last_modified": "2026-11-28T09:44:54.907Z"
+    },
+    {
+      "ticker": "SCZ",
+      "size_bytes": 2921128,
+      "last_modified": "2026-11-28T09:43:49.314Z"
+    },
+    {
+      "ticker": "SD",
+      "size_bytes": 2664662,
+      "last_modified": "2026-11-28T09:46:43.674Z"
+    },
+    {
+      "ticker": "SDC",
+      "size_bytes": 629269,
+      "last_modified": "2026-11-28T09:45:35.366Z"
+    },
+    {
+      "ticker": "SDD",
+      "size_bytes": 29981,
+      "last_modified": "2026-11-28T07:10:51.167Z"
+    },
+    {
+      "ticker": "SDIG",
+      "size_bytes": 718831,
+      "last_modified": "2026-10-26T03:40:32.258Z"
+    },
+    {
+      "ticker": "SDP",
+      "size_bytes": 53649,
+      "last_modified": "2026-11-28T09:44:59.300Z"
+    },
+    {
+      "ticker": "SDS",
+      "size_bytes": 2692195,
+      "last_modified": "2026-11-28T09:43:55.714Z"
+    },
+    {
+      "ticker": "SDY",
+      "size_bytes": 1146876,
+      "last_modified": "2026-11-28T09:46:51.351Z"
+    },
+    {
+      "ticker": "SE",
+      "size_bytes": 7291966,
+      "last_modified": "2026-11-28T09:45:51.683Z"
+    },
+    {
+      "ticker": "SEDG",
+      "size_bytes": 7229201,
+      "last_modified": "2026-11-28T09:45:13.796Z"
+    },
+    {
+      "ticker": "SEE",
+      "size_bytes": 4783519,
+      "last_modified": "2026-10-26T03:40:41.003Z"
+    },
+    {
+      "ticker": "SGEN",
+      "size_bytes": 2451358,
+      "last_modified": "2026-10-26T03:40:41.359Z"
+    },
+    {
+      "ticker": "SH",
+      "size_bytes": 2317049,
+      "last_modified": "2026-11-28T09:44:06.011Z"
+    },
+    {
+      "ticker": "SHAK",
+      "size_bytes": 5533743,
+      "last_modified": "2026-11-28T09:47:04.053Z"
+    },
+    {
+      "ticker": "SHM",
+      "size_bytes": 635401,
+      "last_modified": "2026-11-28T09:46:04.450Z"
+    },
+    {
+      "ticker": "SHOP",
+      "size_bytes": 8182497,
+      "last_modified": "2026-11-28T09:45:39.527Z"
+    },
+    {
+      "ticker": "SHV",
+      "size_bytes": 1308166,
+      "last_modified": "2026-11-28T09:44:16.467Z"
+    },
+    {
+      "ticker": "SHW",
+      "size_bytes": 7140887,
+      "last_modified": "2026-11-28T09:47:21.679Z"
+    },
+    {
+      "ticker": "SHY",
+      "size_bytes": 1844402,
+      "last_modified": "2026-11-28T09:46:14.246Z"
+    },
+    {
+      "ticker": "SIJ",
+      "size_bytes": 41534,
+      "last_modified": "2026-11-28T09:45:50.205Z"
+    },
+    {
+      "ticker": "SIRI",
+      "size_bytes": 5330610,
+      "last_modified": "2026-11-28T09:44:31.181Z"
+    },
+    {
+      "ticker": "SIVB",
+      "size_bytes": 1986706,
+      "last_modified": "2026-10-26T03:40:53.685Z"
+    },
+    {
+      "ticker": "SJM",
+      "size_bytes": 5824303,
+      "last_modified": "2026-11-28T09:47:43.862Z"
+    },
+    {
+      "ticker": "SKF",
+      "size_bytes": 119869,
+      "last_modified": "2026-11-28T09:46:18.452Z"
+    },
+    {
+      "ticker": "SKLZ",
+      "size_bytes": 1666285,
+      "last_modified": "2026-10-26T03:40:53.833Z"
+    },
+    {
+      "ticker": "SLB",
+      "size_bytes": 7128107,
+      "last_modified": "2026-11-28T09:46:07.290Z"
+    },
+    {
+      "ticker": "SLG",
+      "size_bytes": 5221834,
+      "last_modified": "2026-11-28T09:44:49.033Z"
+    },
+    {
+      "ticker": "SLV",
+      "size_bytes": 5159190,
+      "last_modified": "2026-11-28T09:48:03.375Z"
+    },
+    {
+      "ticker": "SLX",
+      "size_bytes": 172740,
+      "last_modified": "2026-11-28T09:46:22.203Z"
+    },
+    {
+      "ticker": "SLY",
+      "size_bytes": 92249,
+      "last_modified": "2026-10-26T03:40:57.487Z"
+    },
+    {
+      "ticker": "SLYG",
+      "size_bytes": 454257,
+      "last_modified": "2026-11-28T09:46:20.018Z"
+    },
+    {
+      "ticker": "SLYV",
+      "size_bytes": 632481,
+      "last_modified": "2026-11-28T09:44:58.032Z"
+    },
+    {
+      "ticker": "SMH",
+      "size_bytes": 8135455,
+      "last_modified": "2026-11-28T09:48:24.291Z"
+    },
+    {
+      "ticker": "SMMU",
+      "size_bytes": 147394,
+      "last_modified": "2026-11-28T09:46:26.447Z"
+    },
+    {
+      "ticker": "SMN",
+      "size_bytes": 58470,
+      "last_modified": "2026-11-28T05:49:56.186Z"
+    },
+    {
+      "ticker": "SMOG",
+      "size_bytes": 62168,
+      "last_modified": "2026-11-28T04:22:19.585Z"
+    },
+    {
+      "ticker": "SNA",
+      "size_bytes": 4961751,
+      "last_modified": "2026-11-28T09:46:32.222Z"
+    },
+    {
+      "ticker": "SNAP",
+      "size_bytes": 6846226,
+      "last_modified": "2026-11-28T09:45:12.418Z"
+    },
+    {
+      "ticker": "SNOW",
+      "size_bytes": 7928453,
+      "last_modified": "2026-11-28T09:48:48.041Z"
+    },
+    {
+      "ticker": "SNPS",
+      "size_bytes": 7583010,
+      "last_modified": "2026-11-28T09:46:41.349Z"
+    },
+    {
+      "ticker": "SO",
+      "size_bytes": 6582473,
+      "last_modified": "2026-11-28T09:46:51.297Z"
+    },
+    {
+      "ticker": "SOFI",
+      "size_bytes": 6547191,
+      "last_modified": "2026-11-28T09:45:35.074Z"
+    },
+    {
+      "ticker": "SOHU",
+      "size_bytes": 837475,
+      "last_modified": "2026-11-28T09:49:02.275Z"
+    },
+    {
+      "ticker": "SONO",
+      "size_bytes": 5179521,
+      "last_modified": "2026-11-28T09:47:00.349Z"
+    },
+    {
+      "ticker": "SOXL",
+      "size_bytes": 7120268,
+      "last_modified": "2026-11-28T09:47:12.847Z"
+    },
+    {
+      "ticker": "SOXS",
+      "size_bytes": 5570464,
+      "last_modified": "2026-11-28T09:45:54.351Z"
+    },
+    {
+      "ticker": "SOXX",
+      "size_bytes": 6985398,
+      "last_modified": "2026-11-28T09:49:18.455Z"
+    },
+    {
+      "ticker": "SPAB",
+      "size_bytes": 870746,
+      "last_modified": "2026-11-28T09:47:09.757Z"
+    },
+    {
+      "ticker": "SPCE",
+      "size_bytes": 4112738,
+      "last_modified": "2026-11-28T09:47:34.108Z"
+    },
+    {
+      "ticker": "SPDW",
+      "size_bytes": 2203639,
+      "last_modified": "2026-11-28T09:46:07.825Z"
+    },
+    {
+      "ticker": "SPEM",
+      "size_bytes": 1887738,
+      "last_modified": "2026-11-28T09:49:30.936Z"
+    },
+    {
+      "ticker": "SPEU",
+      "size_bytes": 232964,
+      "last_modified": "2026-11-28T09:47:14.161Z"
+    },
+    {
+      "ticker": "SPG",
+      "size_bytes": 6342595,
+      "last_modified": "2026-11-28T09:47:52.373Z"
+    },
+    {
+      "ticker": "SPGI",
+      "size_bytes": 7511471,
+      "last_modified": "2026-11-28T09:46:22.163Z"
+    },
+    {
+      "ticker": "SPGP",
+      "size_bytes": 452567,
+      "last_modified": "2026-11-28T09:49:36.001Z"
+    },
+    {
+      "ticker": "SPHB",
+      "size_bytes": 1373281,
+      "last_modified": "2026-11-28T09:47:21.371Z"
+    },
+    {
+      "ticker": "SPHQ",
+      "size_bytes": 1962327,
+      "last_modified": "2026-11-28T09:48:05.849Z"
+    },
+    {
+      "ticker": "SPIB",
+      "size_bytes": 1406547,
+      "last_modified": "2026-11-28T09:46:37.497Z"
+    },
+    {
+      "ticker": "SPIP",
+      "size_bytes": 455362,
+      "last_modified": "2026-11-28T09:49:41.503Z"
+    },
+    {
+      "ticker": "SPLB",
+      "size_bytes": 1016879,
+      "last_modified": "2026-11-28T09:47:29.274Z"
+    },
+    {
+      "ticker": "SPLG",
+      "size_bytes": 2170606,
+      "last_modified": "2026-10-26T03:41:20.575Z"
+    },
+    {
+      "ticker": "SPLK",
+      "size_bytes": 3038271,
+      "last_modified": "2026-10-26T03:41:20.610Z"
+    },
+    {
+      "ticker": "SPLV",
+      "size_bytes": 3255280,
+      "last_modified": "2026-11-28T09:48:18.847Z"
+    },
+    {
+      "ticker": "SPMB",
+      "size_bytes": 728900,
+      "last_modified": "2026-11-28T09:46:43.994Z"
+    },
+    {
+      "ticker": "SPMD",
+      "size_bytes": 1686611,
+      "last_modified": "2026-11-28T09:49:49.535Z"
+    },
+    {
+      "ticker": "SPOT",
+      "size_bytes": 8329107,
+      "last_modified": "2026-11-28T09:47:44.869Z"
+    },
+    {
+      "ticker": "SPSB",
+      "size_bytes": 1030029,
+      "last_modified": "2026-11-28T09:48:26.956Z"
+    },
+    {
+      "ticker": "SPTI",
+      "size_bytes": 658482,
+      "last_modified": "2026-11-28T09:46:50.531Z"
+    },
+    {
+      "ticker": "SPTL",
+      "size_bytes": 2078202,
+      "last_modified": "2026-11-28T09:49:59.517Z"
+    },
+    {
+      "ticker": "SPTM",
+      "size_bytes": 1129596,
+      "last_modified": "2026-11-28T09:47:57.728Z"
+    },
+    {
+      "ticker": "SPVM",
+      "size_bytes": 51735,
+      "last_modified": "2026-11-28T07:13:24.872Z"
+    },
+    {
+      "ticker": "SPXL",
+      "size_bytes": 3938914,
+      "last_modified": "2026-11-28T09:48:38.246Z"
+    },
+    {
+      "ticker": "SPXS",
+      "size_bytes": 3391718,
+      "last_modified": "2026-11-28T09:47:06.443Z"
+    },
+    {
+      "ticker": "SPY",
+      "size_bytes": 8900290,
+      "last_modified": "2026-11-28T09:50:16.071Z"
+    },
+    {
+      "ticker": "SPYG",
+      "size_bytes": 2875109,
+      "last_modified": "2026-11-28T09:48:09.065Z"
+    },
+    {
+      "ticker": "SPYV",
+      "size_bytes": 2097584,
+      "last_modified": "2026-11-28T09:48:50.206Z"
+    },
+    {
+      "ticker": "SQ",
+      "size_bytes": 4729694,
+      "last_modified": "2026-10-26T03:41:27.922Z"
+    },
+    {
+      "ticker": "SQSP",
+      "size_bytes": 2114636,
+      "last_modified": "2026-10-26T03:41:29.616Z"
+    },
+    {
+      "ticker": "SRE",
+      "size_bytes": 6490087,
+      "last_modified": "2026-11-28T09:47:23.484Z"
+    },
+    {
+      "ticker": "SRS",
+      "size_bytes": 174550,
+      "last_modified": "2026-11-28T09:50:30.120Z"
+    },
+    {
+      "ticker": "SSG",
+      "size_bytes": 331633,
+      "last_modified": "2026-11-28T09:48:14.750Z"
+    },
+    {
+      "ticker": "SSO",
+      "size_bytes": 2379426,
+      "last_modified": "2026-11-28T09:49:01.684Z"
+    },
+    {
+      "ticker": "STE",
+      "size_bytes": 5289022,
+      "last_modified": "2026-11-28T09:47:44.734Z"
+    },
+    {
+      "ticker": "STNE",
+      "size_bytes": 5564773,
+      "last_modified": "2026-11-28T09:50:43.563Z"
+    },
+    {
+      "ticker": "STT",
+      "size_bytes": 6466315,
+      "last_modified": "2026-11-28T09:48:29.175Z"
+    },
+    {
+      "ticker": "STX",
+      "size_bytes": 8110831,
+      "last_modified": "2026-11-28T09:49:20.059Z"
+    },
+    {
+      "ticker": "STZ",
+      "size_bytes": 6624294,
+      "last_modified": "2026-11-28T09:48:02.893Z"
+    },
+    {
+      "ticker": "SU",
+      "size_bytes": 6133213,
+      "last_modified": "2026-11-28T09:51:02.402Z"
+    },
+    {
+      "ticker": "SUSA",
+      "size_bytes": 377582,
+      "last_modified": "2026-11-28T09:48:39.190Z"
+    },
+    {
+      "ticker": "SWAV",
+      "size_bytes": 2889421,
+      "last_modified": "2026-10-26T03:41:36.417Z"
+    },
+    {
+      "ticker": "SWBI",
+      "size_bytes": 3105622,
+      "last_modified": "2026-11-28T09:49:40.468Z"
+    },
+    {
+      "ticker": "SWCH",
+      "size_bytes": 660094,
+      "last_modified": "2026-10-26T03:41:37.672Z"
+    },
+    {
+      "ticker": "SWI",
+      "size_bytes": 1828448,
+      "last_modified": "2026-10-26T03:41:38.169Z"
+    },
+    {
+      "ticker": "SWK",
+      "size_bytes": 6393851,
+      "last_modified": "2026-11-28T09:48:24.500Z"
+    },
+    {
+      "ticker": "SWKS",
+      "size_bytes": 6703693,
+      "last_modified": "2026-11-28T09:51:24.626Z"
+    },
+    {
+      "ticker": "SWN",
+      "size_bytes": 3144185,
+      "last_modified": "2026-10-26T03:41:44.765Z"
+    },
+    {
+      "ticker": "SYF",
+      "size_bytes": 6581457,
+      "last_modified": "2026-11-28T09:48:54.028Z"
+    },
+    {
+      "ticker": "SYK",
+      "size_bytes": 7230858,
+      "last_modified": "2026-11-28T09:49:57.854Z"
+    },
+    {
+      "ticker": "SYY",
+      "size_bytes": 6336008,
+      "last_modified": "2026-11-28T09:48:45.924Z"
+    },
+    {
+      "ticker": "SZK",
+      "size_bytes": 35861,
+      "last_modified": "2026-11-28T09:51:33.448Z"
+    },
+    {
+      "ticker": "T",
+      "size_bytes": 6626649,
+      "last_modified": "2026-11-28T09:49:19.217Z"
+    },
+    {
+      "ticker": "TAL",
+      "size_bytes": 5045813,
+      "last_modified": "2026-11-28T09:50:17.641Z"
+    },
+    {
+      "ticker": "TAP",
+      "size_bytes": 5977638,
+      "last_modified": "2026-11-28T09:49:08.428Z"
+    },
+    {
+      "ticker": "TCOM",
+      "size_bytes": 6467078,
+      "last_modified": "2026-11-28T09:51:48.450Z"
+    },
+    {
+      "ticker": "TDC",
+      "size_bytes": 5351812,
+      "last_modified": "2026-11-28T09:49:39.030Z"
+    },
+    {
+      "ticker": "TDG",
+      "size_bytes": 7359158,
+      "last_modified": "2026-11-28T09:50:38.552Z"
+    },
+    {
+      "ticker": "TDOC",
+      "size_bytes": 6143504,
+      "last_modified": "2026-11-28T09:49:27.944Z"
+    },
+    {
+      "ticker": "TDY",
+      "size_bytes": 5263030,
+      "last_modified": "2026-11-28T09:52:08.961Z"
+    },
+    {
+      "ticker": "TEAM",
+      "size_bytes": 7676824,
+      "last_modified": "2026-11-28T09:50:01.066Z"
+    },
+    {
+      "ticker": "TECH",
+      "size_bytes": 6008267,
+      "last_modified": "2026-11-28T09:50:54.950Z"
+    },
+    {
+      "ticker": "TECL",
+      "size_bytes": 2010183,
+      "last_modified": "2026-11-28T09:49:43.493Z"
+    },
+    {
+      "ticker": "TECS",
+      "size_bytes": 1588441,
+      "last_modified": "2026-11-28T09:52:20.256Z"
+    },
+    {
+      "ticker": "TEL",
+      "size_bytes": 6393479,
+      "last_modified": "2026-11-28T09:50:21.641Z"
+    },
+    {
+      "ticker": "TER",
+      "size_bytes": 7297054,
+      "last_modified": "2026-11-28T09:51:14.619Z"
+    },
+    {
+      "ticker": "TEVA",
+      "size_bytes": 5925296,
+      "last_modified": "2026-11-28T09:49:59.943Z"
+    },
+    {
+      "ticker": "TFC",
+      "size_bytes": 6892640,
+      "last_modified": "2026-11-28T09:52:36.339Z"
+    },
+    {
+      "ticker": "TFI",
+      "size_bytes": 1255128,
+      "last_modified": "2026-11-28T09:50:35.288Z"
+    },
+    {
+      "ticker": "TFX",
+      "size_bytes": 5278963,
+      "last_modified": "2026-11-28T09:51:32.684Z"
+    },
+    {
+      "ticker": "TGT",
+      "size_bytes": 7513731,
+      "last_modified": "2026-11-28T09:50:21.567Z"
+    },
+    {
+      "ticker": "TIP",
+      "size_bytes": 3310212,
+      "last_modified": "2026-11-28T09:52:55.434Z"
+    },
+    {
+      "ticker": "TJX",
+      "size_bytes": 7248088,
+      "last_modified": "2026-11-28T09:50:51.627Z"
+    },
+    {
+      "ticker": "TLH",
+      "size_bytes": 2043615,
+      "last_modified": "2026-11-28T09:51:45.540Z"
+    },
+    {
+      "ticker": "TLRY",
+      "size_bytes": 4010682,
+      "last_modified": "2026-11-28T09:50:41.043Z"
+    },
+    {
+      "ticker": "TLT",
+      "size_bytes": 7144849,
+      "last_modified": "2026-11-28T09:53:13.116Z"
+    },
+    {
+      "ticker": "TM",
+      "size_bytes": 3459909,
+      "last_modified": "2026-11-28T09:51:13.172Z"
+    },
+    {
+      "ticker": "TME",
+      "size_bytes": 5466646,
+      "last_modified": "2026-11-28T09:51:58.985Z"
+    },
+    {
+      "ticker": "TMF",
+      "size_bytes": 3835622,
+      "last_modified": "2026-11-28T09:50:56.636Z"
+    },
+    {
+      "ticker": "TMO",
+      "size_bytes": 7751775,
+      "last_modified": "2026-11-28T09:53:35.058Z"
+    },
+    {
+      "ticker": "TMUS",
+      "size_bytes": 7395775,
+      "last_modified": "2026-11-28T09:51:30.786Z"
+    },
+    {
+      "ticker": "TMV",
+      "size_bytes": 2219203,
+      "last_modified": "2026-11-28T09:52:12.563Z"
+    },
+    {
+      "ticker": "TNA",
+      "size_bytes": 4078502,
+      "last_modified": "2026-11-28T09:51:10.244Z"
+    },
+    {
+      "ticker": "TOK",
+      "size_bytes": 51927,
+      "last_modified": "2026-11-28T09:53:44.839Z"
+    },
+    {
+      "ticker": "TOL",
+      "size_bytes": 6141557,
+      "last_modified": "2026-11-28T09:51:55.267Z"
+    },
+    {
+      "ticker": "TOST",
+      "size_bytes": 6672314,
+      "last_modified": "2026-11-28T09:52:27.077Z"
+    },
+    {
+      "ticker": "TPR",
+      "size_bytes": 6914377,
+      "last_modified": "2026-11-28T09:51:28.623Z"
+    },
+    {
+      "ticker": "TPTX",
+      "size_bytes": 435191,
+      "last_modified": "2026-10-26T03:42:14.038Z"
+    },
+    {
+      "ticker": "TRIP",
+      "size_bytes": 5697176,
+      "last_modified": "2026-11-28T09:53:58.437Z"
+    },
+    {
+      "ticker": "TRMB",
+      "size_bytes": 5619233,
+      "last_modified": "2026-11-28T09:52:21.010Z"
+    },
+    {
+      "ticker": "TROW",
+      "size_bytes": 6301133,
+      "last_modified": "2026-11-28T09:52:48.677Z"
+    },
+    {
+      "ticker": "TRU",
+      "size_bytes": 6147643,
+      "last_modified": "2026-11-28T09:51:52.510Z"
+    },
+    {
+      "ticker": "TRUE",
+      "size_bytes": 1251911,
+      "last_modified": "2026-10-26T03:42:15.962Z"
+    },
+    {
+      "ticker": "TRV",
+      "size_bytes": 6638387,
+      "last_modified": "2026-11-28T09:54:17.838Z"
+    },
+    {
+      "ticker": "TSCO",
+      "size_bytes": 7121943,
+      "last_modified": "2026-11-28T09:52:41.798Z"
+    },
+    {
+      "ticker": "TSLA",
+      "size_bytes": 9312210,
+      "last_modified": "2026-11-28T09:53:12.306Z"
+    },
+    {
+      "ticker": "TSM",
+      "size_bytes": 8517133,
+      "last_modified": "2026-11-28T09:52:14.746Z"
+    },
+    {
+      "ticker": "TSN",
+      "size_bytes": 6385605,
+      "last_modified": "2026-11-28T09:54:37.132Z"
+    },
+    {
+      "ticker": "TT",
+      "size_bytes": 7392715,
+      "last_modified": "2026-11-28T09:53:01.899Z"
+    },
+    {
+      "ticker": "TTD",
+      "size_bytes": 7349895,
+      "last_modified": "2026-11-28T09:53:39.915Z"
+    },
+    {
+      "ticker": "TTWO",
+      "size_bytes": 6896239,
+      "last_modified": "2026-11-28T09:52:34.788Z"
+    },
+    {
+      "ticker": "TW",
+      "size_bytes": 5770898,
+      "last_modified": "2026-11-28T09:54:56.521Z"
+    },
+    {
+      "ticker": "TWLO",
+      "size_bytes": 7261159,
+      "last_modified": "2026-11-28T09:53:23.141Z"
+    },
+    {
+      "ticker": "TWM",
+      "size_bytes": 1242279,
+      "last_modified": "2026-11-28T09:53:53.915Z"
+    },
+    {
+      "ticker": "TWTR",
+      "size_bytes": 1106985,
+      "last_modified": "2026-10-26T03:42:20.977Z"
+    },
+    {
+      "ticker": "TXN",
+      "size_bytes": 7544516,
+      "last_modified": "2026-11-28T09:52:55.915Z"
+    },
+    {
+      "ticker": "TXT",
+      "size_bytes": 5533430,
+      "last_modified": "2026-11-28T09:55:14.926Z"
+    },
+    {
+      "ticker": "TYD",
+      "size_bytes": 114246,
+      "last_modified": "2026-11-28T09:53:32.932Z"
+    },
+    {
+      "ticker": "TYL",
+      "size_bytes": 5717925,
+      "last_modified": "2026-11-28T09:54:10.745Z"
+    },
+    {
+      "ticker": "TYO",
+      "size_bytes": 91558,
+      "last_modified": "2026-11-28T09:53:08.298Z"
+    },
+    {
+      "ticker": "TZA",
+      "size_bytes": 4050442,
+      "last_modified": "2026-11-28T09:55:33.138Z"
+    },
+    {
+      "ticker": "U",
+      "size_bytes": 7233342,
+      "last_modified": "2026-11-28T09:53:47.974Z"
+    },
+    {
+      "ticker": "UA",
+      "size_bytes": 3730002,
+      "last_modified": "2026-11-28T09:54:25.155Z"
+    },
+    {
+      "ticker": "UAA",
+      "size_bytes": 5303676,
+      "last_modified": "2026-11-28T09:53:21.757Z"
+    },
+    {
+      "ticker": "UAL",
+      "size_bytes": 7145788,
+      "last_modified": "2026-11-28T09:55:51.705Z"
+    },
+    {
+      "ticker": "UBER",
+      "size_bytes": 7510013,
+      "last_modified": "2026-11-28T09:54:12.361Z"
+    },
+    {
+      "ticker": "UCC",
+      "size_bytes": 22693,
+      "last_modified": "2026-11-20T09:48:48.856Z"
+    },
+    {
+      "ticker": "UCO",
+      "size_bytes": 2662318,
+      "last_modified": "2026-11-28T09:54:37.055Z"
+    },
+    {
+      "ticker": "UDMY",
+      "size_bytes": 3199107,
+      "last_modified": "2026-10-26T03:42:29.996Z"
+    },
+    {
+      "ticker": "UDN",
+      "size_bytes": 167699,
+      "last_modified": "2026-11-28T09:53:32.263Z"
+    },
+    {
+      "ticker": "UDR",
+      "size_bytes": 5812687,
+      "last_modified": "2026-11-28T09:56:13.517Z"
+    },
+    {
+      "ticker": "UGA",
+      "size_bytes": 178787,
+      "last_modified": "2026-11-28T09:54:23.487Z"
+    },
+    {
+      "ticker": "UGE",
+      "size_bytes": 59594,
+      "last_modified": "2026-11-28T09:54:41.559Z"
+    },
+    {
+      "ticker": "UGL",
+      "size_bytes": 1412525,
+      "last_modified": "2026-11-28T09:53:39.173Z"
+    },
+    {
+      "ticker": "UHS",
+      "size_bytes": 5653316,
+      "last_modified": "2026-11-28T09:56:32.211Z"
+    },
+    {
+      "ticker": "ULTA",
+      "size_bytes": 6992408,
+      "last_modified": "2026-11-28T09:54:38.586Z"
+    },
+    {
+      "ticker": "UNG",
+      "size_bytes": 3477191,
+      "last_modified": "2026-11-28T09:54:52.507Z"
+    },
+    {
+      "ticker": "UNH",
+      "size_bytes": 8318271,
+      "last_modified": "2026-11-28T09:53:55.195Z"
+    },
+    {
+      "ticker": "UNL",
+      "size_bytes": 109837,
+      "last_modified": "2026-11-28T07:15:52.988Z"
+    },
+    {
+      "ticker": "UNM",
+      "size_bytes": 5456202,
+      "last_modified": "2026-11-28T09:56:49.417Z"
+    },
+    {
+      "ticker": "UNP",
+      "size_bytes": 7269197,
+      "last_modified": "2026-11-28T09:55:01.157Z"
+    },
+    {
+      "ticker": "UPS",
+      "size_bytes": 7422078,
+      "last_modified": "2026-11-28T09:55:09.881Z"
+    },
+    {
+      "ticker": "UPW",
+      "size_bytes": 49918,
+      "last_modified": "2026-11-28T04:26:59.540Z"
+    },
+    {
+      "ticker": "UPWK",
+      "size_bytes": 5157881,
+      "last_modified": "2026-11-28T09:54:17.892Z"
+    },
+    {
+      "ticker": "URE",
+      "size_bytes": 34136,
+      "last_modified": "2026-11-28T05:55:58.757Z"
+    },
+    {
+      "ticker": "URI",
+      "size_bytes": 7944042,
+      "last_modified": "2026-11-28T09:57:08.846Z"
+    },
+    {
+      "ticker": "USB",
+      "size_bytes": 6957352,
+      "last_modified": "2026-11-28T09:55:24.969Z"
+    },
+    {
+      "ticker": "USCI",
+      "size_bytes": 160089,
+      "last_modified": "2026-11-28T09:55:20.820Z"
+    },
+    {
+      "ticker": "USD",
+      "size_bytes": 1140053,
+      "last_modified": "2026-11-28T09:54:27.028Z"
+    },
+    {
+      "ticker": "USFD",
+      "size_bytes": 6012605,
+      "last_modified": "2026-11-28T09:57:31.999Z"
+    },
+    {
+      "ticker": "USL",
+      "size_bytes": 83068,
+      "last_modified": "2026-11-28T07:16:23.730Z"
+    },
+    {
+      "ticker": "USO",
+      "size_bytes": 4220914,
+      "last_modified": "2026-11-28T09:55:46.305Z"
+    },
+    {
+      "ticker": "USRT",
+      "size_bytes": 888146,
+      "last_modified": "2026-11-28T09:55:27.232Z"
+    },
+    {
+      "ticker": "UUP",
+      "size_bytes": 801762,
+      "last_modified": "2026-11-28T09:54:33.585Z"
+    },
+    {
+      "ticker": "UUUU",
+      "size_bytes": 4525308,
+      "last_modified": "2026-11-28T09:57:49.403Z"
+    },
+    {
+      "ticker": "UWM",
+      "size_bytes": 1069029,
+      "last_modified": "2026-11-28T09:55:54.830Z"
+    },
+    {
+      "ticker": "UXI",
+      "size_bytes": 38037,
+      "last_modified": "2026-11-12T12:50:23.735Z"
+    },
+    {
+      "ticker": "UYG",
+      "size_bytes": 92543,
+      "last_modified": "2026-11-28T05:56:10.857Z"
+    },
+    {
+      "ticker": "UYM",
+      "size_bytes": 65852,
+      "last_modified": "2026-11-28T09:55:31.489Z"
+    },
+    {
+      "ticker": "V",
+      "size_bytes": 8089613,
+      "last_modified": "2026-11-28T09:54:50.745Z"
+    },
+    {
+      "ticker": "VEEV",
+      "size_bytes": 6490253,
+      "last_modified": "2026-11-28T09:58:08.394Z"
+    },
+    {
+      "ticker": "VFC",
+      "size_bytes": 6904654,
+      "last_modified": "2026-11-28T09:56:09.390Z"
+    },
+    {
+      "ticker": "VICI",
+      "size_bytes": 6254143,
+      "last_modified": "2026-11-28T09:55:45.571Z"
+    },
+    {
+      "ticker": "VLO",
+      "size_bytes": 7700996,
+      "last_modified": "2026-11-28T09:55:12.918Z"
+    },
+    {
+      "ticker": "VMC",
+      "size_bytes": 6276414,
+      "last_modified": "2026-11-28T09:58:27.364Z"
+    },
+    {
+      "ticker": "VMW",
+      "size_bytes": 2079985,
+      "last_modified": "2026-10-26T03:42:50.762Z"
+    },
+    {
+      "ticker": "VNM",
+      "size_bytes": 1229504,
+      "last_modified": "2026-11-28T09:56:23.275Z"
+    },
+    {
+      "ticker": "VNO",
+      "size_bytes": 5615352,
+      "last_modified": "2026-11-28T09:56:07.623Z"
+    },
+    {
+      "ticker": "VNT",
+      "size_bytes": 4784747,
+      "last_modified": "2026-11-28T09:55:32.280Z"
+    },
+    {
+      "ticker": "VRM",
+      "size_bytes": 1097353,
+      "last_modified": "2026-10-26T03:42:52.272Z"
+    },
+    {
+      "ticker": "VRSK",
+      "size_bytes": 6254957,
+      "last_modified": "2026-11-28T09:58:46.650Z"
+    },
+    {
+      "ticker": "VRSN",
+      "size_bytes": 5766944,
+      "last_modified": "2026-11-28T09:56:36.746Z"
+    },
+    {
+      "ticker": "VRTX",
+      "size_bytes": 7284728,
+      "last_modified": "2026-11-28T09:56:30.023Z"
+    },
+    {
+      "ticker": "VTR",
+      "size_bytes": 6440792,
+      "last_modified": "2026-11-28T09:55:50.504Z"
+    },
+    {
+      "ticker": "VTRS",
+      "size_bytes": 5600475,
+      "last_modified": "2026-11-28T09:59:05.838Z"
+    },
+    {
+      "ticker": "VVV",
+      "size_bytes": 5224183,
+      "last_modified": "2026-11-28T09:56:54.652Z"
+    },
+    {
+      "ticker": "VXX",
+      "size_bytes": 4971574,
+      "last_modified": "2026-11-28T09:56:47.353Z"
+    },
+    {
+      "ticker": "VXZ",
+      "size_bytes": 81996,
+      "last_modified": "2026-11-28T07:18:07.515Z"
+    },
+    {
+      "ticker": "VZ",
+      "size_bytes": 7121560,
+      "last_modified": "2026-11-28T09:56:11.435Z"
+    },
+    {
+      "ticker": "VZIO",
+      "size_bytes": 1649553,
+      "last_modified": "2026-10-26T03:42:59.186Z"
+    },
+    {
+      "ticker": "W",
+      "size_bytes": 7144195,
+      "last_modified": "2026-11-28T09:59:26.195Z"
+    },
+    {
+      "ticker": "WAB",
+      "size_bytes": 6109737,
+      "last_modified": "2026-11-28T09:57:13.346Z"
+    },
+    {
+      "ticker": "WAT",
+      "size_bytes": 5969440,
+      "last_modified": "2026-11-28T09:57:07.004Z"
+    },
+    {
+      "ticker": "WB",
+      "size_bytes": 3776208,
+      "last_modified": "2026-11-28T09:56:32.140Z"
+    },
+    {
+      "ticker": "WBA",
+      "size_bytes": 4814453,
+      "last_modified": "2026-10-26T03:43:08.648Z"
+    },
+    {
+      "ticker": "WDAY",
+      "size_bytes": 7470313,
+      "last_modified": "2026-11-28T09:59:47.550Z"
+    },
+    {
+      "ticker": "WDC",
+      "size_bytes": 7907416,
+      "last_modified": "2026-11-28T09:57:33.723Z"
+    },
+    {
+      "ticker": "WE",
+      "size_bytes": 1596001,
+      "last_modified": "2026-10-26T03:43:07.185Z"
+    },
+    {
+      "ticker": "WEC",
+      "size_bytes": 6138582,
+      "last_modified": "2026-11-28T09:57:24.964Z"
+    },
+    {
+      "ticker": "WELL",
+      "size_bytes": 6879234,
+      "last_modified": "2026-11-28T09:56:51.602Z"
+    },
+    {
+      "ticker": "WFC",
+      "size_bytes": 7325173,
+      "last_modified": "2026-11-28T10:00:09.344Z"
+    },
+    {
+      "ticker": "WHR",
+      "size_bytes": 6058580,
+      "last_modified": "2026-11-28T09:57:53.045Z"
+    },
+    {
+      "ticker": "WIP",
+      "size_bytes": 267731,
+      "last_modified": "2026-11-28T09:57:36.889Z"
+    },
+    {
+      "ticker": "WM",
+      "size_bytes": 6485571,
+      "last_modified": "2026-11-28T09:57:11.425Z"
+    },
+    {
+      "ticker": "WMB",
+      "size_bytes": 6830348,
+      "last_modified": "2026-11-28T10:00:31.186Z"
+    },
+    {
+      "ticker": "WMG",
+      "size_bytes": 5153056,
+      "last_modified": "2026-11-28T09:58:11.930Z"
+    },
+    {
+      "ticker": "WMT",
+      "size_bytes": 7726109,
+      "last_modified": "2026-11-28T09:57:53.846Z"
+    },
+    {
+      "ticker": "WOLF",
+      "size_bytes": 5133934,
+      "last_modified": "2026-10-26T03:43:15.416Z"
+    },
+    {
+      "ticker": "WOOF",
+      "size_bytes": 4091584,
+      "last_modified": "2026-11-28T09:57:29.920Z"
+    },
+    {
+      "ticker": "WPS",
+      "size_bytes": 27769,
+      "last_modified": "2026-10-26T03:43:16.706Z"
+    },
+    {
+      "ticker": "WRB",
+      "size_bytes": 6005418,
+      "last_modified": "2026-11-28T10:00:52.359Z"
+    },
+    {
+      "ticker": "WRBY",
+      "size_bytes": 5151706,
+      "last_modified": "2026-11-28T09:58:29.907Z"
+    },
+    {
+      "ticker": "WRK",
+      "size_bytes": 2870478,
+      "last_modified": "2026-10-26T03:43:19.565Z"
+    },
+    {
+      "ticker": "WST",
+      "size_bytes": 5906672,
+      "last_modified": "2026-11-28T09:58:15.593Z"
+    },
+    {
+      "ticker": "WTW",
+      "size_bytes": 5808137,
+      "last_modified": "2026-11-28T09:57:46.627Z"
+    },
+    {
+      "ticker": "WU",
+      "size_bytes": 5161690,
+      "last_modified": "2026-11-28T10:01:10.131Z"
+    },
+    {
+      "ticker": "WY",
+      "size_bytes": 6215633,
+      "last_modified": "2026-11-28T09:58:50.725Z"
+    },
+    {
+      "ticker": "WYNN",
+      "size_bytes": 6402495,
+      "last_modified": "2026-11-28T09:58:34.974Z"
+    },
+    {
+      "ticker": "X",
+      "size_bytes": 4385317,
+      "last_modified": "2026-10-26T03:43:27.633Z"
+    },
+    {
+      "ticker": "XBI",
+      "size_bytes": 6828542,
+      "last_modified": "2026-11-28T09:58:05.928Z"
+    },
+    {
+      "ticker": "XEL",
+      "size_bytes": 6440872,
+      "last_modified": "2026-11-28T10:01:28.716Z"
+    },
+    {
+      "ticker": "XES",
+      "size_bytes": 540646,
+      "last_modified": "2026-11-28T09:59:02.325Z"
+    },
+    {
+      "ticker": "XHB",
+      "size_bytes": 5015556,
+      "last_modified": "2026-11-28T09:58:57.382Z"
+    },
+    {
+      "ticker": "XLB",
+      "size_bytes": 6550709,
+      "last_modified": "2026-11-28T09:58:28.350Z"
+    },
+    {
+      "ticker": "XLC",
+      "size_bytes": 5896133,
+      "last_modified": "2026-11-28T10:01:50.212Z"
+    },
+    {
+      "ticker": "XLE",
+      "size_bytes": 7329484,
+      "last_modified": "2026-11-28T09:59:18.165Z"
+    },
+    {
+      "ticker": "XLF",
+      "size_bytes": 6963611,
+      "last_modified": "2026-11-28T09:59:18.378Z"
+    },
+    {
+      "ticker": "XLG",
+      "size_bytes": 1687235,
+      "last_modified": "2026-11-28T09:58:42.249Z"
+    },
+    {
+      "ticker": "XLI",
+      "size_bytes": 7243411,
+      "last_modified": "2026-11-28T10:02:11.237Z"
+    },
+    {
+      "ticker": "XLK",
+      "size_bytes": 7250193,
+      "last_modified": "2026-11-28T09:59:44.221Z"
+    },
+    {
+      "ticker": "XLP",
+      "size_bytes": 6637777,
+      "last_modified": "2026-11-28T09:59:40.007Z"
+    },
+    {
+      "ticker": "XLU",
+      "size_bytes": 6842786,
+      "last_modified": "2026-11-28T09:58:57.746Z"
+    },
+    {
+      "ticker": "XLV",
+      "size_bytes": 6953501,
+      "last_modified": "2026-11-28T10:02:32.760Z"
+    },
+    {
+      "ticker": "XLY",
+      "size_bytes": 6598480,
+      "last_modified": "2026-11-28T10:00:05.138Z"
+    },
+    {
+      "ticker": "XM",
+      "size_bytes": 1222982,
+      "last_modified": "2026-10-26T03:43:40.133Z"
+    },
+    {
+      "ticker": "XME",
+      "size_bytes": 5479509,
+      "last_modified": "2026-11-28T10:00:00.552Z"
+    },
+    {
+      "ticker": "XMHQ",
+      "size_bytes": 584998,
+      "last_modified": "2026-11-28T09:59:10.309Z"
+    },
+    {
+      "ticker": "XMMO",
+      "size_bytes": 862702,
+      "last_modified": "2026-11-28T10:02:45.525Z"
+    },
+    {
+      "ticker": "XMVM",
+      "size_bytes": 75095,
+      "last_modified": "2026-11-28T10:00:14.610Z"
+    },
+    {
+      "ticker": "XNTK",
+      "size_bytes": 198350,
+      "last_modified": "2026-11-28T10:00:13.707Z"
+    },
+    {
+      "ticker": "XOM",
+      "size_bytes": 7598431,
+      "last_modified": "2026-11-28T09:59:25.696Z"
+    },
+    {
+      "ticker": "XOP",
+      "size_bytes": 6286847,
+      "last_modified": "2026-11-28T10:02:58.871Z"
+    },
+    {
+      "ticker": "XPH",
+      "size_bytes": 267768,
+      "last_modified": "2026-11-28T10:00:18.775Z"
+    },
+    {
+      "ticker": "XRAY",
+      "size_bytes": 5953477,
+      "last_modified": "2026-11-28T10:00:34.052Z"
+    },
+    {
+      "ticker": "XRT",
+      "size_bytes": 6017605,
+      "last_modified": "2026-11-28T09:59:47.945Z"
+    },
+    {
+      "ticker": "XRX",
+      "size_bytes": 4397691,
+      "last_modified": "2026-11-28T10:03:16.747Z"
+    },
+    {
+      "ticker": "XSD",
+      "size_bytes": 833032,
+      "last_modified": "2026-11-28T10:00:24.390Z"
+    },
+    {
+      "ticker": "XSMO",
+      "size_bytes": 571786,
+      "last_modified": "2026-11-28T10:00:45.172Z"
+    },
+    {
+      "ticker": "XSVM",
+      "size_bytes": 184703,
+      "last_modified": "2026-11-28T09:59:57.669Z"
+    },
+    {
+      "ticker": "XYL",
+      "size_bytes": 6024642,
+      "last_modified": "2026-11-28T10:03:34.288Z"
+    },
+    {
+      "ticker": "YANG",
+      "size_bytes": 1773075,
+      "last_modified": "2026-11-28T10:00:32.674Z"
+    },
+    {
+      "ticker": "YELP",
+      "size_bytes": 4789736,
+      "last_modified": "2026-11-28T10:00:59.333Z"
+    },
+    {
+      "ticker": "YETI",
+      "size_bytes": 5632745,
+      "last_modified": "2026-11-28T10:00:11.611Z"
+    },
+    {
+      "ticker": "YINN",
+      "size_bytes": 2961983,
+      "last_modified": "2026-11-28T10:03:50.198Z"
+    },
+    {
+      "ticker": "YRD",
+      "size_bytes": 390858,
+      "last_modified": "2026-11-28T10:00:37.671Z"
+    },
+    {
+      "ticker": "YUM",
+      "size_bytes": 6326284,
+      "last_modified": "2026-11-28T10:01:17.253Z"
+    },
+    {
+      "ticker": "YUMC",
+      "size_bytes": 5937164,
+      "last_modified": "2026-11-28T10:00:30.277Z"
+    },
+    {
+      "ticker": "Z",
+      "size_bytes": 6482456,
+      "last_modified": "2026-11-28T10:04:05.212Z"
+    },
+    {
+      "ticker": "ZBH",
+      "size_bytes": 6277526,
+      "last_modified": "2026-11-28T10:00:52.777Z"
+    },
+    {
+      "ticker": "ZBRA",
+      "size_bytes": 5787938,
+      "last_modified": "2026-11-28T10:01:38.477Z"
+    },
+    {
+      "ticker": "ZEN",
+      "size_bytes": 997061,
+      "last_modified": "2026-10-26T03:43:56.794Z"
+    },
+    {
+      "ticker": "ZEUS",
+      "size_bytes": 1592551,
+      "last_modified": "2026-10-26T03:43:56.920Z"
+    },
+    {
+      "ticker": "ZG",
+      "size_bytes": 4155642,
+      "last_modified": "2026-11-28T10:00:47.431Z"
+    },
+    {
+      "ticker": "ZI",
+      "size_bytes": 4483847,
+      "last_modified": "2026-10-26T03:43:58.069Z"
+    },
+    {
+      "ticker": "ZION",
+      "size_bytes": 6131994,
+      "last_modified": "2026-11-28T10:04:24.063Z"
+    },
+    {
+      "ticker": "ZIP",
+      "size_bytes": 3749114,
+      "last_modified": "2026-11-28T10:01:10.681Z"
+    },
+    {
+      "ticker": "ZM",
+      "size_bytes": 6894548,
+      "last_modified": "2026-11-28T10:01:56.933Z"
+    },
+    {
+      "ticker": "ZNGA",
+      "size_bytes": 256435,
+      "last_modified": "2026-10-26T03:44:01.339Z"
+    },
+    {
+      "ticker": "ZS",
+      "size_bytes": 7407313,
+      "last_modified": "2026-11-28T10:01:05.492Z"
+    },
+    {
+      "ticker": "ZSL",
+      "size_bytes": 1326109,
+      "last_modified": "2026-11-28T10:04:31.967Z"
+    },
+    {
+      "ticker": "ZTS",
+      "size_bytes": 6870452,
+      "last_modified": "2026-11-28T10:01:27.840Z"
+    },
+    {
+      "ticker": "ZUO",
+      "size_bytes": 2179871,
+      "last_modified": "2026-10-26T03:44:04.925Z"
+    }
+  ]
+}
