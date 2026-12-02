@@ -1,21 +1,9 @@
-"""Incremental-update state: what has been downloaded, and what is new.
+"""日期转换及旧版按代码存储的增量更新工具。
 
-Design (inherited from the original download_sp500.py, verified 2026-12-01):
-HF's API has NO server-side date-range filter -- their docs say "There is
-no server-side date filtering: you download a ticker's full history once
-and slice it locally". So "incremental" here cannot mean "the server only
-sends new bars". It means two things, both implemented here:
-
-1. Skip unchanged files entirely: ``state.json`` records, per HF ticker,
-   the remote file version seen (``last_modified`` + ``size_bytes`` from the
-   public /v1/symbols endpoint). On ``update`` a ticker is skipped with ZERO
-   download when the remote version is unchanged since the last run.
-2. Merge only new bars locally: when the remote file changed, the file is
-   re-downloaded and only bars newer than the local max datetime are
-   appended (deduplicated on datetime).
-
-A daily refresh therefore re-downloads only files whose remote version
-changed (each file is ~5-8 MB).
+旧的下载脚本使用 state.json 保存每个代码的远端文件版本。
+版本由公开接口 /v1/symbols 的 last_modified 和 size_bytes 组成。
+HF 接口返回单个代码的完整历史。旧流程跳过版本未变的文件，
+对新下载的文件在本地裁剪，并追加时间晚于本地最新记录的行情。
 """
 
 from __future__ import annotations
@@ -23,10 +11,11 @@ from __future__ import annotations
 import json
 from datetime import datetime, timezone
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 import pandas as pd
 
-from .config import END, START, STATE_PATH
+from .config import END, MARKET_TIMEZONE, START, STATE_PATH
 
 STATE_VERSION = 1
 
@@ -36,7 +25,7 @@ def load_state(state_path: Path = STATE_PATH) -> dict:
         try:
             return json.loads(state_path.read_text())
         except Exception:
-            pass  # unreadable state: start fresh, never crash on it
+            pass  # 进度文件无法读取时从空状态开始。
     return {
         "version": STATE_VERSION,
         "window": {"start": "2022-03-07", "end": "2026-11-28"},
@@ -60,14 +49,23 @@ def valid_parquet(path: Path) -> bool:
         return False
 
 
+def market_datetimes(values: pd.Series) -> pd.Series:
+    dates = pd.to_datetime(values)
+    if dates.dt.tz is not None:
+        dates = dates.dt.tz_convert(MARKET_TIMEZONE).dt.tz_localize(None)
+    return dates
+
+
 def local_max(path: Path) -> tuple[pd.Timestamp | None, int]:
-    """(max datetime, row count) of a local parquet file, or (None, 0)."""
-    if not path.exists() or not valid_parquet(path):
+    """返回本地 Parquet 的最新时间与行数，无数据时返回 (None, 0)。"""
+    try:
+        df = pd.read_parquet(path, columns=["datetime"])
+        dates = market_datetimes(df["datetime"])
+    except (OSError, ValueError, TypeError, KeyError):
         return None, 0
-    df = pd.read_parquet(path, columns=["datetime"])
-    if len(df) == 0:
+    if not dates.notna().any():
         return None, 0
-    return pd.to_datetime(df["datetime"]).max(), len(df)
+    return dates.max(), len(df)
 
 
 def should_skip(
@@ -75,7 +73,7 @@ def should_skip(
     state_entry: dict,
     remote_entry: dict,
 ) -> bool:
-    """True when the remote file is unchanged AND a local file exists."""
+    """远端文件版本未变且本地已有行情时返回 True。"""
     return bool(
         local_max_dt is not None
         and state_entry.get("remote_last_modified")
@@ -91,35 +89,39 @@ def merge_append(
     local_max_dt: pd.Timestamp | None,
     end: pd.Timestamp = END,
 ) -> tuple[int, int, pd.Timestamp, pd.Timestamp]:
-    """Merge a freshly downloaded full-history file into the local file.
+    """将刚下载的完整历史合并到本地的按代码文件。
 
-    Only bars newer than the local max datetime are appended (deduplicated
-    on datetime); bars before ``floor`` (window start / ticker first_seen)
-    are dropped. Returns (total_rows, new_rows, min_dt, max_dt).
+    仅追加晚于本地最新时间的行情，按时间去重，并舍弃早于 floor 的记录。
+    返回总行数、新增行数、最早时间和最新时间。
     """
     new = pd.read_parquet(tmp)
-    new["datetime"] = pd.to_datetime(new["datetime"])
-    new = new[(new["datetime"] >= floor) & (new["datetime"] <= end)].sort_values("datetime")
-    if out.exists() and valid_parquet(out) and local_max_dt is not None:
+    new["datetime"] = market_datetimes(new["datetime"])
+    stop = end.normalize() + pd.Timedelta(days=1)
+    new = new.loc[(new["datetime"] >= floor) & (new["datetime"] < stop)]
+    new = new.drop_duplicates(subset=["datetime"], keep="last")
+    if local_max_dt is not None and out.exists():
         old = pd.read_parquet(out)
-        old["datetime"] = pd.to_datetime(old["datetime"])
-        fresh = new[new["datetime"] > local_max_dt]
-        merged = pd.concat([old, fresh]).drop_duplicates(subset=["datetime"]).sort_values("datetime")
+        old["datetime"] = market_datetimes(old["datetime"])
+        fresh = new.loc[new["datetime"] > local_max_dt]
+        merged = pd.concat([old, fresh]).drop_duplicates(subset=["datetime"], keep="last")
         n_new = len(fresh)
     else:
         merged, n_new = new, len(new)
-    merged.to_parquet(out, index=False)
+    merged = merged.sort_values("datetime")
+    with TemporaryDirectory(prefix=".bars-", dir=out.parent) as work:
+        staged = Path(work) / out.name
+        merged.to_parquet(staged, index=False)
+        staged.replace(out)
     tmp.unlink(missing_ok=True)
     dts = merged["datetime"]
     return len(merged), n_new, dts.min(), dts.max()
 
 
 def floors_from_union(union: pd.DataFrame) -> dict[str, pd.Timestamp]:
-    """Earliest first_seen per HF file.
+    """计算每个 HF 文件对应代码的最早成分纳入日。
 
-    A file can serve several union tickers (e.g. FB serves FB and META);
-    use the earliest join date as the floor. New joiners are backfilled
-    only from their first_seen, not from 2022-03-07.
+    一个 HF 文件可对应成分并集中的多个代码，例如 FB 和 META 共用 FB 文件。
+    取最早纳入日作为下载下界，新纳入代码从其首次纳入日开始回填。
     """
     floors: dict[str, pd.Timestamp] = {}
     for _, r in union.iterrows():
@@ -132,5 +134,5 @@ def floors_from_union(union: pd.DataFrame) -> dict[str, pd.Timestamp]:
 
 
 def window_floor(floor: pd.Timestamp, start: pd.Timestamp = START) -> pd.Timestamp:
-    """A ticker's download floor never precedes the project window start."""
+    """下载下界不得早于项目研究窗口的起始日。"""
     return max(start, floor)

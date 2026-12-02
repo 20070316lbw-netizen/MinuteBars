@@ -1,14 +1,7 @@
-# 成分名单：身份与多段进出设计草案（2026-12-01，未实施）
+# 成分名单：身份与多段进出设计记录（2026-12-01）
 
-> 状态：设计讨论稿，不是已实现的代码。全量 HF 下载正在后台跑，本设计不改下载逻辑，只加三张表 + 一个读取过滤函数。
->
-> **已定（Ong 2026-12-01）：身份主键用 CIK。** Ong 会在 Parquet 之后用 DuckDB 写 DDL，DuckDB 方案见 `duckdb-schema.sql`。CIK 用 BIGINT（Apple 320193、Meta 1326801），显示时 `lpad(cik::VARCHAR, 10, '0')`。查不到 CIK 的不进 `companies` 表、不造 `cik=0` 的假公司，放 `companies_unmapped`，其他表的 `cik` 留 NULL + `needs_review=true`。
->
-> **已定（Ong 2026-12-01）：gap 阈值 30 天。** gap < 30 天合并（公告 vs 生效修正），gap >= 30 天拆成新 spell。
->
-> **已定（Ong 2026-12-01）：SEC 官方名单拉回来了，留在仓库。** `data/reference/sec_company_tickers.json`（10,358 条，2026-11-30 版）+ `sec_company_tickers_exchange.json`（同 10,358 条，加 exchange 列），`SOURCES.json` 已记来源和 SHA。注意：SEC 名单是**当前** ticker→CIK，不是历史名单，且 SEC 的 ticker 字段是 EDGAR ticker，不总等于交易所 ticker。
->
-> **文件命名（已定方向）：下载时仍用 ticker 命名，CIK 是 DuckDB 里的键，不是文件名。** 下载正在跑（2026-12-01 22:03 已下 198 个文件、1.2 GB），中途改名会打断 `state.json` 和下载子代理。`data/{ticker}.parquet` 不动，入库时用 `ticker_cik_map.csv` join 出 CIK / spell_id。下载跑完后如需 CIK 命名的文件，再用脚本批量重命名 / 建视图，不在下载中途改。
+安装与运行方式见 [README](../README.md#快速开始)，
+可执行 DDL 见 [schema.sql](../src/minutebars/schema.sql)。下文保留最初的设计讨论和示例。
 
 ## 1. 问题：ticker 不是身份
 
