@@ -12,12 +12,24 @@ import duckdb
 from pyarrow import ArrowException
 
 from .config import DATA_DIR, LOGS_DIR, REF_DIR, MissingApiKeyError
-from .download import BundleNotAvailableError, cmd_update, cmd_update_constituents
+from .download import BundleNotAvailableError, cmd_update, cmd_update_constituents, download_log
 from .live_storage import DATABASE, LIVE_DIR, open_live, setup_live, sync_live
 from .storage import OUTPUT_DIR, build_snapshot
 from .validate import cmd_validate
 
 STORAGE_ERRORS = (OSError, ValueError, RuntimeError, duckdb.Error, ArrowException)
+
+
+class ConsoleHandler(logging.StreamHandler):
+    """终端用进度条显示逐个代码的状态，普通下载日志仍写入日志文件。"""
+
+    def emit(self, record: logging.LogRecord) -> None:
+        if record.name == download_log.name and self.stream.isatty():
+            if record.levelno < logging.WARNING:
+                return
+            # 先结束进度行，再输出重试或错误信息。
+            self.stream.write("\n")
+        super().emit(record)
 
 
 def _setup_logging() -> None:
@@ -31,7 +43,7 @@ def _setup_logging() -> None:
         format="%(asctime)s %(levelname)s %(message)s",
         handlers=[
             logging.FileHandler(LOGS_DIR / f"run_{datetime.now():%Y%m%d_%H%M%S}.log"),
-            logging.StreamHandler(sys.stdout),
+            ConsoleHandler(sys.stdout),
         ],
         force=True,
     )
