@@ -15,13 +15,16 @@ from __future__ import annotations
 import json
 import logging
 import re
+import sys
 import time
+from contextlib import nullcontext
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from typing import NamedTuple
 from zoneinfo import ZoneInfo
 
+import click
 import duckdb
 import pandas as pd
 import pyarrow.parquet as pq
@@ -46,6 +49,7 @@ from .live_storage import LIVE_DIR, open_live, pending_path, setup_live, sync_li
 from .storage import OHLCV
 
 log = logging.getLogger("minutebars")
+download_log = log.getChild("download")
 RECHECK_DAYS = 7
 
 
@@ -95,7 +99,7 @@ def download_file(session: requests.Session, ticker: str, api_key: str, tmp: Pat
             r = session.get(API_BARS.format(ticker=ticker), headers=headers, timeout=180)
         except requests.RequestException as e:
             last_err = f"request error: {e}"
-            log.warning("%s attempt %d: %s", ticker, attempt, last_err)
+            download_log.warning("%s attempt %d: %s", ticker, attempt, last_err)
             time.sleep(5 * attempt)
             continue
         if r.status_code == 200:
@@ -116,11 +120,11 @@ def download_file(session: requests.Session, ticker: str, api_key: str, tmp: Pat
             return False, "HTTP 404: no such ticker in HF"
         if r.status_code == 429:
             wait = int(r.headers.get("Retry-After", 60))
-            log.warning("%s rate-limited, waiting %ss", ticker, wait)
+            download_log.warning("%s rate-limited, waiting %ss", ticker, wait)
             time.sleep(wait)
             continue
         last_err = f"HTTP {r.status_code}: {r.text[:200]}"
-        log.warning("%s attempt %d: %s", ticker, attempt, last_err)
+        download_log.warning("%s attempt %d: %s", ticker, attempt, last_err)
         time.sleep(5 * attempt)
     return False, last_err
 
@@ -211,34 +215,49 @@ def cmd_update(
         if later:
             raise ValueError(f"--through precedes the prior update for {later[0]}; use a fresh --output-dir for an earlier window.")
         remote = fetch_symbols(session)
-        failed = 0
+        queued = skipped = failed = 0
         auth_failed = False
-        for index, ticker in enumerate(wanted, 1):
-            if not re.fullmatch(r"[A-Z0-9][A-Z0-9.\-]*", ticker):
-                raise ValueError(f"Invalid HF ticker: {ticker!r}")
-            floor = incremental.window_floor(floors[ticker]).date()
-            if floor > through:
-                continue
-            entry = remote.get(ticker, {})
-            version = (entry.get("last_modified"), entry.get("size_bytes"))
-            replace_from = replace_start(previous.get(ticker), version, floor, through, full)
-            if replace_from is None:
-                log.info("[%d/%d] %s: remote file unchanged", index, len(wanted), ticker)
-                continue
+        progress_context = (
+            click.progressbar(
+                wanted, label="处理行情", show_pos=True,
+                item_show_func=lambda ticker: ticker, file=sys.stdout,
+            )
+            if wanted and sys.stdout.isatty()
+            else nullcontext()
+        )
+        with progress_context as progress:
+            for index, ticker in enumerate(progress if progress is not None else wanted, 1):
+                if not re.fullmatch(r"[A-Z0-9][A-Z0-9.\-]*", ticker):
+                    raise ValueError(f"Invalid HF ticker: {ticker!r}")
+                floor = incremental.window_floor(floors[ticker]).date()
+                if floor > through:
+                    skipped += 1
+                    continue
+                entry = remote.get(ticker, {})
+                version = (entry.get("last_modified"), entry.get("size_bytes"))
+                replace_from = replace_start(previous.get(ticker), version, floor, through, full)
+                if replace_from is None:
+                    skipped += 1
+                    download_log.info("[%d/%d] %s: remote file unchanged", index, len(wanted), ticker)
+                    continue
 
-            with TemporaryDirectory(prefix=".fetch-", dir=output / "incoming") as temporary:
-                downloaded = Path(temporary) / "bars.parquet"
-                ok, detail = download_file(session, ticker, key, downloaded)
-                if ok:
-                    queue_download(db, output, ticker, downloaded, version, floor, through, replace_from)
-                    log.info("[%d/%d] %s: queued from %s", index, len(wanted), ticker, replace_from)
-                else:
-                    failed += 1
-                    auth_failed = detail.startswith("auth_error")
-                    log.error("[%d/%d] %s: %s", index, len(wanted), ticker, detail)
-            if auth_failed:
-                break
-            time.sleep(SLEEP_BETWEEN)
+                with TemporaryDirectory(prefix=".fetch-", dir=output / "incoming") as temporary:
+                    downloaded = Path(temporary) / "bars.parquet"
+                    ok, detail = download_file(session, ticker, key, downloaded)
+                    if ok:
+                        queue_download(db, output, ticker, downloaded, version, floor, through, replace_from)
+                        queued += 1
+                        download_log.info("[%d/%d] %s: queued from %s", index, len(wanted), ticker, replace_from)
+                    else:
+                        failed += 1
+                        auth_failed = detail.startswith("auth_error")
+                        download_log.error("[%d/%d] %s: %s", index, len(wanted), ticker, detail)
+                if auth_failed:
+                    if progress is not None:
+                        progress.update(1)
+                    break
+                time.sleep(SLEEP_BETWEEN)
+        log.info("Download pass: %d queued, %d skipped, %d failed", queued, skipped, failed)
         sync_live(db, output)
     return 2 if auth_failed else int(bool(failed))
 

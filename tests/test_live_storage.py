@@ -174,3 +174,59 @@ def test_unchanged_source_may_have_bars_beyond_previous_end():
     state = download.DownloadCheckpoint(*version, start, cutoff, cutoff, extended)
     assert download.replace_start(state, version, start, cutoff, False) is None
     assert download.replace_start(state, version, start, extended, False) == date(2026, 11, 21)
+
+
+def test_download_progress_keeps_terminal_and_redirected_logs_readable(tmp_path, monkeypatch):
+    bars = {
+        "AAPL": [("2022-03-07 09:30", 10.)],
+        "MSFT": [("2022-03-07 09:30", 20.)],
+    }
+    calls, _ = fake_transport(monkeypatch, bars)
+    successful_download = download.download_file
+    args = [
+        "update", "--tickers", "AAPL,MSFT", "--through", "2022-03-07",
+        "--api-key", "fake", "--output-dir", str(tmp_path / "live"),
+    ]
+    runner = CliRunner()
+    monkeypatch.setattr("minutebars.cli.LOGS_DIR", tmp_path / "logs")
+
+    def fail_msft(session, ticker, api_key, path):
+        if ticker == "MSFT":
+            return False, "HTTP 404"
+        return successful_download(session, ticker, api_key, path)
+
+    monkeypatch.setattr(download, "download_file", fail_msft)
+    monkeypatch.setattr("click.testing._NamedTextIOWrapper.isatty", lambda self: True)
+    failed = runner.invoke(cli, args)
+    assert failed.exit_code == 1, (failed.output, failed.exception)
+    assert "处理行情" in failed.output
+    assert "2/2" in failed.output
+    assert "ERROR [2/2] MSFT: HTTP 404" in failed.output
+    assert "1 queued, 0 skipped, 1 failed" in failed.output
+    assert "AAPL: queued from" not in failed.output
+    assert any("AAPL: queued from" in log.read_text() for log in (tmp_path / "logs").glob("*.log"))
+
+    monkeypatch.setattr(download, "download_file", successful_download)
+    resumed = runner.invoke(cli, args)
+    assert resumed.exit_code == 0, (resumed.output, resumed.exception)
+    assert "2/2" in resumed.output
+    assert "1 queued, 1 skipped, 0 failed" in resumed.output
+    assert calls == ["AAPL", "MSFT"]
+
+    def fail_auth(session, ticker, api_key, path):
+        assert ticker == "AAPL"
+        return False, "auth_error HTTP 401"
+
+    monkeypatch.setattr(download, "download_file", fail_auth)
+    auth_failed = runner.invoke(cli, [*args, "--full"])
+    assert auth_failed.exit_code == 2, (auth_failed.output, auth_failed.exception)
+    assert "auth_error HTTP 401" in auth_failed.output
+    assert "1/2" in auth_failed.output
+    assert "2/2" not in auth_failed.output
+
+    monkeypatch.setattr("click.testing._NamedTextIOWrapper.isatty", lambda self: False)
+    redirected = runner.invoke(cli, args)
+    assert redirected.exit_code == 0, (redirected.output, redirected.exception)
+    assert "处理行情" not in redirected.output
+    assert "AAPL: remote file unchanged" in redirected.output
+    assert "MSFT: remote file unchanged" in redirected.output
