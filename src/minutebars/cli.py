@@ -19,9 +19,12 @@ from datetime import datetime
 from pathlib import Path
 
 import click
+import duckdb
+from pyarrow import ArrowException
 
-from .config import LOGS_DIR, MissingApiKeyError
+from .config import DATA_DIR, LOGS_DIR, REF_DIR, MissingApiKeyError
 from .download import BundleNotAvailableError, cmd_update, cmd_update_constituents
+from .storage import OUTPUT_DIR, build_snapshot
 from .validate import cmd_validate
 
 
@@ -93,6 +96,26 @@ def validate_cmd() -> None:
     """Check local Parquet coverage vs the union; rewrite data/summary.csv."""
     _setup_logging()
     raise SystemExit(cmd_validate())
+
+
+@cli.command("build-storage")
+@click.option("--raw-dir", type=click.Path(exists=True, file_okay=False, path_type=Path),
+              default=DATA_DIR, show_default=True, help="Directory holding the local Parquet files.")
+@click.option("--output-dir", type=click.Path(file_okay=False, path_type=Path),
+              default=OUTPUT_DIR, show_default=True, help="Destination for generated storage snapshots.")
+@click.option("--file-map", type=click.Path(exists=True, dir_okay=False, path_type=Path),
+              help="CSV with hf_ticker,path for files whose names are not HF tickers.")
+@click.option("--memory-limit", default="4GB", show_default=True, help="DuckDB buffer memory limit.")
+def build_storage_cmd(raw_dir: Path, output_dir: Path, file_map: Path | None, memory_limit: str) -> None:
+    """Build monthly Parquet partitions and a DuckDB database offline."""
+    _setup_logging()
+    try:
+        result = build_snapshot(raw_dir, REF_DIR, output_dir, file_map, memory_limit)
+    except (OSError, ValueError, RuntimeError, duckdb.Error, ArrowException) as exc:
+        raise click.ClickException(str(exc)) from exc
+    click.echo(f"{result['rows']:,} bars across {result['partitions']} monthly partitions")
+    click.echo(f"DuckDB: {output_dir / result['database']}")
+    click.echo(f"Parquet: {output_dir / result['parquet']}")
 
 
 def main() -> None:

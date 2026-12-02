@@ -23,10 +23,11 @@ from __future__ import annotations
 import json
 from datetime import datetime, timezone
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 import pandas as pd
 
-from .config import END, START, STATE_PATH
+from .config import END, MARKET_TIMEZONE, START, STATE_PATH
 
 STATE_VERSION = 1
 
@@ -60,14 +61,23 @@ def valid_parquet(path: Path) -> bool:
         return False
 
 
+def market_datetimes(values: pd.Series) -> pd.Series:
+    dates = pd.to_datetime(values)
+    if dates.dt.tz is not None:
+        dates = dates.dt.tz_convert(MARKET_TIMEZONE).dt.tz_localize(None)
+    return dates
+
+
 def local_max(path: Path) -> tuple[pd.Timestamp | None, int]:
     """(max datetime, row count) of a local parquet file, or (None, 0)."""
-    if not path.exists() or not valid_parquet(path):
+    try:
+        df = pd.read_parquet(path, columns=["datetime"])
+        dates = market_datetimes(df["datetime"])
+    except (OSError, ValueError, TypeError, KeyError):
         return None, 0
-    df = pd.read_parquet(path, columns=["datetime"])
-    if len(df) == 0:
+    if not dates.notna().any():
         return None, 0
-    return pd.to_datetime(df["datetime"]).max(), len(df)
+    return dates.max(), len(df)
 
 
 def should_skip(
@@ -98,17 +108,23 @@ def merge_append(
     are dropped. Returns (total_rows, new_rows, min_dt, max_dt).
     """
     new = pd.read_parquet(tmp)
-    new["datetime"] = pd.to_datetime(new["datetime"])
-    new = new[(new["datetime"] >= floor) & (new["datetime"] <= end)].sort_values("datetime")
-    if out.exists() and valid_parquet(out) and local_max_dt is not None:
+    new["datetime"] = market_datetimes(new["datetime"])
+    stop = end.normalize() + pd.Timedelta(days=1)
+    new = new.loc[(new["datetime"] >= floor) & (new["datetime"] < stop)]
+    new = new.drop_duplicates(subset=["datetime"], keep="last")
+    if local_max_dt is not None and out.exists():
         old = pd.read_parquet(out)
-        old["datetime"] = pd.to_datetime(old["datetime"])
-        fresh = new[new["datetime"] > local_max_dt]
-        merged = pd.concat([old, fresh]).drop_duplicates(subset=["datetime"]).sort_values("datetime")
+        old["datetime"] = market_datetimes(old["datetime"])
+        fresh = new.loc[new["datetime"] > local_max_dt]
+        merged = pd.concat([old, fresh]).drop_duplicates(subset=["datetime"], keep="last")
         n_new = len(fresh)
     else:
         merged, n_new = new, len(new)
-    merged.to_parquet(out, index=False)
+    merged = merged.sort_values("datetime")
+    with TemporaryDirectory(prefix=".bars-", dir=out.parent) as work:
+        staged = Path(work) / out.name
+        merged.to_parquet(staged, index=False)
+        staged.replace(out)
     tmp.unlink(missing_ok=True)
     dts = merged["datetime"]
     return len(merged), n_new, dts.min(), dts.max()

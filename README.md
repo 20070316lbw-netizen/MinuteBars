@@ -59,6 +59,59 @@ uv run minutebars validate
 #   报告每只代码的实际行数和日期范围。
 ```
 
+## 从本地分钟线构建 Parquet 和 DuckDB
+
+```bash
+uv sync --locked
+uv run minutebars build-storage
+# 原始行情放在其他目录时
+uv run minutebars build-storage --raw-dir /path/to/minute-bars --output-dir /path/to/storage
+```
+
+`build-storage` 全程离线。仓库下载器生成的 `<HF_TICKER>.parquet` 可以直接读。
+已有文件按 CIK 命名时，用 `--file-map /path/to/files.csv` 指定每个文件对应的 HF 代码。
+CSV 列为 `hf_ticker,path`，相对路径从 `--raw-dir` 解析。每个代码对应一个独立文件，
+例如 `AAPL,320193.parquet` 或 `FBHS,none.parquet`。如果一个文件混有不同 HF 代码，
+请先按原始代码拆开。多个证券可以属于同一个 CIK。
+
+默认输出到 `data/storage/`。命令打印本次 DuckDB 和 Parquet 的路径，
+`current.json` 记录当前一批的相对路径、行数和分区数。数据库是可独立打开的
+`minutebars.duckdb`，Parquet 路径为 `bars_1m/year=YYYY/month=MM/bars.parquet`，
+每个月一个 ZSTD 文件。构建先通读原始行情一次，再按月写入 DuckDB 并导出 Parquet。
+默认 DuckDB 缓冲区上限为 4 GB，可用 `--memory-limit 2GB` 等参数调整。
+每次运行全量重建本地查询快照，成功后切换 `current.json`。旧批次保留，
+不再使用时可以手动清理。构建需要同时容纳新输出和临时文件的可用磁盘空间。
+
+| 表或视图 | 内容 |
+|---|---|
+| `bars_1m` | 研究窗口内全部可用分钟线，以 `(hf_ticker, datetime)` 去重，保留 OHLCV 和 `source` |
+| `bars_1m_in_index` | 已关联到历史成分区间的分钟线 |
+| `companies` / `companies_unmapped` | 已知 CIK 的公司，以及当前参考数据查不到 CIK 的代码 |
+| `ticker_map` | 参考表中可用的 ticker、CIK 和观测日期边界 |
+| `membership_spells` | 由历史快照推导的连续成分区间，包含上下界和 `needs_review` |
+
+`datetime` 统一为纽约本地交易时间。有时区的输入先转换；无时区的输入按纽约时间读取。
+`hf_ticker` 是文件来源代码，`ticker` 优先使用行情当日能唯一匹配的历史成分代码。
+找不到确认的 CIK 时保留 `NULL`。成分区间以 chinobing 快照为主，对该来源在窗口内
+完全缺失的代码用 fja05680 快照补充，少于 30 个自然日的缺口合并。
+CIK 匹配受已提交参考表的日期覆盖限制。
+
+在输出的 DuckDB 中，可以直接按 CIK 查带有历史成分身份的分钟线：
+
+```sql
+SELECT datetime, ticker, close, volume
+FROM bars_1m_in_index
+WHERE cik = 1326801
+  AND datetime >= TIMESTAMP '2022-06-01'
+  AND datetime < TIMESTAMP '2022-07-01'
+ORDER BY datetime;
+```
+
+直接查 Parquet 时使用
+`read_parquet('<本次输出的 Parquet 路径>/year=*/month=*/*.parquet', hive_partitioning = true)`，
+并按 `year` 和 `month` 筛选需要的分区。可执行 DDL 在
+[`src/minutebars/schema.sql`](src/minutebars/schema.sql)。
+
 ## 历史名单保存在仓库里
 
 `data/reference/` 下的文件是提交进仓库的（小文件，CSV/JSON）：
@@ -78,7 +131,7 @@ uv run minutebars validate
 
 ## HF API Key 阻塞现状
 
-**当前状态：`blocked_no_api_key`，价格数据 0 行。** 2026-12-01 实测：
+首次下载需要 HF API Key。2026-12-01 实测：
 
 - `GET /v1/symbols` 是公开的，不用 Key，能拿到 1,253 只代码的
   `last_modified` / `size_bytes`（已存为 `data/reference/hf_symbols.json`）。
@@ -117,6 +170,9 @@ MinuteBars/
     download.py    # HF API 下载、重试、限速、--bundle TODO
     incremental.py # state.json、跳过未变文件、本地只追加新 Bar
     validate.py    # 本地 Parquet 覆盖校验、重写 data/summary.csv
+    storage.py     # 离线批量入库和按月导出
+    storage_reference.py # 公司身份与历史成分区间
+    schema.sql     # DuckDB DDL
   data/reference/         # 提交进仓库的历史名单快照（见上）
   data/                   # 运行时生成：<TICKER>.parquet、summary.csv（不进仓库）
   tests/test_cli.py       # 不联网、不依赖 Key

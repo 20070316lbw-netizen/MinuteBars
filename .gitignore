@@ -12,6 +12,9 @@ build/
 state.json
 logs/
 data/summary.csv
+data/storage/
+*.duckdb
+*.duckdb.wal
 
 # Downloaded price data: large Parquet files, re-downloadable via `minutebars update`
 data/*.parquet

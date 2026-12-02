@@ -18,6 +18,7 @@ import pandas as pd
 # --- window -----------------------------------------------------------------
 START = pd.Timestamp("2022-03-07")
 END = pd.Timestamp("2026-11-28")
+MARKET_TIMEZONE = "America/New_York"
 
 # --- paths ------------------------------------------------------------------
 # src/minutebars/config.py -> parents[2] is the project root.

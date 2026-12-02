@@ -137,8 +137,25 @@ def test_update_constituents_dry_run_readonly():
     assert "new union tickers (0)" in result.output
 
 
-def test_cli_help_lists_all_three_commands():
+def test_cli_help_lists_commands():
     result = CliRunner().invoke(cli, ["--help"])
     assert result.exit_code == 0
-    for cmd in ("update", "update-constituents", "validate"):
+    for cmd in ("update", "update-constituents", "validate", "build-storage"):
         assert cmd in result.output
+
+
+def test_merge_append_includes_last_day_and_deduplicates_first_load(tmp_path):
+    out = tmp_path / "AAPL.parquet"
+    downloaded = tmp_path / "download.parquet"
+    pd.DataFrame({
+        "datetime": pd.to_datetime([
+            "2022-03-07 14:30", "2022-03-07 14:30", "2022-03-08 14:30",
+        ], utc=True),
+        "close": [10.0, 11.0, 12.0],
+    }).to_parquet(downloaded, index=False)
+    result = incremental.merge_append(
+        out, downloaded, pd.Timestamp("2022-03-07"), None, end=pd.Timestamp("2022-03-07")
+    )
+    assert result[:2] == (1, 1)
+    assert result[2:] == (pd.Timestamp("2022-03-07 09:30"),) * 2
+    assert pd.read_parquet(out)["close"].tolist() == [11.0]
