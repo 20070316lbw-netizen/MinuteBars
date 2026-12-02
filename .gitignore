@@ -13,6 +13,7 @@ state.json
 logs/
 data/summary.csv
 data/storage/
+data/live/
 *.duckdb
 *.duckdb.wal
 

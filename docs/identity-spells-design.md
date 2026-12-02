@@ -1,6 +1,6 @@
 # 成分名单：身份与多段进出设计记录（2026-12-01）
 
-现行离线构建流程见 [README](../README.md#从本地分钟线构建-parquet-和-duckdb)，
+现行离线构建流程见 [README](../README.md#新数据的默认存储)，
 可执行 DDL 见 [schema.sql](../src/minutebars/schema.sql)。下文保留最初的设计讨论和示例。
 
 ## 1. 问题：ticker 不是身份

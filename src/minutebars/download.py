@@ -18,10 +18,17 @@ from __future__ import annotations
 
 import json
 import logging
+import re
 import time
+from datetime import date, datetime, timedelta
 from pathlib import Path
+from tempfile import TemporaryDirectory
+from typing import NamedTuple
+from zoneinfo import ZoneInfo
 
+import duckdb
 import pandas as pd
+import pyarrow.parquet as pq
 import requests
 
 from . import incremental
@@ -29,19 +36,30 @@ from .config import (
     API_BARS,
     API_SYMBOLS,
     DATA_DIR,
-    HF_SYMBOLS_PATH,
+    MARKET_TIMEZONE,
+    START,
     LOGS_DIR,
     MAX_RETRIES,
-    MissingApiKeyError,
     REF_DIR,
     SLEEP_BETWEEN,
-    STATE_PATH,
     UNION_PATH,
     resolve_api_key,
 )
-from .constituents import build_union, diff_unions, refetch_snapshots, union_sha256, write_union
+from .constituents import build_union, diff_unions, refetch_snapshots, write_union
+from .live_storage import LIVE_DIR, open_live, pending_path, setup_live, sync_live
+from .storage import OHLCV
 
 log = logging.getLogger("minutebars")
+RECHECK_DAYS = 7
+
+
+class DownloadCheckpoint(NamedTuple):
+    remote_last_modified: str | None
+    remote_size_bytes: int | None
+    first_date: date
+    through_date: date
+    last_bar_date: date | None
+    available_last_date: date | None
 
 
 class BundleNotAvailableError(RuntimeError):
@@ -93,7 +111,9 @@ def download_file(session: requests.Session, ticker: str, api_key: str, tmp: Pat
         if r.status_code == 200:
             tmp.write_bytes(r.content)
             try:
-                pd.read_parquet(tmp, columns=["datetime"])
+                columns = {name.lower() for name in pq.read_schema(tmp).names}
+                if "datetime" not in columns:
+                    raise ValueError("missing datetime column")
             except Exception as e:
                 last_err = f"bad parquet: {e}"
                 tmp.unlink(missing_ok=True)
@@ -101,7 +121,7 @@ def download_file(session: requests.Session, ticker: str, api_key: str, tmp: Pat
                 continue
             return True, f"{len(r.content) / 1e6:.1f} MB"
         if r.status_code in (401, 403):
-            return False, f"auth_error HTTP {r.status_code}: {r.text[:200]}"
+            return False, f"auth_error HTTP {r.status_code}"
         if r.status_code == 404:
             return False, "HTTP 404: no such ticker in HF"
         if r.status_code == 429:
@@ -115,89 +135,148 @@ def download_file(session: requests.Session, ticker: str, api_key: str, tmp: Pat
     return False, last_err
 
 
-def refresh_symbols_cache(session: requests.Session) -> dict:
-    """Refresh data/reference/hf_symbols.json from the public endpoint."""
+def queue_download(
+    db: duckdb.DuckDBPyConnection,
+    output: Path,
+    ticker: str,
+    downloaded: Path,
+    version: tuple[str | None, int | None],
+    floor: date,
+    through: date,
+    replace_from: date,
+) -> None:
+    columns = {name.lower(): name for name in pq.read_schema(downloaded).names}
+    required = OHLCV | {"datetime"}
+    missing = required - columns.keys()
+    if missing:
+        raise ValueError(f"{ticker}: missing columns {', '.join(sorted(missing))}")
+    fields = sorted(required | ({"source"} & columns.keys()))
+    frame = pd.read_parquet(downloaded, columns=[columns[name] for name in fields])
+    frame.columns = fields
+    frame["datetime"] = incremental.market_datetimes(frame["datetime"])
+    dates = frame["datetime"]
+    if dates.isna().any():
+        raise ValueError(f"{ticker}: null timestamps in downloaded file")
+    available_last = dates.max().date() if not dates.empty else None
+    in_window = dates.ge(pd.Timestamp(floor)) & dates.lt(pd.Timestamp(through + timedelta(days=1)))
+    last = dates[in_window].max()
+    recent = frame.loc[in_window & dates.ge(pd.Timestamp(replace_from))]
+    recent = recent.drop_duplicates("datetime", keep="last")
+    for field in sorted(OHLCV):
+        recent[field] = pd.to_numeric(recent[field], errors="raise")
+        if recent[field].isna().any():
+            raise ValueError(f"{ticker}: null {field} values in downloaded file")
+    # Cast with safe Arrow-compatible pandas types before recording the checkpoint.
     try:
-        remote = fetch_symbols(session)
-        HF_SYMBOLS_PATH.write_text(json.dumps(
-            {"count": len(remote),
-             "symbols": [{"ticker": t, "size_bytes": v["size_bytes"],
-                          "last_modified": v["last_modified"]} for t, v in sorted(remote.items())]},
-            indent=2))
-        log.info("symbols list refreshed: %d tickers", len(remote))
-        return remote
-    except Exception as e:
-        log.warning("could not refresh /v1/symbols (%s); using stored copy", e)
-        return {s["ticker"]: s for s in json.loads(HF_SYMBOLS_PATH.read_text())["symbols"]}
+        recent["volume"] = recent["volume"].astype("Int64")
+    except TypeError as exc:
+        raise ValueError(f"{ticker}: volume must contain whole numbers") from exc
+
+    # Publish the file before recording its checkpoint. The updater holds DuckDB's
+    # writer lock and replays all existing checkpoints before staging new inputs.
+    with TemporaryDirectory(prefix=".download-", dir=output / "incoming") as temporary:
+        staged = Path(temporary) / "bars.parquet"
+        recent.to_parquet(staged, index=False, compression="zstd")
+        staged.replace(pending_path(output, ticker))
+    db.execute("INSERT INTO pending_downloads VALUES (?, ?, ?, ?, ?, ?, ?, ?)", [
+        ticker, *version, floor, through, last.date() if pd.notna(last) else None,
+        available_last, replace_from,
+    ])
 
 
-def cmd_update(full: bool = False, tickers: str = "", limit: int = 0,
-               api_key: str | None = None, bundle: bool = False) -> int:
-    """Incremental price update (default). --full ignores state.json."""
+def cmd_update(
+    full: bool = False,
+    tickers: str = "",
+    limit: int = 0,
+    api_key: str | None = None,
+    bundle: bool = False,
+    through: date | None = None,
+    output: Path = LIVE_DIR,
+    memory_limit: str = "4GB",
+) -> int:
+    """Download only changed symbols, then apply queued bars and exports."""
     if bundle:
-        download_bundle()  # raises BundleNotAvailableError, always for now
-    key = resolve_api_key(api_key)  # raises MissingApiKeyError -> exit 2 in CLI
+        download_bundle()
+    key = resolve_api_key(api_key)
+    through = through or datetime.now(ZoneInfo(MARKET_TIMEZONE)).date()
+    if through < START.date():
+        raise ValueError(f"--through must be on or after {START.date()}")
 
-    DATA_DIR.mkdir(parents=True, exist_ok=True)
-    union = pd.read_csv(UNION_PATH)
-    state = incremental.load_state(STATE_PATH)
-    if full:
-        log.info("FULL mode: state ignored, every file re-downloaded and rewritten")
-
-    session = requests.Session()
-    remote = refresh_symbols_cache(session)
-
-    floors = incremental.floors_from_union(union)
-    wanted = sorted(floors)
-    if tickers:
-        want = [t.strip() for t in tickers.split(",") if t.strip()]
-        wanted = [t for t in wanted if t in want]
-    if limit:
-        wanted = wanted[:limit]
-    log.info("tickers to consider: %d unique HF files (mode: %s)", len(wanted), "full" if full else "incremental")
-
-    results, failed = {}, []
-    for i, t in enumerate(wanted, 1):
-        out = DATA_DIR / f"{t}.parquet"
-        tmp = DATA_DIR / f"{t}.parquet.tmp"
-        lmax, lrows = incremental.local_max(out)
-        st = state["tickers"].get(t, {})
-        rem = remote.get(t, {})
-        if not full and incremental.should_skip(lmax, st, rem):
-            results[t] = {"status": "skipped_unchanged", "detail": f"{lrows} rows, max {lmax}"}
-            log.info("[%d/%d] %s: skipped_unchanged - %s", i, len(wanted), t, results[t]["detail"])
-            continue
-        ok, detail = download_file(session, t, key, tmp)
-        if not ok:
-            results[t] = {"status": "failed" if not detail.startswith("auth_error") else "auth_error",
-                          "detail": detail}
-            if detail.startswith("auth_error"):
-                log.error("Authentication failed, stopping. %s", detail)
-                break
-            failed.append({"ticker": t, "detail": detail})
-            log.info("[%d/%d] %s: failed - %s", i, len(wanted), t, detail)
-            continue
-        floor = incremental.window_floor(floors[t])
-        total, n_new, dmin, dmax = incremental.merge_append(out, tmp, floor, None if full else lmax)
-        state["tickers"][t] = {
-            "last_bar": dmax.isoformat() if pd.notna(dmax) else None,
-            "rows": int(total),
-            "remote_last_modified": rem.get("last_modified"),
-            "remote_size_bytes": rem.get("size_bytes"),
-            "status": "ok",
+    with open_live(output, memory_limit) as db, requests.Session() as session:
+        union = setup_live(db, REF_DIR)
+        sync_live(db, output)
+        floors = incremental.floors_from_union(union)
+        selected = {t.strip().upper() for t in tickers.split(",") if t.strip()}
+        unknown = selected - floors.keys()
+        if unknown:
+            raise ValueError(f"Unknown HF ticker(s): {', '.join(sorted(unknown))}")
+        wanted = sorted(selected or floors.keys())
+        if limit:
+            wanted = wanted[:limit]
+        previous = {
+            ticker: DownloadCheckpoint(*state)
+            for ticker, *state in db.execute("SELECT * FROM hf_downloads").fetchall()
         }
-        results[t] = {"status": "ok", "detail": f"{total} rows (+{n_new} new), {dmin}..{dmax}"}
-        log.info("[%d/%d] %s: ok - %s", i, len(wanted), t, results[t]["detail"])
-        time.sleep(SLEEP_BETWEEN)
+        later = [t for t in wanted if t in previous and previous[t].through_date > through]
+        if later:
+            raise ValueError(f"--through precedes the prior update for {later[0]}; use a fresh --output-dir for an earlier window.")
+        remote = fetch_symbols(session)
+        failed = 0
+        auth_failed = False
+        for index, ticker in enumerate(wanted, 1):
+            if not re.fullmatch(r"[A-Z0-9][A-Z0-9.\-]*", ticker):
+                raise ValueError(f"Invalid HF ticker: {ticker!r}")
+            floor = incremental.window_floor(floors[ticker]).date()
+            if floor > through:
+                continue
+            entry = remote.get(ticker, {})
+            version = (entry.get("last_modified"), entry.get("size_bytes"))
+            replace_from = replace_start(previous.get(ticker), version, floor, through, full)
+            if replace_from is None:
+                log.info("[%d/%d] %s: remote file unchanged", index, len(wanted), ticker)
+                continue
 
-    (LOGS_DIR / "failed.json").write_text(json.dumps(failed, indent=2))
-    state["union_sha256"] = union_sha256(union)
-    incremental.save_state(state, STATE_PATH)
-    ok_n = sum(1 for v in results.values() if v["status"] in ("ok", "skipped_unchanged"))
-    log.info("done: %d ok/skipped, %d failed, %d attempted", ok_n, len(failed), len(results))
-    from .validate import refresh_summary  # local import: validate imports download? no, avoid cycles
-    refresh_summary()
-    return 0
+            with TemporaryDirectory(prefix=".fetch-", dir=output / "incoming") as temporary:
+                downloaded = Path(temporary) / "bars.parquet"
+                ok, detail = download_file(session, ticker, key, downloaded)
+                if ok:
+                    queue_download(db, output, ticker, downloaded, version, floor, through, replace_from)
+                    log.info("[%d/%d] %s: queued from %s", index, len(wanted), ticker, replace_from)
+                else:
+                    failed += 1
+                    auth_failed = detail.startswith("auth_error")
+                    log.error("[%d/%d] %s: %s", index, len(wanted), ticker, detail)
+            if auth_failed:
+                break
+            time.sleep(SLEEP_BETWEEN)
+        sync_live(db, output)
+    return 2 if auth_failed else int(bool(failed))
+
+
+def replace_start(
+    prior: DownloadCheckpoint | None,
+    version: tuple[str | None, int | None],
+    floor: date,
+    through: date,
+    full: bool,
+) -> date | None:
+    if prior is None:
+        return floor
+    if full or prior.first_date != floor:
+        return min(floor, prior.first_date)
+    unchanged = (
+        None not in version and version == (prior.remote_last_modified, prior.remote_size_bytes)
+    )
+    already_covered = (
+        through <= prior.through_date
+        or prior.available_last_date is None
+        or prior.available_last_date <= prior.through_date
+    )
+    if unchanged and already_covered:
+        return None
+    # Revisit a short overlap for clean-file corrections and removals. When a
+    # symbol had no bars, its earliest eligible date still needs a backfill.
+    return max(floor, (prior.last_bar_date or floor) - timedelta(days=RECHECK_DAYS - 1))
 
 
 def cmd_update_constituents(with_prices: bool = False, dry_run: bool = False,

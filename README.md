@@ -33,33 +33,48 @@ export HF_API_KEY='hfd_...'
 uv run minutebars update
 ```
 
-数据存在 `data/<TICKER>.parquet`（每个文件一个代码，Parquet 格式，`.gitignore`
-已排除，不进仓库）。`state.json` 记录每只代码上次跑到的最后日期和远端文件
-版本，下次运行时远端没变的文件直接跳过（零下载），变了的文件重下后只在本地
-追加新 Bar。注意：HF API 没有服务端日期过滤（官方文档原话：下载整只代码的
-全历史后本地切片），所以“增量”是指跳过未变文件 + 本地只追加新 Bar，不是指
-服务端只发新 Bar。
+### 新数据的默认存储
+
+`update` 可在空目录从头回填，默认拉到纽约当地当天。要固定研究窗，
+可以用 `--through 2026-11-28`，或用 `--tickers AAPL,MSFT` 先试跑。
+
+| 路径 | 用途 |
+|---|---|
+| `data/live/minutebars.duckdb` | 查询所用的 DuckDB 实体表、身份参考表及下载与导出进度 |
+| `data/live/bars_1m/year=YYYY/month=MM/day=DD/bars.parquet` | 每个有行情的交易日一个 ZSTD 文件 |
+| `data/live/incoming/` | 待入库的临时行情，有断点时可离线接着写 |
+
+HF 的 `/v1/symbols` 提供每个文件的更新时间和大小。文件版本相同时可以跳过下载。
+HF 行情接口对发生变化的代码返回整份历史，不能按日期请求。首次保存窗口内的行情，
+此后只在本地处理新数据和上次最后一条行情起往前 7 个自然日的重叠区间。
+窗口内更早的修订可用 `--full` 重对齐。DuckDB 按 `(hf_ticker, datetime)`
+更新新增、修订和删除的分钟线，Parquet 只改动受影响的交易日。
+
+下载、写库和导出都可重试。DuckDB 先提交每批入库及待导出的日期，再逐日原子替换
+Parquet 文件。如果中断，数据库可能暂时领先于 Parquet，`sync-storage` 可从进度
+继续写。正常 `update` 也会清理未完成的任务。日期范围按纽约时间处理，
+成分区间和 CIK 取决于仓库参考数据的日期覆盖，超出覆盖的行情仍保存在 `bars_1m`。
 
 ## 命令
 
 ```bash
-uv run minutebars update [--full] [--tickers AAPL,MSFT] [--limit N] [--api-key KEY]
-#   增量更新价格。--full 忽略 state.json 全量重下；--tickers 只跑指定代码。
+uv run minutebars update [--full] [--tickers AAPL,MSFT] [--limit N] [--through YYYY-MM-DD]
+# 首次全量，后续增量。可用 --output-dir 将行情写到其他目录。
+
+uv run minutebars sync-storage [--output-dir PATH]
+# 离线处理已下载的队列和待导出的每日 Parquet。
+
+uv run minutebars validate [--output-dir PATH]
+# 离线核对本地覆盖范围及待写入进度，输出 data/summary.csv。
 
 uv run minutebars update-constituents [--with-prices] [--dry-run]
-#   成分名单更新入口。重新从 fja05680/sp500 拉最新名单快照，重算并集，
-#   对比上次快照输出新增/剔除清单，更新 data/reference/ 里的快照和
-#   membership_union.csv。--dry-run 只读本地快照、不写盘、不联网。
-#   --with-prices 会随后跑一次增量价格更新；新加入的公司只补加入日
-#   之后的数据，不是从 2022-03-07 全补。
-#   也可以用：python -m minutebars update-constituents
-
-uv run minutebars validate
-#   不联网、不需要 Key。按本地 Parquet 文件重写 data/summary.csv，
-#   报告每只代码的实际行数和日期范围。
+# 根据新快照重算成分并集。--dry-run 使用本地快照，--with-prices 随后更新价格。
 ```
 
-## 从本地分钟线构建 Parquet 和 DuckDB
+两种存储用相同的行情 schema。直接查每日 Parquet 时使用
+`read_parquet('data/live/bars_1m/year=*/month=*/day=*/*.parquet', hive_partitioning = true)`。
+
+## 从已有本地分钟线构建独立快照
 
 ```bash
 uv sync --locked
@@ -110,7 +125,8 @@ ORDER BY datetime;
 直接查 Parquet 时使用
 `read_parquet('<本次输出的 Parquet 路径>/year=*/month=*/*.parquet', hive_partitioning = true)`，
 并按 `year` 和 `month` 筛选需要的分区。可执行 DDL 在
-[`src/minutebars/schema.sql`](src/minutebars/schema.sql)。
+[`src/minutebars/schema.sql`](src/minutebars/schema.sql)，
+下载与导出进度表见 [`src/minutebars/live_schema.sql`](src/minutebars/live_schema.sql)。
 
 ## 历史名单保存在仓库里
 
@@ -168,30 +184,28 @@ MinuteBars/
     config.py      # 窗口、路径、API 端点、Key 解析（HF_API_KEY / HF_DATA_API_KEY）
     constituents.py # 时点名单 -> 并集、重拉快照、diff
     download.py    # HF API 下载、重试、限速、--bundle TODO
-    incremental.py # state.json、跳过未变文件、本地只追加新 Bar
+    incremental.py # 时间转换、下载日期下界及旧格式工具
     validate.py    # 本地 Parquet 覆盖校验、重写 data/summary.csv
-    storage.py     # 离线批量入库和按月导出
+    live_storage.py # DuckDB 增量写入和按日导出
+    storage.py     # 离线全量快照和按月导出
     storage_reference.py # 公司身份与历史成分区间
     schema.sql     # DuckDB DDL
   data/reference/         # 提交进仓库的历史名单快照（见上）
-  data/                   # 运行时生成：<TICKER>.parquet、summary.csv（不进仓库）
-  tests/test_cli.py       # 不联网、不依赖 Key
+  data/live/              # 增量 DuckDB、每日 Parquet、待入库暂存
+  data/storage/           # 独立的离线快照
+  tests/                  # 不联网、不依赖 Key
 ```
 
-## 验证（2026-12-01，uv 0.13.10，Python 3.12.3）
+## 验证
 
 ```bash
-uv lock                 # Resolved 18 packages
-uv sync                 # 通过
-uv run minutebars --help
-uv run pytest -q        # 9 passed
+uv sync --locked
+uv run --locked pytest -q
 uv run minutebars update-constituents --dry-run
-#   union: 604 -> 604 tickers, new/dropped/joined/left 均为 0（本地快照已是最新）
-uv run minutebars update
-#   没有 HF_API_KEY 时 exit 2，报错 blocked_no_api_key（预期行为）
-uv run minutebars validate
-#   覆盖 0/604，total rows 0（价格数据尚未下载，Key 阻塞中）
 ```
+
+测试使用模拟下载文件，覆盖从空目录回填、版本没变时跳过下载、重叠窗口内修订、
+全量补修，以及写库和导出中断后续跑。真实行情接口联调需要 HF API Key。
 
 ## 引用
 

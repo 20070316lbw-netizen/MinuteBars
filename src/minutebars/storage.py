@@ -79,6 +79,8 @@ def stage_inputs(
     db: duckdb.DuckDBPyConnection,
     groups: dict[tuple[bool, bool], list[str]],
     staging: Path,
+    start: pd.Timestamp = START,
+    end: pd.Timestamp = END,
 ) -> None:
     """Scan all source files once, even if their row groups span several years."""
     scans = []
@@ -94,28 +96,36 @@ def stage_inputs(
             JOIN file_map USING (filename)
             WHERE raw.datetime >= ?::{timestamp_type} AND raw.datetime < ?::{timestamp_type}
         """)
-        params.extend([paths, START.to_pydatetime(), (END + DAY).to_pydatetime()])
+        params.extend([paths, start.to_pydatetime(), (end + DAY).to_pydatetime()])
     raw_scans = " UNION ALL ".join(scans)
     db.sql(f"""
         SELECT *, strftime(datetime, '%Y-%m') AS period FROM ({raw_scans})
     """, params=params).write_parquet(str(staging), compression="zstd", partition_by=["period"])
 
 
+ENRICHED_BARS = """
+    SELECT b.datetime, coalesce(i.ticker, b.hf_ticker) AS ticker, b.hf_ticker, i.cik, i.spell_id,
+           b.open::DOUBLE AS open, b.high::DOUBLE AS high, b.low::DOUBLE AS low,
+           b.close::DOUBLE AS close, b.volume::BIGINT AS volume, b.source
+    FROM input_bars b
+    LEFT JOIN bar_identity i ON b.hf_ticker = i.hf_ticker AND b.datetime::DATE = i.bar_date
+"""
+
+MONTH_BARS = f"""
+    WITH input_bars AS (
+        SELECT * FROM read_parquet(?, hive_partitioning = false)
+        QUALIFY row_number() OVER (
+            PARTITION BY hf_ticker, datetime ORDER BY file_row_number DESC
+        ) = 1
+    )
+    {ENRICHED_BARS}
+"""
+
+
 def load_month(db: duckdb.DuckDBPyConnection, paths: list[str]) -> int:
-    return db.execute("""
-        INSERT INTO bars_1m
-        WITH unique_bars AS (
-            SELECT * FROM read_parquet(?, hive_partitioning = false)
-            QUALIFY row_number() OVER (
-                PARTITION BY hf_ticker, datetime ORDER BY file_row_number DESC
-            ) = 1
-        )
-        SELECT b.datetime, coalesce(i.ticker, b.hf_ticker), b.hf_ticker, i.cik, i.spell_id,
-               b.open, b.high, b.low, b.close, b.volume, b.source
-        FROM unique_bars b
-        LEFT JOIN bar_identity i ON b.hf_ticker = i.hf_ticker AND b.datetime::DATE = i.bar_date
-        ORDER BY b.datetime, b.hf_ticker
-    """, [paths]).fetchone()[0]
+    return db.execute(
+        f"INSERT INTO bars_1m {MONTH_BARS} ORDER BY datetime, hf_ticker", [paths],
+    ).fetchone()[0]
 
 
 def build_snapshot(

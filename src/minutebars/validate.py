@@ -1,47 +1,67 @@
-"""Validate local Parquet files against the membership union.
-
-Rewrites data/summary.csv from membership_union.csv + actual local files:
-one row per union ticker with download_status, rows, and the actual date
-range of its local file. Tickercounts are never invented -- a ticker with
-no local file is reported as not_downloaded / blocked_no_api_key.
-"""
+"""Report coverage of local minute bars against the membership union."""
 
 from __future__ import annotations
 
 import logging
+from pathlib import Path
 
+import duckdb
 import pandas as pd
 
 from . import incremental
 from .config import DATA_DIR, SUMMARY_PATH, UNION_PATH
+from .live_storage import DATABASE, LIVE_DIR
 
 log = logging.getLogger("minutebars")
 
 
-def refresh_summary(union_path=UNION_PATH, data_dir=DATA_DIR, summary_path=SUMMARY_PATH) -> pd.DataFrame:
-    """Rewrite summary.csv from the union + actual local files. Returns the frame."""
+def live_coverage(database: Path) -> dict:
+    with duckdb.connect(str(database), read_only=True) as db:
+        coverage = db.sql("""
+            SELECT hf_ticker, count(*), min(datetime)::DATE, max(datetime)::DATE
+            FROM bars_1m GROUP BY hf_ticker
+        """).fetchall()
+        downloads = db.sql("SELECT count(*) FROM pending_downloads").fetchone()[0]
+        exports = db.sql("SELECT count(*) FROM pending_exports").fetchone()[0]
+    log.info("live store: %d bars, %d pending downloads, %d pending Parquet exports",
+             sum(row[1] for row in coverage), downloads, exports)
+    return {ticker: (count, start, end) for ticker, count, start, end in coverage}
+
+
+def legacy_coverage(data_dir: Path, tickers: set[str]) -> dict:
+    coverage = {}
+    for ticker in tickers:
+        path = data_dir / f"{ticker}.parquet"
+        if path.exists() and incremental.valid_parquet(path):
+            dates = incremental.market_datetimes(pd.read_parquet(path, columns=["datetime"])["datetime"])
+            coverage[ticker] = (
+                len(dates), dates.min().date() if len(dates) else None,
+                dates.max().date() if len(dates) else None,
+            )
+    return coverage
+
+
+def refresh_summary(
+    union_path=UNION_PATH, data_dir=DATA_DIR, summary_path=SUMMARY_PATH, database: Path | None = None,
+) -> pd.DataFrame:
+    """Report observed row counts and ranges from the selected local store."""
     union = pd.read_csv(union_path)
+    coverage = (
+        live_coverage(database) if database is not None
+        else legacy_coverage(data_dir, set(union["hf_ticker"].dropna()))
+    )
     rows = []
-    for _, r in union.iterrows():
-        ht = r["hf_ticker"] if isinstance(r["hf_ticker"], str) and r["hf_ticker"] else ""
-        stat = {"download_status": "not_downloaded", "rows": "", "missing_days": "",
-                "start_date": r["first_seen"], "end_date": r["last_seen"]}
-        if ht:
-            p = data_dir / f"{ht}.parquet"
-            if p.exists() and incremental.valid_parquet(p):
-                df = pd.read_parquet(p, columns=["datetime"])
-                dts = pd.to_datetime(df["datetime"])
-                stat.update({
-                    "download_status": f"ok ({ht})",
-                    "rows": len(df),
-                    "start_date": dts.min().date().isoformat() if len(df) else "",
-                    "end_date": dts.max().date().isoformat() if len(df) else "",
-                })
-            else:
-                stat["download_status"] = "blocked_no_api_key"
+    for row in union.to_dict("records"):
+        ticker = row["hf_ticker"]
+        row["missing_days"] = ""
+        if ticker in coverage:
+            count, start, end = coverage[ticker]
+            row.update(download_status=f"ok ({ticker})", rows=count,
+                       start_date=start or "", end_date=end or "")
         else:
-            stat["download_status"] = "blocked_no_api_key"
-        rows.append({**r.to_dict(), **stat})
+            status = "not_downloaded" if pd.notna(ticker) else "missing_in_hf"
+            row.update(download_status=status, rows="", start_date="", end_date="")
+        rows.append(row)
     out = pd.DataFrame(rows)
     summary_path.parent.mkdir(parents=True, exist_ok=True)
     out.to_csv(summary_path, index=False)
@@ -49,14 +69,9 @@ def refresh_summary(union_path=UNION_PATH, data_dir=DATA_DIR, summary_path=SUMMA
     return out
 
 
-def cmd_validate() -> int:
-    """Report coverage of local files vs the union (no network, no key)."""
-    out = refresh_summary()
-    by_status = out["download_status"].value_counts().to_dict()
-    log.info("coverage: %s", by_status)
-    ok = out[pd.to_numeric(out["rows"], errors="coerce").notna()]
-    total_rows = int(pd.to_numeric(out["rows"], errors="coerce").fillna(0).sum())
-    log.info("tickers with data: %d / %d, total rows: %d", len(ok), len(out), total_rows)
-    missing = out.loc[out["status"] == "missing_in_hf", "ticker"].tolist()
-    log.info("tickers missing from HF universe (%d): %s", len(missing), missing)
+def cmd_validate(output: Path = LIVE_DIR) -> int:
+    database = output / DATABASE
+    out = refresh_summary(database=database if database.is_file() else None)
+    log.info("coverage: %d / %d membership labels have local data",
+             pd.to_numeric(out["rows"], errors="coerce").notna().sum(), len(out))
     return 0
