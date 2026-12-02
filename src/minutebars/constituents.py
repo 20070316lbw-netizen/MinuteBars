@@ -1,19 +1,16 @@
-"""S&P 500 point-in-time constituents: build the membership union.
+"""根据历史快照构建标普 500 成分股并集。
 
-Sources (snapshots stored in data/reference/, see SOURCES.json there):
-  - fja05680/sp500: event-dated snapshots, 1996-01-02..2026-08-18 (MIT)
-  - chinobing/historical_sp500_constituents: daily snapshots,
-    1996-01-02..2026-12-01 (supplement for Sep-Nov 2026 changes, which the
-    fja05680 file does not cover yet)
+来源快照保存在 data/reference/，来源记录见该目录下的 SOURCES.json。
+- fja05680/sp500 按事件日期提供快照，覆盖 1996-01-02 至 2026-08-18（MIT）。
+- chinobing/historical_sp500_constituents 提供每日快照，覆盖 1996-01-02 至 2026-12-01，
+  用于补齐 2026 年 9 月至 11 月的变化。
 
-Cross-checked against the HF Data Library public /v1/symbols list
-(data/reference/hf_symbols.json, fetched 2026-12-01; file last_modified
-2026-11-28).
+使用 HF Data Library 的公开接口 /v1/symbols 核对代码。
+data/reference/hf_symbols.json 采集于 2026-12-01，文件版本日期为 2026-11-28。
 
-The union is every ticker that was in the index at any point in the window
-2022-03-07 .. 2026-11-28 (604 tickers as built 2026-12-01). Using the union
-instead of today's list avoids survivorship bias: tickers that left the
-index mid-window are still downloaded, for their in-index period only.
+并集包含在 2022-03-07 至 2026-11-28 期间曾经入选的股票，
+2026-12-01 构建时共计 604 个代码。保留研究窗口内退出指数的代码，
+可以减轻只使用最新成分名单带来的幸存者偏差。
 """
 
 from __future__ import annotations
@@ -31,15 +28,15 @@ import pandas as pd
 
 from .config import END, HF_SYMBOLS_PATH, REF_DIR, SOURCES_PATH, START
 
-# Ticker renames where HF holds the pre-rename file. Verified:
-#   META was FB until 2022-06-09 (Meta IR release); SQ -> XYZ on 2025-01-21
-#   (Block release); FI -> FISV on 2025-11-11 (Fiserv Nasdaq relisting);
-#   PKI -> RVTY (PerkinElmer -> Revvity; annotated in the chinobing file).
-# Caveat: an old-ticker file may end at the rename date - the download step
-# records each file's actual date range in summary.csv, verify there.
+# HF 仍使用更名前代码存储的证券。
+# Meta 投资者公告显示 FB 于 2022-06-09 更名为 META。Block 于 2025-01-21 将 SQ 改为 XYZ。
+# Fiserv 于 2025-11-11 在纳斯达克重新上市，代码从 FI 改为 FISV。
+# chinobing 快照注明 PKI 更名为 RVTY。
+# 旧代码文件的行情可能止于更名日。
+# 可在 summary.csv 查询文件实际覆盖的日期。
 ALIASES = {"META": "FB", "XYZ": "SQ", "FI": "FISV", "RVTY": "PKI"}
 
-#: Reference snapshots that `update-constituents` re-fetches, with provenance.
+#: update-constituents 要重新获取的参考快照及其来源。
 REF_SOURCES = {
     "sp500_historical_components.csv": (
         "https://raw.githubusercontent.com/fja05680/sp500/master/"
@@ -65,10 +62,10 @@ REF_SOURCES = {
 
 
 def norm(t: str) -> str:
-    """Normalize a PIT ticker to HF format: strip '(...)' notes, '.' -> '-'."""
+    """将历史证券代码转换为 HF 格式，移除括号备注并把点替换为连字符。"""
     t = t.strip()
-    t = re.sub(r"\s*\(.*?\)\s*", "", t)  # 'RVTY (Previously PKI)' -> 'RVTY'
-    return t.replace(".", "-")  # BF.B -> BF-B (HF uses hyphens, no dots)
+    t = re.sub(r"\s*\(.*?\)\s*", "", t)  # 例如去掉 RVTY (Previously PKI) 的括号备注。
+    return t.replace(".", "-")  # 例如将 BF.B 转换为 HF 使用的 BF-B。
 
 
 def build_union(
@@ -76,7 +73,7 @@ def build_union(
     start: pd.Timestamp = START,
     end: pd.Timestamp = END,
 ) -> tuple[pd.DataFrame, dict]:
-    """Return (membership DataFrame, info dict) for the window [start, end]."""
+    """返回闭区间 [start, end] 内的成分并集和统计信息。"""
     fja = pd.read_csv(ref_dir / "sp500_historical_components.csv", parse_dates=["date"]).sort_values("date")
     chi = pd.read_csv(ref_dir / "sp500_historical_components_chinobing.csv", parse_dates=["date"]).sort_values("date")
 
@@ -164,7 +161,7 @@ def union_sha256(df: pd.DataFrame) -> str:
 
 
 def write_union(df: pd.DataFrame, union_path: Path) -> None:
-    """Write membership_union.csv (the committed union file)."""
+    """将成分并集写入 membership_union.csv。"""
     df.to_csv(union_path, index=False)
 
 
@@ -173,7 +170,7 @@ def sha256_file(p: Path) -> str:
 
 
 def github_commit(repo: str) -> dict:
-    """Latest commit of a public repo (no key). Returns {} on failure."""
+    """读取公开仓库的最新提交，无需密钥。失败时返回空字典。"""
     try:
         req = urllib.request.Request(
             f"https://api.github.com/repos/{repo}/commits?per_page=1",
@@ -202,9 +199,9 @@ def download_url(url: str, dest: Path, retries: int = 3) -> None:
 
 
 def refetch_snapshots(ref_dir: Path = REF_DIR) -> dict:
-    """Archive current snapshots, re-fetch all REF_SOURCES, refresh SOURCES.json.
+    """归档当前快照，重新下载 REF_SOURCES 并刷新 SOURCES.json。
 
-    Returns the updated sources metadata dict. Network required; no API key.
+    返回更新后的来源元数据。需要联网，无需 API Key。
     """
     stamp = datetime.now().strftime("%Y%m%d_%H%M%S")
     ref_dir.mkdir(parents=True, exist_ok=True)
@@ -238,7 +235,7 @@ def refetch_snapshots(ref_dir: Path = REF_DIR) -> dict:
 
 
 def diff_unions(old: pd.DataFrame | None, new: pd.DataFrame) -> dict:
-    """Diff a rebuilt union against the previous one (tickers in/out of index)."""
+    """比较新旧成分并集与期末名单，列出新增及退出的代码。"""
     old_tickers = set(old["ticker"]) if old is not None else set()
     old_end = set(old.loc[old["in_index_at_end_2026_11_28"], "ticker"]) if old is not None else set()
     new_tickers = set(new["ticker"])

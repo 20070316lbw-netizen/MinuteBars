@@ -1,4 +1,4 @@
-"""Exercise the offline CLI against the committed reference snapshots."""
+"""使用仓库中的参考数据快照测试离线构建命令。"""
 
 import json
 from datetime import datetime

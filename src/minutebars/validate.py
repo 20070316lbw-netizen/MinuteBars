@@ -1,4 +1,4 @@
-"""Report coverage of local minute bars against the membership union."""
+"""对照成分并集，报告本地分钟线的覆盖范围。"""
 
 from __future__ import annotations
 
@@ -44,7 +44,7 @@ def legacy_coverage(data_dir: Path, tickers: set[str]) -> dict:
 def refresh_summary(
     union_path=UNION_PATH, data_dir=DATA_DIR, summary_path=SUMMARY_PATH, database: Path | None = None,
 ) -> pd.DataFrame:
-    """Report observed row counts and ranges from the selected local store."""
+    """报告所选本地存储的实际行情行数与日期范围。"""
     union = pd.read_csv(union_path)
     coverage = (
         live_coverage(database) if database is not None

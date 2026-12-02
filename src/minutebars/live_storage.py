@@ -1,4 +1,4 @@
-"""Transactional DuckDB ingestion and replayable daily Parquet exports."""
+"""事务化写入 DuckDB，并支持每日 Parquet 导出续跑。"""
 
 from __future__ import annotations
 
@@ -84,7 +84,7 @@ def setup_live(db: duckdb.DuckDBPyConnection, ref_dir: Path = REF_DIR) -> pd.Dat
 
 
 def refresh_identities(db: duckdb.DuckDBPyConnection) -> None:
-    """Apply changes to proven identities and enqueue the affected exports."""
+    """更新已确认的证券身份，并将受影响的交易日加入导出队列。"""
     db.execute("""
         CREATE TEMP TABLE identity_changes AS
         SELECT hf_ticker, bar_date, fresh.ticker, fresh.cik, fresh.spell_id
@@ -174,7 +174,7 @@ def merge_month(db: duckdb.DuckDBPyConnection, start: datetime, stop: datetime) 
                 open = c.open, high = c.high, low = c.low, close = c.close,
                 volume = c.volume, source = c.source;
         """, [start, stop])
-    # Append new rows in time order for DuckDB's date-range scan locality.
+    # 按时间顺序追加新记录，减少日期范围查询需要扫描的数据。
     db.execute("""
         INSERT INTO bars_1m
         SELECT datetime, ticker, hf_ticker, cik, spell_id,

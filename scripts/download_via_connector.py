@@ -1,44 +1,23 @@
 #!/usr/bin/env python3
-"""Download S&P 500 1-minute bars via the registered HF connector.
+"""用已配置的 HF 连接器下载标普 500 一分钟行情。
 
-This is a ONE-OFF driver for the 2026-12-01 bulk download. It does NOT
-replace the portable `minutebars update` command (which takes a free API
-key from --api-key / HF_API_KEY env var). It only exists because the HF
-API key is already connected in this workspace's secure credential store
-(custom.hfdatalibrary) and the portable path was blocked on a missing key.
+本脚本用于 2026-12-01 的一次性批量下载。日常下载使用 `minutebars update`。
+连接器助手位于 ~/workspace/custom-connectors/custom.hfdatalibrary/bin/hf_bars.py。
+助手通过 authd 提供的凭据代理发起请求。此脚本只调用助手，并解析退出码及标准错误中的 HTTP 状态码。
 
-Auth: the connector helper
-    ~/workspace/custom-connectors/custom.hfdatalibrary/bin/hf_bars.py
-uses the authd surrogate internally (requests, never urllib). This script
-never sees, reads, logs, or writes the raw key: it only calls the helper
-as a subprocess and parses its exit code / stderr HTTP status line.
+每个代码使用助手下载 Clean 版 Parquet。若存在已验证的 /tmp/AAPL_test.parquet，
+AAPL 会直接复用该文件（8,310,160 字节、447,074 行）。
+使用 incremental.merge_append 排除早于首次纳入日的行情，再按时间去重、排序并写入
+data/<HF_TICKER>.parquet。每处理 25 个代码及任务结束时保存 state.json。
+远端文件版本未变且本地已有 Parquet 时，续跑会跳过该代码。
 
-Per ticker:
-  - subprocess: python3 <helper> bars <TICKER> --version clean --out <tmp>
-    (AAPL is reused from /tmp/AAPL_test.parquet, already verified
-    8,310,160 bytes / 447,074 rows, instead of re-downloading it)
-  - merge with src/minutebars/incremental.merge_append: drop bars before
-    the ticker's first_seen (window_floor), dedupe on datetime, sort,
-    write to data/<HF_TICKER>.parquet
-  - update state.json (last_bar, rows, remote_last_modified,
-    remote_size_bytes) and save it every 25 tickers + at the end, so an
-    interrupted run resumes instead of restarting.
+HF 每分钟最多允许 100 次下载，因此请求间隔为 0.7 秒，每个代码最多尝试 3 次。
+HTTP 401 或 403 会立即停止并保存进度，以状态码 2 退出。
+HTTP 429 按 Retry-After 等待（默认 60 秒），HTTP 404 记录失败后跳过。
+其他错误按尝试次数乘以 5 秒延迟重试。
 
-Pacing / retries (HF limit: 100 downloads/min):
-  - sleep 0.7 s between downloads
-  - max 3 attempts per ticker
-  - HTTP 401/403 -> stop immediately, save state, exit 2
-  - HTTP 429 -> wait Retry-After (default 60 s), then retry
-  - HTTP 404 -> record failed, skip, no retry
-  - other errors -> backoff 5s * attempt, then retry
-
-Resume: a ticker is skipped with zero download when state.json says its
-remote version (last_modified + size_bytes from
-data/reference/hf_symbols.json) is unchanged and a local parquet exists.
-
-Usage (run from the MinuteBars project root, with its venv):
+在项目根目录运行，可先指定少数代码试跑：
     .venv/bin/python scripts/download_via_connector.py [--limit N] [--tickers A,MSFT] [--full]
-    # test first with a couple of tickers, then run the full 537 in background
     nohup .venv/bin/python scripts/download_via_connector.py > logs/download_via_connector_nohup.log 2>&1 &
 """
 
@@ -57,7 +36,7 @@ from pathlib import Path
 
 import pandas as pd
 
-# --- paths ------------------------------------------------------------------
+# 项目路径
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
@@ -97,7 +76,7 @@ def parse_retry_after(stderr: str, default: int = 60) -> int:
 
 
 def download_one(ticker: str, tmp: Path) -> tuple[bool, str, int | None]:
-    """Download one ticker via the connector helper. Returns (ok, detail, http_code)."""
+    """通过连接器助手下载单个代码，返回成功状态、详情和 HTTP 状态码。"""
     if ticker == "AAPL" and AAPL_REUSE.exists():
         shutil.copyfile(AAPL_REUSE, tmp)
         return True, f"reused /tmp/AAPL_test.parquet ({AAPL_REUSE.stat().st_size} bytes)", None
@@ -120,7 +99,7 @@ def download_one(ticker: str, tmp: Path) -> tuple[bool, str, int | None]:
         if proc.returncode == 0 and tmp.exists() and tmp.stat().st_size > 0:
             try:
                 pd.read_parquet(tmp, columns=["datetime"])
-            except Exception as e:  # bad parquet: retry
+            except Exception as e:  # Parquet 校验失败后重试。
                 last_err = f"bad parquet: {e}"
                 tmp.unlink(missing_ok=True)
                 log.warning("%s attempt %d: %s", ticker, attempt, last_err)

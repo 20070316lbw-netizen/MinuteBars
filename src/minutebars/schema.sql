@@ -16,7 +16,7 @@ CREATE TABLE IF NOT EXISTS companies_unmapped (
     reason VARCHAR NOT NULL
 );
 
--- The bounds are the observed dates in the reference mapping.
+-- 起止日期来自参考映射中的观测范围。
 CREATE TABLE IF NOT EXISTS ticker_map (
     ticker VARCHAR NOT NULL,
     cik BIGINT NOT NULL REFERENCES companies (cik),
@@ -39,8 +39,8 @@ CREATE TABLE IF NOT EXISTS membership_spells (
     UNIQUE (ticker, spell_no)
 );
 
--- (hf_ticker, datetime) is unique by construction. Avoid a full-size ART index
--- on the fact table. Loading in time order supports range scans via zone maps.
+-- 写入时保证 (hf_ticker, datetime) 唯一，行情表无需为此维护 ART 索引。
+-- 按时间顺序写入，便于 DuckDB 用区块统计跳过查询范围之外的数据。
 CREATE TABLE IF NOT EXISTS bars_1m (
     datetime TIMESTAMP NOT NULL,
     ticker VARCHAR NOT NULL,

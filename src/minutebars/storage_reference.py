@@ -1,4 +1,4 @@
-"""Load offline identity and point-in-time membership references."""
+"""离线加载证券身份和历史成分参考数据。"""
 
 from __future__ import annotations
 
@@ -26,7 +26,7 @@ DAY = pd.Timedelta(days=1)
 
 
 def observed_spells(path: Path) -> dict[str, list[tuple[pd.Timestamp, pd.Timestamp]]]:
-    """Convert consecutive snapshots to inclusive, window-clipped date intervals."""
+    """将连续快照转为包含起止日期的成分区间，并裁剪到研究窗口。"""
     snapshots = (
         pd.read_csv(path, parse_dates=["date"], usecols=["date", "tickers"])
         .drop_duplicates("date", keep="last")

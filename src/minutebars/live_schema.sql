@@ -8,7 +8,7 @@ CREATE TABLE IF NOT EXISTS hf_downloads (
     available_last_date DATE
 );
 
--- A queued ticker has already been downloaded and filtered locally.
+-- 队列中的代码已完成下载和本地筛选，等待写入行情表。
 CREATE TABLE IF NOT EXISTS pending_downloads (
     hf_ticker VARCHAR PRIMARY KEY,
     remote_last_modified VARCHAR,

@@ -1,4 +1,4 @@
-"""Build DuckDB and monthly Parquet snapshots from local minute bars."""
+"""从本地分钟线构建 DuckDB 和月度 Parquet 快照。"""
 
 from __future__ import annotations
 
@@ -60,7 +60,7 @@ def local_inputs(raw_dir: Path, file_map: Path | None, known_tickers: set[str]) 
 
 
 def input_groups(inputs: dict[str, Path]) -> dict[tuple[bool, bool], list[str]]:
-    """Group by timezone awareness and presence of the source column."""
+    """按时间戳是否带时区及是否含 source 列为输入文件分组。"""
     groups = defaultdict(list)
     for path in inputs.values():
         schema = pq.read_schema(path)
@@ -82,7 +82,7 @@ def stage_inputs(
     start: pd.Timestamp = START,
     end: pd.Timestamp = END,
 ) -> None:
-    """Scan all source files once, even if their row groups span several years."""
+    """一次扫描所有源文件，包括行组跨越多年的文件。"""
     scans = []
     params = []
     for (aware, has_source), paths in groups.items():

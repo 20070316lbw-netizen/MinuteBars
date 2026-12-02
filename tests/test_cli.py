@@ -1,8 +1,4 @@
-"""Tests for MinuteBars: constituents parsing + incremental state.
-
-No network, no API key. The only test that touches the real repo data is
-the --dry-run CLI test, which is read-only by design.
-"""
+"""测试成分股解析、增量进度和命令行入口。测试使用本地数据，无需联网或密钥。"""
 
 from __future__ import annotations
 
@@ -18,9 +14,9 @@ from minutebars.cli import cli
 from minutebars.constituents import build_union, norm
 
 
-# ------------------------------------------------------------------ fixtures
+# 测试数据
 def _write_ref_dir(tmp_path: Path) -> Path:
-    """Minimal reference dir: 2 tickers at start, NVDA joins 2022-06-01."""
+    """构建最小参考数据集，期初包含两只股票，NVDA 于 2022-06-01 纳入。"""
     ref = tmp_path / "ref"
     ref.mkdir()
     fja = pd.DataFrame(
@@ -47,7 +43,7 @@ def _write_ref_dir(tmp_path: Path) -> Path:
     return ref
 
 
-# ------------------------------------------------------------------ constituents
+# 成分股
 def test_norm():
     assert norm("BF.B") == "BF-B"
     assert norm("RVTY (Previously PKI)") == "RVTY"
@@ -76,14 +72,14 @@ def test_floors_from_union_new_joiner_only_backfilled_from_join_date(tmp_path):
     assert floors["AAPL"] == pd.Timestamp("2022-03-07")
 
 
-# ------------------------------------------------------------------ incremental state
+# 增量进度
 def test_should_skip_only_when_remote_unchanged():
     entry = {"remote_last_modified": "2026-11-28T00:00:00Z", "remote_size_bytes": 1000}
     remote = {"last_modified": "2026-11-28T00:00:00Z", "size_bytes": 1000}
     assert incremental.should_skip(pd.Timestamp("2026-11-28 15:59"), entry, remote) is True
     assert incremental.should_skip(pd.Timestamp("2026-11-28 15:59"), entry,
                                    {"last_modified": "2026-11-29T00:00:00Z", "size_bytes": 1001}) is False
-    assert incremental.should_skip(None, entry, remote) is False  # no local file
+    assert incremental.should_skip(None, entry, remote) is False  # 本地没有文件
 
 
 def test_merge_append_only_adds_newer_bars(tmp_path):
@@ -120,7 +116,7 @@ def test_state_roundtrip(tmp_path):
     assert incremental.load_state(state_path)["tickers"]["AAPL"]["rows"] == 100
 
 
-# ------------------------------------------------------------------ CLI (no network, no key)
+# 命令行测试，离线且无需密钥
 def test_update_without_api_key_fails_with_blocked_status(monkeypatch):
     monkeypatch.delenv("HF_API_KEY", raising=False)
     monkeypatch.delenv("HF_DATA_API_KEY", raising=False)
@@ -133,7 +129,7 @@ def test_update_constituents_dry_run_readonly():
     result = CliRunner().invoke(cli, ["update-constituents", "--dry-run"])
     assert result.exit_code == 0, result.output
     assert "dry-run" in result.output
-    assert "604" in result.output  # committed union size, 2022-03-07..2026-11-28
+    assert "604" in result.output  # 研究窗口内成分并集的代码数
     assert "new union tickers (0)" in result.output
 
 

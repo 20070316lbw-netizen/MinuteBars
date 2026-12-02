@@ -1,4 +1,4 @@
-"""The production update path uses a fake HF transport and real storage."""
+"""使用模拟 HF 下载和真实的本地存储测试增量更新。"""
 
 import shutil
 from datetime import date

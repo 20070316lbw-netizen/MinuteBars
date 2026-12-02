@@ -1,17 +1,13 @@
-"""Download 1-minute OHLCV (Clean) from the HF Data Library.
+"""从 HF Data Library 下载一分钟 OHLCV（Clean 版）。
 
-Auth: free API key via --api-key, HF_API_KEY, or HF_DATA_API_KEY env var.
-No key -> MissingApiKeyError (status blocked_no_api_key), exit code 2.
-The key is never hard-coded and never invented.
+从 --api-key、HF_API_KEY 或 HF_DATA_API_KEY 读取免费密钥。缺少密钥时，
+命令报告 blocked_no_api_key 并以状态码 2 退出。
 
-Endpoints (verified 2026-12-01):
-- GET /v1/symbols: public, no key. {ticker, last_modified, size_bytes}.
-- GET /v1/bars/{ticker}?version=clean: requires X-API-Key header.
-  Without a key it returns HTTP 401:
-  "Authentication required. Provide your API key in the X-API-Key header
-  (or log in). Get a key at https://hfdatalibrary.com/pages/account"
-- Rate limit: 100 downloads/min/account -> paced to ~1 request / 0.7 s.
-- Retries: 3 attempts per ticker (not for 401/403/404).
+以下行为于 2026-12-01 核实。
+- GET /v1/symbols 为公开接口，返回 ticker、last_modified 和 size_bytes。
+- GET /v1/bars/{ticker}?version=clean 需要 X-API-Key 请求头，缺失时返回 HTTP 401。
+- 每个账户每分钟最多下载 100 次，请求间隔约为 0.7 秒。
+- 每个代码最多尝试 3 次，HTTP 401、403、404 不重试。
 """
 
 from __future__ import annotations
@@ -63,22 +59,16 @@ class DownloadCheckpoint(NamedTuple):
 
 
 class BundleNotAvailableError(RuntimeError):
-    """Raised when the --bundle fallback is requested (see download_bundle)."""
+    """请求尚未实现的 --bundle 下载时抛出。"""
 
 
 def download_bundle() -> None:
-    """TODO (unverified, do not use as a no-key workaround).
+    """批量下载入口待验证。
 
-    The HF website's Download page advertises "Parquet & CSV bundles by
-    index & sector" and a Bundle('sp500') button, but inspecting the page
-    source (2026-12-01) shows the bundle flow fetches a signed URL from
-    /v1/download-token/{ticker}?version=&format=&timeframe= with a Bearer
-    session token -- i.e. it also requires a signed-in account. There is
-    currently NO verified static/no-key bundle download URL, so this
-    function deliberately refuses to pretend otherwise. If a no-key bundle
-    URL is ever confirmed, implement it here: fetch the S&P 500 bundle zip,
-    extract per-ticker Parquet files into DATA_DIR, and slice each to the
-    window before merging (reuse incremental.merge_append).
+    2026-12-01 查看 HF 下载页面源码时，批量流程使用已登录会话的 Bearer 令牌调用
+    /v1/download-token/{ticker}?version=&format=&timeframe= 获取签名链接。
+    目前尚未确认无需登录的静态下载地址。若确认地址，可在此下载标普 500 压缩包，
+    将各代码的 Parquet 解压到 DATA_DIR，再按研究窗口裁剪并合并。
     """
     raise BundleNotAvailableError(
         "Bundle download is not a verified no-key fallback: the HF Download "
@@ -90,14 +80,14 @@ def download_bundle() -> None:
 
 
 def fetch_symbols(session: requests.Session) -> dict:
-    """Public endpoint, no key. Returns {ticker: {last_modified, size_bytes}}."""
+    """从公开接口读取各代码的文件更新时间及大小，无需密钥。"""
     r = session.get(API_SYMBOLS, timeout=60)
     r.raise_for_status()
     return {s["ticker"]: s for s in r.json()["symbols"]}
 
 
 def download_file(session: requests.Session, ticker: str, api_key: str, tmp: Path):
-    """Download one whole-ticker parquet to tmp. Returns (ok, detail)."""
+    """下载单个代码的完整 Parquet 到临时路径，返回成功状态及详情。"""
     headers = {"X-API-Key": api_key}
     last_err = ""
     for attempt in range(1, MAX_RETRIES + 1):
@@ -166,14 +156,14 @@ def queue_download(
         recent[field] = pd.to_numeric(recent[field], errors="raise")
         if recent[field].isna().any():
             raise ValueError(f"{ticker}: null {field} values in downloaded file")
-    # Cast with safe Arrow-compatible pandas types before recording the checkpoint.
+    # 用 Arrow 可表示的类型转换数据，再记录下载进度。
     try:
         recent["volume"] = recent["volume"].astype("Int64")
     except TypeError as exc:
         raise ValueError(f"{ticker}: volume must contain whole numbers") from exc
 
-    # Publish the file before recording its checkpoint. The updater holds DuckDB's
-    # writer lock and replays all existing checkpoints before staging new inputs.
+    # 先落盘，再记录下载进度。写入期间持有 DuckDB 写锁，
+    # 并在暂存新文件前处理现有队列。
     with TemporaryDirectory(prefix=".download-", dir=output / "incoming") as temporary:
         staged = Path(temporary) / "bars.parquet"
         recent.to_parquet(staged, index=False, compression="zstd")
@@ -194,7 +184,7 @@ def cmd_update(
     output: Path = LIVE_DIR,
     memory_limit: str = "4GB",
 ) -> int:
-    """Download only changed symbols, then apply queued bars and exports."""
+    """下载有变化的代码，并处理待入库行情与待导出文件。"""
     if bundle:
         download_bundle()
     key = resolve_api_key(api_key)
@@ -274,18 +264,16 @@ def replace_start(
     )
     if unchanged and already_covered:
         return None
-    # Revisit a short overlap for clean-file corrections and removals. When a
-    # symbol had no bars, its earliest eligible date still needs a backfill.
+    # 回看一段重叠窗口，以应用行情修订和删除。
+    # 从未下载到行情的代码仍需从其下载下界回填。
     return max(floor, (prior.last_bar_date or floor) - timedelta(days=RECHECK_DAYS - 1))
 
 
 def cmd_update_constituents(with_prices: bool = False, dry_run: bool = False,
                             api_key: str | None = None) -> int:
-    """Re-fetch membership snapshots, rebuild the union, print the diff.
+    """重新获取成分股快照，重建并集并打印差异。
 
-    --dry-run: read only the LOCAL snapshots, rebuild the union in memory,
-    print the diff, write nothing, touch no network. Used by tests and by
-    `uv run minutebars update-constituents --dry-run`.
+    --dry-run 仅读取本地快照，在内存中重建并集并打印差异，全程离线且不写盘。
     """
     old_union = pd.read_csv(UNION_PATH) if UNION_PATH.exists() else None
 

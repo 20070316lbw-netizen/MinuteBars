@@ -1,4 +1,4 @@
-"""MinuteBars command-line entry points."""
+"""MinuteBars 命令行入口。"""
 
 from __future__ import annotations
 
@@ -21,11 +21,9 @@ STORAGE_ERRORS = (OSError, ValueError, RuntimeError, duckdb.Error, ArrowExceptio
 
 
 def _setup_logging() -> None:
-    """(Re)configure root logging for this invocation.
+    """为本次运行重新配置根日志。
 
-    force=True matters: logging.basicConfig() is a no-op after the first
-    call, which would leave handlers bound to a stale stdout (e.g. a
-    previous click CliRunner capture) in tests and in `python -m` reuse.
+    force=True 会重新绑定处理器，避免在测试或重复调用时写入上一次使用的标准输出。
     """
     LOGS_DIR.mkdir(parents=True, exist_ok=True)
     logging.basicConfig(
@@ -42,7 +40,7 @@ def _setup_logging() -> None:
 @click.group()
 @click.version_option("0.1.0", prog_name="minutebars")
 def cli() -> None:
-    """S&P 500 1-minute OHLCV (Clean) from the HF Data Library."""
+    """获取 HF Data Library 的标普 500 一分钟 OHLCV（Clean 版）。"""
 
 
 @cli.command("update")
@@ -62,7 +60,7 @@ def update_cmd(
     full: bool, tickers: str, limit: int, api_key: str | None, bundle: bool,
     through: datetime | None, output_dir: Path, memory_limit: str,
 ) -> None:
-    """Download and incrementally update DuckDB and daily Parquet."""
+    """下载行情并增量更新 DuckDB 和每日 Parquet。"""
     _setup_logging()
     try:
         raise SystemExit(cmd_update(
@@ -82,7 +80,7 @@ def update_cmd(
               default=LIVE_DIR, show_default=True, help="Directory of an existing live database.")
 @click.option("--memory-limit", default="4GB", show_default=True, help="DuckDB buffer memory limit.")
 def sync_storage_cmd(output_dir: Path, memory_limit: str) -> None:
-    """Apply queued downloads and Parquet exports offline."""
+    """离线处理待入库行情及待导出的 Parquet。"""
     _setup_logging()
     if not (output_dir / DATABASE).is_file():
         raise click.ClickException(f"No live database in {output_dir}")
@@ -102,7 +100,7 @@ def sync_storage_cmd(output_dir: Path, memory_limit: str) -> None:
 @click.option("--api-key", default=None, envvar="HF_API_KEY",
               help="HF API key, only needed together with --with-prices.")
 def update_constituents_cmd(with_prices: bool, dry_run: bool, api_key: str | None) -> None:
-    """Re-fetch the S&P 500 point-in-time list and rebuild the union."""
+    """重新获取标普 500 历史快照并重算成分并集。"""
     _setup_logging()
     try:
         raise SystemExit(cmd_update_constituents(with_prices=with_prices, dry_run=dry_run, api_key=api_key))
@@ -117,7 +115,7 @@ def update_constituents_cmd(with_prices: bool, dry_run: bool, api_key: str | Non
 @click.option("--output-dir", type=click.Path(file_okay=False, path_type=Path),
               default=LIVE_DIR, show_default=True, help="Directory of the live database.")
 def validate_cmd(output_dir: Path) -> None:
-    """Report local price coverage and pending writes."""
+    """报告本地行情覆盖范围和待写入进度。"""
     _setup_logging()
     try:
         raise SystemExit(cmd_validate(output_dir))
@@ -134,7 +132,7 @@ def validate_cmd(output_dir: Path) -> None:
               help="CSV with hf_ticker,path for files whose names are not HF tickers.")
 @click.option("--memory-limit", default="4GB", show_default=True, help="DuckDB buffer memory limit.")
 def build_storage_cmd(raw_dir: Path, output_dir: Path, file_map: Path | None, memory_limit: str) -> None:
-    """Build monthly Parquet partitions and a DuckDB database offline."""
+    """离线构建月度 Parquet 分区和 DuckDB 数据库。"""
     _setup_logging()
     try:
         result = build_snapshot(raw_dir, REF_DIR, output_dir, file_map, memory_limit)
